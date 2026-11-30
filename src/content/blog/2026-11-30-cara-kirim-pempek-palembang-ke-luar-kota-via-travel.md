@@ -4,7 +4,7 @@ judul_seo: "Cara Kirim Pempek Palembang ke Luar Kota via Travel Tetap Segar"
 slug: "cara-kirim-pempek-palembang-ke-luar-kota-via-travel"
 description: "Cara kirim pempek Palembang ke luar kota via travel agar tetap segar. Panduan pengemasan, daya tahan cuka, dan penempatan di kabin. WA 0813-6923-1893."
 pubDate: "2026-11-30"
-draft: true
+draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/cara-kirim-pempek-palembang-ke-luar-kota-via-travel.webp"
 kategori: "tips"
