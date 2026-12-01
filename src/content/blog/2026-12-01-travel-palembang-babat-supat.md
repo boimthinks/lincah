@@ -4,7 +4,7 @@ judul_seo: "Ongkos Travel Palembang Babat Supat 3 Jam via Simpang Betung"
 slug: "travel-palembang-babat-supat"
 description: "Travel Palembang ke Babat Supat Musi Banyuasin Rp160.000 door-to-door 3 jam 15 menit. Tiga jadwal harian via Betung. Booking WA 0813-6923-1893."
 pubDate: "2026-12-01"
-draft: true
+draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/travel-palembang-babat-supat.webp"
 kategori: "rute"
