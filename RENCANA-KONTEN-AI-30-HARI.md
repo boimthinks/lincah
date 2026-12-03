@@ -122,3 +122,27 @@ Saat mengeksekusi 1 artikel per hari, ikuti alur wajib sesuai `AGENTS.md`:
 3. **Langkah 3**: Sisipkan array `faq` (minimal 6 butir pertanyaan-jawaban informatif) di frontmatter.
 4. **Langkah 4**: Daftarkan slug artikel di `ROUTE_BLOG_MAP` pada `src/utils/internalLinks.ts` bila relevan dengan rute baru.
 5. **Langkah 5**: Uji `npm run build` sebelum melakukan commit dan push git.
+
+---
+
+## Batch Draft Non-Rute (2026-12-04) — 12 Artikel
+
+Semua rute di `src/content/rute/` sudah punya artikel pilar, sehingga batch ini sengaja
+diisi klaster non-rute (tips perjalanan, penjemputan, armada, dan penjelasan tarif) agar
+tidak menabrak target keyword rute yang sudah ada. Semua `draft: true`, `kategori` bukan
+`rute`, dan `image_url` memakai path lokal `/img/<slug>.webp`.
+
+| No | Tanggal Rencana | Slug | Klaster | Status |
+|---|---|---|---|---|
+| 1 | 2026-12-04 | `cegah-mabuk-perjalanan-travel-lintas-tengah` | Kesehatan penumpang di jalur berkelok | [x] draf |
+| 2 | 2026-12-05 | `titik-jemput-travel-palembang-yang-mudah-dijangkau` | Penjemputan door to door | [x] draf |
+| 3 | 2026-12-06 | `panduan-naik-travel-malam-sumatera-selatan` | Perjalanan malam | [x] draf |
+| 4 | 2026-12-07 | `barang-terlarang-dititipkan-bagasi-travel` | Bagasi dan barang bawaan | [x] draf |
+| 5 | 2026-12-08 | `cara-menghitung-waktu-jemput-travel-door-to-door` | Urutan dan waktu penjemputan | [x] draf |
+| 6 | 2026-12-09 | `etika-naik-travel-bersama-penumpang-lain` | Etika penumpang | [x] draf |
+| 7 | 2026-12-10 | `perlengkapan-anak-perjalanan-darat-jauh-sumatera` | Perjalanan bersama anak | [x] draf |
+| 8 | 2026-12-11 | `persiapan-naik-travel-musim-hujan-sumsel` | Musim hujan dan jadwal | [x] draf |
+| 9 | 2026-12-12 | `fasilitas-armada-travel-wajib-dicek` | Pemeriksaan armada | [x] draf |
+| 10 | 2026-12-13 | `urutan-antre-travel-berbasis-rute` | Mekanisme antrean keberangkatan | [x] draf |
+| 11 | 2026-12-14 | `persiapan-perjalanan-dinas-naik-travel-sumsel` | Perjalanan dinas dan administrasi | [x] draf |
+| 12 | 2026-12-15 | `yang-menentukan-tarif-travel-dari-palembang` | Dasar perhitungan tarif | [x] draf |
