@@ -4,7 +4,7 @@ to: lahat
 price: 200000
 duration: 5 - 6 Jam
 departureTimes: ["08:00 WIB", "14:00 WIB", "20:00 WIB"]
-type: sumatera selatan
+type: utama
 distance: 220 km
 description: Travel Palembang ke Lahat — 5-6 jam, Rp 200.000 via Lintas Sumatera. Door-to-door, armada AC, udara sejuk. Booking sekarang!
 img: src\content\city-images.md

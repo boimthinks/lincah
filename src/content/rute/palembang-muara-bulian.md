@@ -6,11 +6,11 @@ duration: 7 Jam
 departureTimes: ["09:00 WIB", "16:00 WIB", "21:00 WIB"]
 type: jambi
 distance: 299 km
-description: Travel Palembang ke Muara Bulian Jambi 5-6 jam Rp 180.000 via Lintas Sumatera. Door-to-door, armada Hiace Premio. Booking 0813-6923-1893.
+description: Travel Palembang ke Muara Bulian Jambi 7 jam Rp 400.000 via Lintas Sumatera. Door-to-door, armada Hiace Premio. Booking 0813-6923-1893.
 img: src\content\city-images.md
 ---
 
-Muara Bulian, ibukota Kabupaten Batanghari, Jambi, merupakan titik strategis di Lintas Sumatera yang mudah diakses dari Palembang. Rute ini menghubungkan pusat ekonomi Palembang dengan area Batanghari yang terus berkembang. Jarak sekitar 280 km ditempuh dalam waktu 5-6 jam.
+Muara Bulian, ibukota Kabupaten Batanghari, Jambi, merupakan titik strategis di Lintas Sumatera yang mudah diakses dari Palembang. Rute ini menghubungkan pusat ekonomi Palembang dengan area Batanghari yang terus berkembang. Jarak sekitar 299 km ditempuh dalam waktu 7 jam.
 
 Jalan di rute ini relatif nyaman karena menghubungkan Palembang ke Muara Bulian tanpa medan yang berat. Kami menyediakan armada Hiace yang siap pakai agar mobilitas warga yang rutin bolak-balik antara kedua kota ini berjalan aman dan nyaman.
 
@@ -18,11 +18,11 @@ Jalan di rute ini relatif nyaman karena menghubungkan Palembang ke Muara Bulian 
 
 **Layanan Door-to-Door.** Penjemputan dari rumah, kost, atau hotel di Palembang dan pengantaran ke alamat tujuan di Muara Bulian, Jambi. Tidak perlu transit.
 
-**Armada Nyaman.** Toyota Hiace Premio dengan AC double blower dan kenyamanan kursi untuk perjalanan 5-6 jam.
+**Armada Nyaman.** Toyota Hiace Premio dengan AC double blower dan kenyamanan kursi untuk perjalanan 7 jam.
 
 **Driver Berpengalaman.** Sopir kami hafal setiap titik Lintas Sumatera dan jalur tercepat menuju Muara Bulian, Jambi.
 
-**Harga Transparan.** Rp 180.000 per orang, all-in, tanpa biaya tambahan.
+**Harga Transparan.** Rp 400.000 per orang, all-in, tanpa biaya tambahan.
 
 ## Jadwal Keberangkatan Palembang ke Muara Bulian Jambi
 

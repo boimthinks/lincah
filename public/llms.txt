@@ -33,36 +33,37 @@ Untuk dokumentasi lengkap dan direktori seluruh rute serta artikel panduan perja
 - [Palembang – Indralaya (UNSRI)](https://lincahtravel.web.id/palembang/indralaya): Rp 100.000 | 45 Menit | Keberangkatan setiap jam (06.00 - 20.00 WIB) via Tol Palindra
 - [Palembang – Prabumulih](https://lincahtravel.web.id/palembang/prabumulih): Rp 130.000 | 2 Jam | Setiap jam (07.00 - 21.00 WIB) via Tol Indraprabu
 - [Palembang – Kayu Agung](https://lincahtravel.web.id/palembang/kayu-agung): Rp 150.000 | 1,5 Jam | Setiap jam (07.00 - 18.00 WIB)
-- [Palembang – Muara Enim](https://lincahtravel.web.id/palembang/muara-enim): Rp 180.000 | 3,5 - 4,5 Jam | 08.00, 14.00, 17.00, 20.00 WIB
-- [Palembang – Tanjung Enim](https://lincahtravel.web.id/palembang/tanjung-enim): Rp 190.000 | 4 - 5 Jam | 08.00, 14.00, 17.00, 20.00 WIB (Akses Tambang PTBA)
+- [Palembang – Muara Enim](https://lincahtravel.web.id/palembang/muara-enim): Rp 180.000 | 4 - 5 Jam | 08.00, 14.00, 17.00, 20.00 WIB
+- [Palembang – Tanjung Enim](https://lincahtravel.web.id/palembang/tanjung-enim): Rp 180.000 | 4 - 5 Jam | 08.00, 14.00, 17.00, 20.00 WIB (Akses Tambang PTBA)
 - [Palembang – Lahat](https://lincahtravel.web.id/palembang/lahat): Rp 200.000 | 5 - 6 Jam | 08.00, 14.00, 20.00 WIB
 - [Palembang – Baturaja](https://lincahtravel.web.id/palembang/baturaja): Rp 200.000 | 4 - 5 Jam | 08.00, 14.00, 17.00, 20.00 WIB
 - [Palembang – Sekayu](https://lincahtravel.web.id/palembang/sekayu): Rp 180.000 | 3 Jam | 08.00, 13.00, 16.00 WIB
-- [Palembang – Sungai Lilin](https://lincahtravel.web.id/palembang/sungai-lilin): Rp 180.000 | 2,5 - 3 Jam | 08.00, 14.00, 18.00 WIB
+- [Palembang – Sungai Lilin](https://lincahtravel.web.id/palembang/sungai-lilin): Rp 180.000 | 3 Jam | 08.00, 14.00, 18.00 WIB
 - [Palembang – Bayung Lencir](https://lincahtravel.web.id/palembang/bayung-lencir): Rp 200.000 | 4 - 5 Jam | 08.00, 14.00, 19.00 WIB
 - [Palembang – Lubuklinggau](https://lincahtravel.web.id/palembang/lubuklinggau): Rp 200.000 | 7 - 8 Jam | 09.00, 16.00, 20.00 WIB
 - [Palembang – Pagaralam](https://lincahtravel.web.id/palembang/pagaralam): Rp 250.000 | 7 - 8 Jam | 08.00, 15.00, 20.00 WIB
-- [Palembang – Pelabuhan Tanjung Api-api](https://lincahtravel.web.id/palembang/pelabuhan-tanjung-api-api): Rp 150.000 | 1,5 - 2 Jam | Sambungan feri Bangka
+- [Palembang – Pelabuhan Tanjung Api-api](https://lincahtravel.web.id/palembang/pelabuhan-tanjung-api-api): Rp 150.000 | 1 Jam 55 Menit | 06.00, 09.00, 13.00, 16.00 WIB (Sambungan feri Bangka)
 - [Palembang – Belitang](https://lincahtravel.web.id/palembang/belitang): Rp 150.000 | 5 - 6 Jam | 08.00, 15.00, 19.00 WIB
 - [Palembang – Batu Marta](https://lincahtravel.web.id/palembang/batu-marta): Rp 250.000 | 5 - 6 Jam | 08.00, 15.00, 20.00 WIB (Drop Maksimal Unit 2)
 - [Palembang – Martapura](https://lincahtravel.web.id/palembang/martapura): Rp 220.000 | 5 Jam | 08.00, 14.00, 20.00 WIB
 - [Palembang – Muara Dua](https://lincahtravel.web.id/palembang/muara-dua): Rp 220.000 | 7 - 8 Jam | 09.00, 15.00, 21.00 WIB
-- [Palembang – Muara Beliti](https://lincahtravel.web.id/palembang/muara-beliti): Rp 250.000 | 6,5 Jam | 08.00, 14.00, 20.00 WIB
+- [Palembang – Muara Beliti](https://lincahtravel.web.id/palembang/muara-beliti): Rp 250.000 | 6 Jam 40 Menit | 08.00, 14.00, 20.00 WIB
 - [Palembang – Muara Lakitan](https://lincahtravel.web.id/palembang/muara-lakitan): Rp 200.000 | 5 - 6 Jam | 08.00, 10.00, 14.00, 20.00 WIB
+- [Palembang – Muratara (Muara Rupit)](https://lincahtravel.web.id/palembang/muratara): Rp 280.000 | 8 Jam 49 Menit | 08.00, 20.00 WIB (Rawas Ilir, Rawas Ulu, Nibung)
 - [Palembang – Tebing Tinggi Empat Lawang](https://lincahtravel.web.id/palembang/tebing-tinggi): Rp 210.000 | 8 - 9 Jam | 09.00, 16.00, 21.00 WIB
 - [Palembang – Empat Lawang](https://lincahtravel.web.id/palembang/empat-lawang): Rp 200.000 | 8 - 9 Jam | 08.00, 15.00, 20.00 WIB (Door-to-door sampai desa)
 - [Palembang – Tugumulyo](https://lincahtravel.web.id/palembang/tugumulyo): Rp 180.000 | 7 - 8 Jam | 09.00, 16.00, 20.00 WIB
 - [Palembang – Danau Ranau](https://lincahtravel.web.id/palembang/danau-ranau): Rp 240.000 | 8 - 9 Jam | 08.00, 14.00, 20.00 WIB
 
 ### Koridor Antar-Provinsi (Jambi & Lampung)
-- [Palembang – Jambi](https://lincahtravel.web.id/palembang/jambi): Rp 250.000 | 5 - 6 Jam | 08.00, 15.00 WIB
-- [Palembang – Lampung](https://lincahtravel.web.id/palembang/lampung): Rp 300.000 | 4 - 4,5 Jam (Full Tol Trans Sumatera) | 09.00, 15.00, 21.00 WIB
+- [Palembang – Jambi](https://lincahtravel.web.id/palembang/jambi): Rp 250.000 | 6 Jam 57 Menit | 08.00, 13.00, 16.00, 20.00 WIB
+- [Palembang – Lampung](https://lincahtravel.web.id/palembang/lampung): Rp 300.000 | 4 - 5 Jam (Via Tol Trans Sumatera) | 09.00, 15.00, 21.00 WIB
 - [Palembang – Kuala Tungkal](https://lincahtravel.web.id/palembang/kuala-tungkal): Rp 400.000 | 10 - 11 Jam | Transit pelabuhan ke Batam/Kepri
 - [Palembang – Talang Padang](https://lincahtravel.web.id/palembang/talang-padang): Rp 400.000 | 10 - 12 Jam | Lintas Tanggamus / Lampung Barat
-- [Palembang – Muara Bulian](https://lincahtravel.web.id/palembang/muara-bulian): Rp 180.000 | 5 - 6 Jam | Dinas Batanghari
-- [Palembang – Sekernan](https://lincahtravel.web.id/palembang/sekernan): Rp 220.000 | 6 - 7 Jam | Pusat perkantoran Muaro Jambi
+- [Palembang – Muara Bulian](https://lincahtravel.web.id/palembang/muara-bulian): Rp 400.000 | 7 Jam | Dinas Batanghari
+- [Palembang – Sekernan](https://lincahtravel.web.id/palembang/sekernan): Rp 230.000 | 7 - 8 Jam | Pusat perkantoran Muaro Jambi
 - [Palembang – Bangko](https://lincahtravel.web.id/palembang/bangko): Rp 450.000 | 8 - 9 Jam | Merangin Jambi
-- [Palembang – Sungai Penuh](https://lincahtravel.web.id/palembang/sungai-penuh): Rp 500.000 | 12 - 14 Jam | Kerinci
+- [Palembang – Sungai Penuh](https://lincahtravel.web.id/palembang/sungai-penuh): Rp 500.000 | 11 - 12 Jam | Kerinci
 
 *Catatan: Tersedia rute arus balik dari seluruh kota di atas menuju Kota Palembang setiap hari.*
 

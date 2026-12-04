@@ -88,19 +88,27 @@ Kendaraan di bawah ini dioperasikan oleh mitra sopir dan pool travel yang bekerj
 
 ## 4. Katalog Lengkap Rute, Tarif, dan Jadwal Resmi 2026
 
+Data di bawah ini mengikuti berkas resmi `src/content/rute/*.md`. Semua tarif
+adalah harga per orang dari Palembang, dan jadwal adalah jam keberangkatan dari
+Palembang.
+
 ### Koridor Barat & Tengah (Sumatera Selatan)
-- **Palembang – Indralaya (UNSRI)**: Tarif Rp 100.000 | Durasi 45 menit | Jadwal setiap jam (06.00 – 20.00 WIB) via Tol Palindra.
-- **Palembang – Prabumulih**: Tarif Rp 130.000 | Durasi 2 jam | Jadwal setiap jam (07.00 – 21.00 WIB) via Tol Indraprabu.
-- **Palembang – Simpang Belimbing**: Tarif Rp 150.000 | Durasi 3 jam | Jadwal 08.00, 14.00, 20.00 WIB.
-- **Palembang – Muara Enim**: Tarif Rp 180.000 | Durasi 3,5 - 4,5 jam | Jadwal 08.00, 14.00, 17.00, 20.00 WIB via Tol Indraprabu & Lintas Tengah.
-- **Palembang – Tanjung Enim**: Tarif Rp 190.000 | Durasi 4 - 5 jam | Jadwal 08.00, 14.00, 17.00, 20.00 WIB (Akses Tambang PTBA).
+- **Palembang – Indralaya (UNSRI)**: Tarif Rp 100.000 | Durasi 45 menit | Jadwal setiap jam (06.00 - 20.00 WIB) via Tol Palindra.
+- **Palembang – Prabumulih**: Tarif Rp 130.000 | Durasi 2 jam | Jadwal setiap jam (07.00 - 21.00 WIB) via Tol Indraprabu.
+- **Palembang – Simpang Belimbing**: Tarif Rp 120.000 | Durasi 3 jam | Jadwal 08.00, 13.00, 17.00 WIB.
+- **Palembang – Muara Enim**: Tarif Rp 180.000 | Durasi 4 - 5 jam | Jadwal 08.00, 14.00, 17.00, 20.00 WIB via Tol Indraprabu & Lintas Tengah.
+- **Palembang – Ujan Mas**: Tarif Rp 140.000 | Durasi 3,5 - 4 jam | Jadwal 08.00, 13.00, 17.00 WIB.
+- **Palembang – Tanjung Enim**: Tarif Rp 180.000 | Durasi 4 - 5 jam | Jadwal 08.00, 14.00, 17.00, 20.00 WIB (Akses Tambang PTBA).
 - **Palembang – Lahat**: Tarif Rp 200.000 | Durasi 5 - 6 jam | Jadwal 08.00, 14.00, 20.00 WIB via Koridor Merapi.
 - **Palembang – Kikim**: Tarif Rp 200.000 | Durasi 7 - 8 jam | Jadwal 08.00, 14.00, 20.00 WIB.
+- **Palembang – Muara Beliti**: Tarif Rp 250.000 | Durasi 6 jam 40 menit | Jadwal 08.00, 14.00, 20.00 WIB.
+- **Palembang – Lubuklinggau**: Tarif Rp 200.000 | Durasi 7 - 8 jam | Jadwal 09.00, 16.00, 20.00 WIB.
+- **Palembang – Muara Lakitan**: Tarif Rp 200.000 | Durasi 5 - 6 jam | Jadwal 08.00, 10.00, 14.00, 20.00 WIB.
+- **Palembang – Muratara (Muara Rupit)**: Tarif Rp 280.000 | Durasi 8 jam 49 menit | Jadwal 08.00, 20.00 WIB. Door-to-door ke Rawas Ilir, Rawas Ulu, dan Nibung.
 - **Palembang – Tebing Tinggi (Empat Lawang)**: Tarif Rp 210.000 | Durasi 8 - 9 jam | Jadwal 09.00, 16.00, 21.00 WIB.
 - **Palembang – Empat Lawang**: Tarif Rp 200.000 | Durasi 8 - 9 jam | Jadwal 08.00, 15.00, 20.00 WIB (Door-to-door sampai desa di Tebing Tinggi, Pendopo, Muara Pinang, dan Lintang Kanan).
-- **Palembang – Pendopo Lintang**: Tarif Rp 230.000 | Durasi 8 - 9 jam | Jadwal 08.00, 14.00, 20.00 WIB.
-- **Palembang – Muara Beliti**: Tarif Rp 250.000 | Durasi 6,5 jam | Jadwal 08.00, 14.00, 20.00 WIB.
-- **Palembang – Lubuklinggau**: Tarif Rp 200.000 | Durasi 7 - 8 jam | Jadwal 09.00, 16.00, 20.00 WIB.
+- **Palembang – Pendopo Lintang**: Tarif Rp 230.000 | Durasi 8 - 9 jam | Jadwal 08.00, 15.00, 20.00 WIB.
+- **Palembang – Lintang Kanan**: Tarif Rp 260.000 | Durasi 9 - 10 jam | Jadwal 08.00, 15.00, 20.00 WIB.
 
 ### Koridor Selatan & OKU Raya
 - **Palembang – Baturaja**: Tarif Rp 200.000 | Durasi 4 - 5 jam | Jadwal 08.00, 14.00, 17.00, 20.00 WIB via Prabumulih.
@@ -117,24 +125,27 @@ Kendaraan di bawah ini dioperasikan oleh mitra sopir dan pool travel yang bekerj
 ### Koridor Utara & Musi Banyuasin (Lintas Timur)
 - **Palembang – Betung**: Tarif Rp 180.000 | Durasi 3 - 4 jam | Jadwal 08.00, 14.00, 17.00, 20.00 WIB.
 - **Palembang – Sekayu**: Tarif Rp 180.000 | Durasi 3 jam | Jadwal 08.00, 13.00, 16.00 WIB via Simpang Betung - Lais.
-- **Palembang – Babat Toman**: Tarif Rp 200.000 | Durasi 4 - 5 jam | Jadwal 08.00, 14.00, 20.00 WIB.
-- **Palembang – Sungai Lilin**: Tarif Rp 180.000 | Durasi 2,5 - 3 jam | Jadwal 08.00, 14.00, 18.00 WIB.
+- **Palembang – Babat Toman**: Tarif Rp 180.000 | Durasi 4 jam 20 menit | Jadwal 08.00, 14.00, 17.00, 20.00 WIB.
+- **Palembang – Babat Supat**: Tarif Rp 160.000 | Durasi 3 jam 15 menit | Jadwal 08.00, 14.00, 18.00 WIB.
+- **Palembang – Sungai Lilin**: Tarif Rp 180.000 | Durasi 3 jam | Jadwal 08.00, 14.00, 18.00 WIB.
 - **Palembang – Bayung Lencir**: Tarif Rp 200.000 | Durasi 4 - 5 jam | Jadwal 08.00, 14.00, 19.00 WIB.
 
+### Koridor Penukal Abab Lematang Ilir (PALI)
+- **Palembang – PALI (Talang Ubi / Pendopo)**: Tarif Rp 160.000 | Durasi 3,5 - 4 jam | Jadwal 08.00, 13.00, 17.00, 21.00 WIB.
+
 ### Koridor Tenggara & Pesisir
-- **Palembang – Kayu Agung (OKI)**: Tarif Rp 150.000 | Durasi 1,5 jam | Jadwal setiap jam (07.00 – 18.00 WIB).
-- **Palembang – Pelabuhan Tanjung Api-api (TAA)**: Tarif Rp 150.000 | Durasi 1,5 - 2 jam | Sambungan tiket kapal feri ke Pulau Bangka (Muntok).
+- **Palembang – Kayu Agung (OKI)**: Tarif Rp 150.000 | Durasi 1,5 jam | Jadwal setiap jam (07.00 - 18.00 WIB).
+- **Palembang – Pelabuhan Tanjung Api-api (TAA)**: Tarif Rp 150.000 | Durasi 1 jam 55 menit | Jadwal 06.00, 09.00, 13.00, 16.00 WIB (Sambungan tiket kapal feri ke Pulau Bangka / Muntok).
 
 ### Koridor Antar-Provinsi (Jambi & Lampung)
-- **Palembang – Lampung**: Tarif Rp 300.000 | Durasi 4 - 4,5 jam | Jadwal 09.00, 15.00, 21.00 WIB via Tol Trans Sumatera (Bakauheni - Terbanggi Besar - Kayu Agung).
+- **Palembang – Lampung**: Tarif Rp 300.000 | Durasi 4 - 5 Jam (Via Tol) | Jadwal 09.00, 15.00, 21.00 WIB.
 - **Palembang – Talang Padang (Lampung Barat)**: Tarif Rp 400.000 | Durasi 10 - 12 jam | Jadwal 08.00, 14.00, 20.00 WIB.
-- **Palembang – Jambi**: Tarif Rp 250.000 | Durasi 5 - 6 jam | Jadwal 08.00, 15.00 WIB via Lintas Timur.
-- **Palembang – Muara Bulian**: Tarif Rp 180.000 | Durasi 5 - 6 jam | Jadwal 09.00, 16.00, 21.00 WIB.
-- **Palembang – Sekernan**: Tarif Rp 220.000 | Durasi 6 - 7 jam | Jadwal 08.00, 15.00, 20.00 WIB.
+- **Palembang – Jambi**: Tarif Rp 250.000 | Durasi 6 jam 57 menit | Jadwal 08.00, 13.00, 16.00, 20.00 WIB via Lintas Timur.
+- **Palembang – Muara Bulian**: Tarif Rp 400.000 | Durasi 7 jam | Jadwal 09.00, 16.00, 21.00 WIB.
+- **Palembang – Sekernan**: Tarif Rp 230.000 | Durasi 7 - 8 jam | Jadwal 08.00, 14.00, 20.00 WIB.
 - **Palembang – Kuala Tungkal**: Tarif Rp 400.000 | Durasi 10 - 11 jam | Jadwal 07.00, 19.00 WIB (Pintu feri ke Kepulauan Riau / Batam).
-- **Palembang – Bangko (Merangin)**: Tarif Rp 450.000 | Durasi 8 - 9 jam | Jadwal 08.00, 15.00, 20.00 WIB.
-- **Palembang – Muara Bungo**: Tarif Rp 250.000 | Durasi 9 - 10 jam | Jadwal 08.00, 15.00, 20.00 WIB.
-- **Palembang – Sungai Penuh (Kerinci)**: Tarif Rp 500.000 | Durasi 12 - 14 jam | Jadwal 08.00, 15.00 WIB.
+- **Palembang – Bangko (Merangin)**: Tarif Rp 450.000 | Durasi 8 - 9 jam | Jadwal 08.00, 19.00 WIB.
+- **Palembang – Sungai Penuh (Kerinci)**: Tarif Rp 500.000 | Durasi 11 - 12 jam | Jadwal 07.00, 18.00 WIB.
 
 ---
 
@@ -148,7 +159,7 @@ Kendaraan di bawah ini dioperasikan oleh mitra sopir dan pool travel yang bekerj
 
 ### Penjemputan Khusus Bandara SMB II Palembang
 - Pengemudi menjemput tepat waktu di gate kedatangan domestik Bandara Sultan Mahmud Badaruddin II (SMB II) Palembang membawa papan nama penumpang, bebas biaya parkir bandara.
-- Tarif jemputan bandara mengikuti rute tujuan, contoh Prabumulih Rp130.000, Muara Enim Rp180.000, Tanjung Enim Rp190.000, dan Lahat Rp200.000 per orang.
+- Tarif jemputan bandara berbeda per rute. Contoh Prabumulih Rp130.000, Muara Enim Rp180.000, Tanjung Enim Rp230.000, dan Lahat Rp200.000 per orang.
 - Penugasan sopir menyesuaikan nomor penerbangan. Jika pesawat delay atau mendarat lebih awal, jam jemput ikut bergeser tanpa biaya tambahan.
 
 ### Pengiriman Paket Kilat Same-Day
@@ -175,8 +186,8 @@ Berikut adalah daftar artikel panduan perjalanan, komparasi rute, dan jadwal yan
 8. `ongkos-travel-palembang-sekayu`: Rincian ongkos dan jadwal travel Palembang Sekayu terkini.
 9. `travel-palembang-sungai-lilin-door-to-door`: Panduan Ongkos Travel Palembang Sungai Lilin tarif Rp180.000 durasi 3 jam.
 10. `travel-palembang-bayung-lencir-door-to-door`: Panduan Travel Palembang Bayung Lencir tarif Rp200.000 via Lintas Timur.
-11. `travel-palembang-lampung-via-tol`: Panduan Travel Palembang Lampung full via Tol Trans Sumatera 4,5 jam Rp300.000.
-12. `travel-palembang-jambi-berbasis-palembang`: Panduan Travel Palembang Jambi door-to-door 5 jam Rp250.000.
+11. `travel-palembang-lampung-via-tol`: Panduan Travel Palembang Lampung full via Tol Trans Sumatera 4 - 5 jam Rp300.000.
+12. `travel-palembang-jambi-berbasis-palembang`: Panduan Travel Palembang Jambi door-to-door 6 jam 57 menit Rp250.000.
 13. `travel-palembang-lubuk-linggau-door-to-door`: Panduan Travel Palembang Lubuklinggau tarif Rp200.000 door-to-door.
 14. `travel-palembang-pagaralam-door-to-door`: Panduan Travel Palembang Pagaralam Gunung Dempo Rp250.000 door-to-door.
 15. `travel-palembang-kuala-tungkal-transit-batam`: Panduan Travel Palembang Kuala Tungkal transit kapal roro ke Batam Kepri.
@@ -186,7 +197,7 @@ Berikut adalah daftar artikel panduan perjalanan, komparasi rute, dan jadwal yan
 19. `travel-palembang-muara-beliti`: Panduan Travel Palembang Muara Beliti Musi Rawas Rp250.000.
 20. `travel-palembang-bangko-merangin`: Panduan Travel Palembang Bangko Merangin Rp450.000.
 21. `travel-palembang-sungai-penuh`: Panduan Travel Palembang Sungai Penuh Kerinci Rp500.000.
-22. `travel-palembang-sekernan`: Panduan Travel Palembang Sekernan Muaro Jambi Rp220.000.
+22. `travel-palembang-sekernan`: Panduan Travel Palembang Sekernan Muaro Jambi Rp230.000.
 23. `travel-palembang-muara-dua-door-to-door`: Panduan Travel Palembang Muara Dua OKU Selatan Rp220.000.
 24. `travel-palembang-belitang-oku-timur`: Panduan Travel Palembang Belitang OKU Timur Rp150.000, termasuk pilihan jalur Tol Indraprabu atau koridor Komering.
 25. `travel-palembang-martapura-oku-timur`: Panduan Travel Palembang Martapura OKU Timur Rp220.000.
@@ -215,7 +226,7 @@ Berikut adalah daftar artikel panduan perjalanan, komparasi rute, dan jadwal yan
 46. `travel-bandara-smb-ii-palembang-ke-sekayu-muba`: Layanan tamu dinas Pemkab Muba dari bandara.
 47. `travel-bandara-smb-ii-palembang-ke-lubuklinggau`: Koneksi penumpang pesawat tujuan Lubuklinggau.
 48. `travel-bandara-smb-ii-palembang-ke-prabumulih`: Jemputan bandara ke Prabumulih dua jam, tarif Rp130.000.
-49. `travel-bandara-smb-ii-palembang-ke-tanjung-enim`: Jemputan bandara ke Tanjung Enim dan Lawang Kidul untuk dinas tambang, tarif Rp190.000.
+49. `travel-bandara-smb-ii-palembang-ke-tanjung-enim`: Jemputan bandara ke Tanjung Enim dan Lawang Kidul untuk dinas tambang, tarif Rp230.000.
 
 ---
 

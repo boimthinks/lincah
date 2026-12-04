@@ -4,7 +4,7 @@ to: tanjung enim
 price: 180000
 duration: 4 - 5 Jam
 departureTimes: ["08:00 WIB", "14:00 WIB", "17:00 WIB", "20:00 WIB"]
-type: sumatera selatan
+type: utama
 distance: 205 km
 description: Travel Palembang ke Tanjung Enim 4-5 jam Rp 180.000 door-to-door via Tol Indraprabu. Antar sampai mess PTBA dan Lawang Kidul. Pesan via WA!
 img: src\content\city-images.md

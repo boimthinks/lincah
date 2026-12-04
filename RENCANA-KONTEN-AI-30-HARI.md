@@ -146,3 +146,24 @@ tidak menabrak target keyword rute yang sudah ada. Semua `draft: true`, `kategor
 | 10 | 2026-12-13 | `urutan-antre-travel-berbasis-rute` | Mekanisme antrean keberangkatan | [x] draf |
 | 11 | 2026-12-14 | `persiapan-perjalanan-dinas-naik-travel-sumsel` | Perjalanan dinas dan administrasi | [x] draf |
 | 12 | 2026-12-15 | `yang-menentukan-tarif-travel-dari-palembang` | Dasar perhitungan tarif | [x] draf |
+
+---
+
+## Fase 3 — Klaster Tambang Batubara (Rencana Terpisah)
+
+Rencana khusus untuk menjaring permintaan perjalanan ke kawasan tambang batubara
+Sumatera Selatan ada di `RENCANA-KONTEN-TAMBANG-BATUBARA.md`.
+
+Antrean artikelnya sudah final dan menyambung tepat setelah slot 2026-12-15:
+
+| Slot | Tanggal | Artikel | Slug |
+|---|---|---|---|
+| 1 | 2026-12-16 | Pilar rute Travel Palembang Muratara | `travel-palembang-muratara-rawas-ilir-nibung` |
+| 2 | 2026-12-17 | Panduan Transportasi Pekerja Tambang di Sumsel | `panduan-transportasi-pekerja-tambang-sumsel` |
+| 3 | 2026-12-18 | Sewa Mobil ke Site Tambang Sumsel | `sewa-mobil-ke-site-tambang-sumsel` |
+| 4 | 2026-12-19 | Jalan Khusus Batubara Sumsel (bersyarat verifikasi berita) | `jalan-khusus-batubara-sumsel` |
+
+Selain empat artikel itu, rencana ini meng-enrich 8 pilar rute yang sudah ada
+dengan bagian kecamatan tambang, tanpa membuat URL kecamatan baru. Rencana ini
+tidak menggantikan antrean 30 hari di atas, tetapi menjadi fase lanjutan setelah
+slot 2026-12-15 terisi.
