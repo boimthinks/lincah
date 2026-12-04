@@ -4,7 +4,7 @@ judul_seo: "Titik Jemput Travel Palembang yang Bisa Dijangkau Cepat"
 slug: "titik-jemput-travel-palembang-yang-mudah-dijangkau"
 description: "Daftar titik jemput travel Palembang yang mudah dijangkau, dari Simpang Patal sampai Talang Kelapa, plus cara menyebutkan alamat agar mobil tidak memutar."
 pubDate: "2026-12-05"
-draft: true
+draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/titik-jemput-travel-palembang-yang-mudah-dijangkau.webp"
 kategori: "lokal"
