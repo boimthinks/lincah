@@ -4,7 +4,7 @@ judul_seo: "Panduan Naik Travel Malam di Sumatera Selatan Agar Aman"
 slug: "panduan-naik-travel-malam-sumatera-selatan"
 description: "Panduan naik travel malam di Sumatera Selatan, mulai dari persiapan barang, jam istirahat, penerangan kabin, sampai posisi duduk yang nyaman."
 pubDate: "2026-12-06"
-draft: true
+draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/panduan-naik-travel-malam-sumatera-selatan.webp"
 kategori: "tips"
