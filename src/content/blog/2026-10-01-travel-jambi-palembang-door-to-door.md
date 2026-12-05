@@ -15,7 +15,7 @@ from: jambi
 to: palembang
 faq:
   - q: "Berapa tarif travel Jambi Palembang door to door?"
-    a: "Tarif reguler travel Jambi Palembang adalah Rp 250.000 per kursi sudah termasuk penjemputan alamat di Jambi, pengantaran alamat di Palembang, full AC, bagasi standar, dan tiket tol. Untuk carter privat satu mobil penuh, tarif mulai Rp 1.200.000."
+    a: "Tarif reguler travel Jambi Palembang adalah Rp 250.000 per kursi sudah termasuk penjemputan alamat di Jambi, pengantaran alamat di Palembang, full AC, bagasi standar, dan tiket tol. Untuk carter privat satu mobil penuh, tarifnya Rp 1.700.000."
   - q: "Berapa lama perjalanan Jambi ke Palembang?"
     a: "Durasi tempuh rata-rata 6 jam via kombinasi jalur arteri dan Tol Baleno (seksi Tempino–Bayung Lencir). Sesi pagi berangkat 08.00 WIB dan tiba sekitar 14.30–15.30 WIB; sesi malam tiba 03.00–04.00 WIB."
   - q: "Apa saja jam keberangkatan travel Jambi Palembang?"
@@ -59,7 +59,7 @@ Lincah Travel menerapkan tarif resmi yang transparan tanpa ada pungutan liar di 
 
 - **Tarif Tiket Reguler:** **Rp 250.000** per kursi.
 - **Fasilitas Termasuk:** Layanan penjemputan alamat di Jambi, pengantaran alamat di Palembang, full AC, bagasi bawaan standar (koper/tas besar), serta tiket tol ruas operasional.
-- **Layanan Carter Privat (Drop):** Tersedia opsi sewa satu mobil penuh mulai dari Rp 1.200.000 bagi keluarga atau dinas yang menginginkan privasi mutlak dan kebebasan menentukan jam berangkat.
+- **Layanan Carter Privat (Drop):** Tersedia opsi sewa satu mobil penuh Rp 1.700.000 bagi keluarga atau dinas yang menginginkan privasi mutlak dan kebebasan menentukan jam berangkat.
 
 ## Jadwal Keberangkatan Jambi–Palembang
 

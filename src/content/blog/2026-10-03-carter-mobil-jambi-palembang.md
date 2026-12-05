@@ -1,20 +1,20 @@
 ---
 title: "Carter Mobil Jambi Palembang"
-judul_seo: "Carter Mobil dari Jambi ke Palembang Mulai Rp 1.200.000 Innova & HiAce"
+judul_seo: "Carter Mobil Jambi Palembang Rp 1.700.000 Innova & HiAce"
 slug: "carter-mobil-jambi-palembang"
-description: "Carter privat Jambi Palembang satu mobil penuh mulai Rp1.200.000. Armada Innova Reborn & HiAce antar jemput alamat. WA 0813-6923-1893."
+description: "Carter privat Jambi Palembang Rp1.700.000 per mobil penuh. Innova Reborn & HiAce antar jemput alamat. WA 0813-6923-1893."
 pubDate: "2026-10-03"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4n95Et8OLzA4YTtQRz3rWaGwUzSDzZpZOsl3f3P3ZN0JAz9V1kVSTnvZsnDP2PbVrHEji8ef9s_sdStHt2bqUb5-vHjPUzYuu4TmfhbJ_RWYXyRow0xJpk091XzW0wFVOJ0Jy029eAFzIFZ4pP0hisUb4A5B10COmUpqULNmCRR14KpLCv4VtPd-pBE9R/s600/carter-mobil-jambi-palembang_poco.webp"
 kategori: "rute"
 pengantar: "Tidak setiap perjalanan Jambi–Palembang butuh kursi berbagi. Ada kalanya Anda butuh privasi penuh: rombongan keluarga, delegasi dinas, atau sekadar leluasa menentukan jam berangkat. Layanan carter privat Lincah Travel menjawab kebutuhan itu tanpa mengorbankan kenyamanan door-to-door."
-kesimpulan: "Carter privat Jambi Palembang memberi kendali penuh atas jadwal, rute, dan privasi Anda, mulai Rp 1.200.000 untuk satu mobil utuh. Cocok untuk dinas, keluarga, maupun perjalanan istimewa. Hubungi Lincah Travel via WhatsApp 0813-6923-1893 untuk menyiapkan unit sesuai kebutuhan Anda."
+kesimpulan: "Carter privat Jambi Palembang memberi kendali penuh atas jadwal, rute, dan privasi Anda, dengan tarif Rp 1.700.000 untuk satu mobil utuh. Cocok untuk dinas, keluarga, maupun perjalanan istimewa. Hubungi Lincah Travel via WhatsApp 0813-6923-1893 untuk menyiapkan unit sesuai kebutuhan Anda."
 tags: ["carter jambi palembang", "sewa mobil jambi palembang", "carter privat", "travel jambi palembang"]
 from: jambi
 to: palembang
 faq:
   - q: "Berapa tarif carter privat Jambi Palembang?"
-    a: "Layanan carter privat (sewa satu mobil penuh) Jambi–Palembang mulai dari Rp 1.200.000 sudah termasuk sopir, BBM, dan tiket tol ruas operasional. Harga bervariasi tergantung jenis unit (Innova Reborn atau HiAce Premio) serta titik penjemputan dan pengantaran."
+    a: "Tarif carter privat (sewa satu mobil penuh) Jambi–Palembang adalah Rp 1.700.000 untuk satu kali jalan, sudah termasuk sopir, BBM, dan tiket tol ruas operasional. Tarif ini berlaku untuk perjalanan dari Jambi ke Palembang maupun arah sebaliknya, Palembang ke Jambi. Angka final dikonfirmasi admin sesuai titik penjemputan dan pengantaran."
   - q: "Apa bedanya carter privat dengan travel Jambi Palembang reguler?"
     a: "Travel reguler berarti membeli satu kursi (Rp 250.000) dan mengikuti jadwal bersama empat sesi harian. Carter privat berarti menyewa seluruh mobil untuk privasi penuh, bebas menentukan jam berangkat, dan tanpa penumpang lain."
   - q: "Unit apa saja yang tersedia untuk carter Jambi Palembang?"
@@ -51,7 +51,7 @@ Setiap unit wajib dilengkapi sabuk pengaman di tiap kursi, ban serep prima, dong
 
 ## Tarif dan Hal yang Termasuk
 
-Layanan carter privat Jambi–Palembang tersedia mulai dari **Rp 1.200.000** untuk satu mobil penuh. Tarif tersebut sudah mencakup:
+Layanan carter privat Jambi–Palembang dipatok **Rp 1.700.000** untuk satu mobil penuh, berlaku dua arah (Jambi ke Palembang maupun Palembang ke Jambi). Tarif tersebut sudah mencakup:
 
 - Sewa kendaraan beserta pengemudi profesional
 - Konsumsi BBM selama perjalanan

@@ -59,7 +59,7 @@ Gunakan data ini sebagai social proof dalam artikel:
 | Rute | Durasi | Via | Harga | Catatan |
 |---|---|---|---|---|
 | **Palembang-Lampung** | 4-5 jam | Tol Trans-Sumatera | Rp 300.000 | Favorit perjalanan umum |
-| **Palembang-Jambi** | 6 jam 57 menit | Lintas Timur | Rp 250.000 | Favorit perjalanan dinas |
+| **Palembang-Jambi** | 6 jam 57 menit | Lintas Timur | Rp 250.000 | Favorit perjalanan dinas. Carter mobil privat satu unit penuh Rp 1.700.000 (dua arah) |
 | **Palembang-Baturaja** | 4-5 jam | Via Prabumulih | Rp 200.000 | Door-to-door service |
 | **Palembang-Lubuklinggau** | 7-8 jam | Lintas Tengah | Rp 200.000 | Akses ke Bengkulu |
 | **Palembang-Prabumulih** | 2 jam | - | Rp 130.000 | Ekonomis |

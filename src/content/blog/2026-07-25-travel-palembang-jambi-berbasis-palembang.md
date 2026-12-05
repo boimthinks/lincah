@@ -89,7 +89,7 @@ Bagi rombongan dinas instansi yang menghendaki privasi satu mobil penuh tanpa pe
 Lincah Travel menerapkan transparansi tarif tanpa ada pungutan biaya tersembunyi di tengah perjalanan:
 
 - **Tiket Reguler Per Kursi:** **Rp 250.000** per penumpang. Tarif ini sudah mencakup penjemputan alamat di Palembang, pengantaran alamat di Jambi, fasilitas AC, dan bagasi bawaan standar.
-- **Layanan Carter Drop Privat:** Mulai Rp 1.200.000 per mobil untuk Anda yang menginginkan fleksibilitas penuh tanpa penumpang lain, bebas menentukan jam berangkat, dan rute langsung.
+- **Layanan Carter Drop Privat:** Rp 1.700.000 per mobil untuk Anda yang menginginkan fleksibilitas penuh tanpa penumpang lain, bebas menentukan jam berangkat, dan rute langsung.
 - **Titipan Paket Kilat Same Day:** Tersedia pengiriman dokumen penting dan sampel niaga yang tiba di hari yang sama melalui layanan [kirim paket kilat Palembang Jambi](/blog/kirim-paket-kilat-palembang-jambi).
 
 ### Jadwal Ritase Harian
