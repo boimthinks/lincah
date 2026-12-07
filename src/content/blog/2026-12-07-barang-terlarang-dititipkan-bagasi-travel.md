@@ -4,7 +4,7 @@ judul_seo: "Barang yang Tidak Boleh Dititipkan di Bagasi Travel"
 slug: "barang-terlarang-dititipkan-bagasi-travel"
 description: "Daftar barang yang tidak boleh dititipkan di bagasi travel antarkota, plus cara mengemas barang pecah dan cairan agar tidak merusak barang penumpang lain."
 pubDate: "2026-12-07"
-draft: true
+draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/barang-terlarang-dititipkan-bagasi-travel.webp"
 kategori: "tips"
