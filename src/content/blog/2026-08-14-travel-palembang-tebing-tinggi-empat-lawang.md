@@ -30,10 +30,10 @@ Lincah Travel memberlakukan sistem tarif yang transparan tanpa ada biaya tersemb
 
 | Rute Perjalanan | Pilihan Jadwal Keberangkatan | Tarif Per Orang |
 |---|---|---|
-| Palembang ke Tebing Tinggi | 09.00 WIB, 16.00 WIB, 21.00 WIB | Rp 350.000 |
-| Tebing Tinggi ke Palembang | 09.00 WIB, 16.00 WIB, 21.00 WIB | Rp 350.000 |
+| Palembang ke Tebing Tinggi | 10.00 WIB, 20.00 WIB | Rp 210.000 |
+| Tebing Tinggi ke Palembang | 10.00 WIB, 20.00 WIB | Rp 210.000 |
 
-Jadwal pagi pada pukul 09.00 WIB sangat cocok untuk Anda yang ingin menikmati pemandangan alam Sumatera Selatan dan tiba menjelang sore hari. Jadwal sore pukul 16.00 WIB menjadi pilihan favorit bagi mereka yang baru selesai jam kerja kantor di Palembang. Sementara itu, jadwal malam pukul 21.00 WIB menawarkan perjalanan yang lebih tenang sehingga Anda dapat beristirahat sepanjang perjalanan dan tiba di Tebing Tinggi pada pagi hari.
+Jadwal pukul 10.00 WIB sangat cocok untuk Anda yang ingin menikmati pemandangan alam Sumatera Selatan dan tiba menjelang malam. Sementara itu, jadwal malam pukul 20.00 WIB menawarkan perjalanan yang lebih tenang sehingga Anda dapat beristirahat sepanjang perjalanan dan tiba di Tebing Tinggi pada dini hari menjelang subuh.
 
 ## Pilihan Armada Nyaman untuk Perjalanan Jauh
 

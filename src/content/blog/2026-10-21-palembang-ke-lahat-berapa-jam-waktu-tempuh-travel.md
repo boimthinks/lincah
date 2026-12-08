@@ -24,7 +24,7 @@ faq:
   - q: "Apa saja hambatan yang kerap memperlambat perjalanan di jalur Lintas Tengah?"
     a: "Faktor penambah waktu di jalan arteri antara lain antrean perlintasan sebidang kereta api batubara babaranjang di Gunung Megang serta kepadatan truk tambang di koridor Merapi."
   - q: "Kapan jadwal keberangkatan travel Palembang ke Lahat yang paling lancar?"
-    a: "Jadwal malam pukul 20.00 WIB cenderung paling cepat karena aktivitas pasar jalan raya sudah sepi, sedangkan jadwal pagi pukul 08.00 WIB menjadi favorit untuk urusan dinas siang hari."
+    a: "Jadwal malam pukul 20.00 WIB cenderung paling cepat karena aktivitas pasar jalan raya sudah sepi, sedangkan jadwal pukul 10.00 WIB menjadi favorit untuk tiba di Lahat sore hari."
 ---
 
 Mengetahui durasi Palembang ke Lahat berapa jam sangat penting bagi siapa saja yang merencanakan perjalanan dinas, urusan bisnis tambang, maupun agenda pulang kampung. Kabupaten yang tersohor dengan pesona Gunung Dempo dan peninggalan megalitikum ini berada di Koridor Barat Daya Sumatera Selatan, berjarak ratusan kilometer dari ibukota provinsi.
@@ -83,10 +83,9 @@ Data di atas membuktikan bahwa rute via tol adalah pilihan terbaik untuk menghem
 
 ## Jadwal Keberangkatan dan Kemudahan Layanan Door to Door
 
-Lincah Travel mengoperasikan tiga jadwal keberangkatan reguler setiap hari dari Palembang menuju Lahat untuk memenuhi beragam kebutuhan penumpang:
+Lincah Travel mengoperasikan dua jadwal keberangkatan reguler setiap hari dari Palembang menuju Lahat untuk memenuhi kebutuhan penumpang:
 
-* Pagi pukul 08.00 WIB: Waktu paling tepat untuk perjalanan dinas kantor, survei lapangan proyek, atau acara keluarga yang berlangsung siang hari.
-* Siang pukul 14.00 WIB: Sangat diminati oleh penumpang yang baru menyelesaikan urusan pagi di Palembang atau pekerja yang baru keluar kantor.
+* Pukul 10.00 WIB: Waktu paling tepat bagi penumpang yang ingin melintasi jalan lintas saat masih terang dan tiba di Lahat sore hari.
 * Malam pukul 20.00 WIB: Pilihan ideal bagi penumpang yang ingin beristirahat sepanjang jalan karena lalu lintas malam di jalan arteri cenderung lebih lengang dan sejuk.
 
 Dengan ongkos flat Rp200.000 per kursi, Anda tidak perlu repot mencari angkutan umum ke terminal bus atau menyambung ojek daring dengan barang bawaan berat. Penumpang cukup bersiap di rumah atau hotel, dan sopir armada Toyota Hiace Premio, Toyota Innova Reborn, maupun Toyota Avanza Veloz akan menjemput langsung tepat waktu.

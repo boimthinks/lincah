@@ -18,9 +18,9 @@ faq:
   - q: "Palembang ke Lahat berapa jam perjalanan?"
     a: "Waktu tempuh normal berkisar antara 5 hingga 6 jam untuk jarak sekitar 220 km, melintasi Tol Palindra dan Tol Indraprabu lalu dilanjutkan via Lintas Tengah Sumatera."
   - q: "Kapan saja jadwal keberangkatan travel Palembang ke Lahat?"
-    a: "Lincah Travel menyediakan tiga jadwal keberangkatan reguler setiap hari, yakni pagi pukul 08.00 WIB, siang pukul 14.00 WIB, dan malam pukul 20.00 WIB."
+    a: "Lincah Travel menyediakan dua jadwal keberangkatan reguler setiap hari, yaitu pukul 10.00 WIB dan 20.00 WIB."
   - q: "Apakah tersedia rute travel Lahat ke Palembang untuk arus balik?"
-    a: "Tersedia setiap hari dengan tiga jadwal keberangkatan yang sama. Pengemudi kami siap menjemput langsung dari alamat domisili Anda di Lahat Kota, Merapi, atau Kikim."
+    a: "Tersedia setiap hari dengan dua jadwal keberangkatan yang sama, pukul 10.00 WIB dan 20.00 WIB. Pengemudi kami siap menjemput langsung dari alamat domisili Anda di Lahat Kota, Merapi, atau Kikim."
   - q: "Kecamatan mana saja di Lahat yang masuk jangkauan penjemputan?"
     a: "Kami melayani penjemputan dan pengantaran di kawasan Lahat Kota, Merapi Barat, Merapi Timur, Pulau Pinang, hingga akses transit menuju kawasan Kikim."
   - q: "Bagaimana cara booking travel Palembang Lahat lewat WhatsApp?"
@@ -50,11 +50,10 @@ Lincah Travel memberlakukan tarif flat tanpa biaya tersembunyi. Barang bawaan st
 
 | Waktu Keberangkatan | Tarif Tiket | Estimasi Waktu Tempuh | Karakteristik Perjalanan |
 |---|---|---|---|
-| 08.00 WIB (Pagi) | Rp 200.000 | 5 - 6 Jam | Pemandangan Bukit Barisan cerah, cocok untuk urusan dinas siang |
-| 14.00 WIB (Siang) | Rp 200.000 | 5 - 6 Jam | Pas bagi pekerja yang baru menyelesaikan tugas pagi di kantor |
+| 10.00 WIB (Pagi menjelang siang) | Rp 200.000 | 5 - 6 Jam | Berangkat pagi, tiba sore, cocok untuk urusan dinas sore |
 | 20.00 WIB (Malam) | Rp 200.000 | 5 - 5,5 Jam | Jalur nasional lebih sepi dan dingin, ideal untuk tidur santai |
 
-Jadwal pagi pukul 08.00 WIB menjadi opsi terpopuler bagi wisatawan dan keluarga yang ingin menikmati panorama Bukit Serelo (Bukit Jempol) saat memasuki perbatasan Lahat di siang hari.
+Jadwal pukul 10.00 WIB menjadi opsi terpopuler bagi wisatawan dan keluarga yang ingin menikmati panorama Bukit Serelo (Bukit Jempol) saat memasuki perbatasan Lahat di sore hari.
 
 ## Layanan Travel Lahat ke Palembang Door to Door
 
@@ -83,6 +82,6 @@ Bagi Anda yang membutuhkan akomodasi penginapan selama urusan dinas di Lahat, be
 Pemesanan tiket dapat dilakukan secara instan lewat layanan WhatsApp resmi kami:
 
 1. Hubungi admin Lincah Travel di nomor WhatsApp **0813-6923-1893**.
-2. Beritahukan nama penumpang, tanggal keberangkatan, dan pilihan jam (08.00, 14.00, atau 20.00 WIB).
+2. Beritahukan nama penumpang, tanggal keberangkatan, dan pilihan jam (10.00 atau 20.00 WIB).
 3. Informasikan alamat penjemputan di Palembang dan alamat pengantaran tujuan di Lahat.
 4. Tim kami akan segera mengirimkan konfirmasi pemesanan beserta detail kontak sopir yang bertugas menjemput Anda.

@@ -52,7 +52,7 @@ Penolakan itu bukan akhir prosesnya. Karena jaringan mitra kami cukup lebar, adm
 | Rute | Jarak | Durasi | Tarif | Jam berangkat dari Palembang |
 |---|---|---|---|---|
 | Palembang ke PALI (Talang Ubi) | 165 km | 3,5 - 4 jam | Rp 160.000 | 08.00, 13.00, 17.00, 21.00 |
-| Palembang ke Empat Lawang | 330 km | 8 - 9 jam | Rp 200.000 | 08.00, 15.00, 20.00 |
+| Palembang ke Empat Lawang | 330 km | 8 - 9 jam | Rp 200.000 | 10.00, 20.00 |
 | Palembang ke Lintang Kanan | 345 km | 9 - 10 jam | Rp 260.000 | 08.00, 15.00, 20.00 |
 | Palembang ke Tanjung Enim | 205 km | 4 - 5 jam | Rp 180.000 | 08.00, 14.00, 17.00, 20.00 |
 | Palembang ke Ujan Mas | 165 km | 3,5 - 4 jam | Rp 140.000 | 08.00, 13.00, 17.00 |

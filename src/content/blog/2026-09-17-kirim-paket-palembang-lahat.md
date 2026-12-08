@@ -14,7 +14,7 @@ from: palembang
 to: lahat
 faq:
   - q: "Berapa lama paket dari Palembang sampai ke Lahat via travel?"
-    a: "Paket tiba dalam 5 hingga 6 jam di hari yang sama (same day delivery). Barang yang berangkat trip pagi (08.00 WIB) sudah tiba di Lahat sekitar pukul 13.00-14.00 WIB."
+    a: "Paket tiba dalam 5 hingga 6 jam di hari yang sama (same day delivery). Barang yang berangkat trip pukul 10.00 WIB sudah tiba di Lahat sekitar pukul 15.00-16.00 WIB."
   - q: "Barang apa saja yang bisa dikirimkan ke Lahat via travel?"
     a: "Dokumen lelang/kantor, akta notaris, makanan basah (pempek beku vakum), suku cadang darurat mesin/kendaraan, dan perlengkapan harian."
   - q: "Apakah paket dijemput langsung ke alamat pengirim di Palembang?"
@@ -35,9 +35,9 @@ Lincah Travel adalah layanan travel palembang yang sudah melayani koridor Barat 
 
 ### Titipan Bagasi Travel (Same Day 5-6 Jam)
 
-Paket ikut armada penumpang yang berangkat rutin setiap hari dari Palembang. Barang Anda masuk trip pagi, siang, atau malam, lalu diantar ke alamat penerima di Lahat. Cocok untuk muatan mendesak yang tidak bisa menunggu esok hari.
+Paket ikut armada penumpang yang berangkat rutin setiap hari dari Palembang. Barang Anda masuk trip pukul 10.00 atau 20.00 WIB, lalu diantar ke alamat penerima di Lahat. Cocok untuk muatan mendesak yang tidak bisa menunggu esok hari.
 
-Kami pernah mengirim BPKB dari dealer Palembang ke Lahat pukul 08.00. Penerima sudah memegang dokumen itu sebelum tutup jam kerja kantor notaris setempat. Kecepatan ini sulit didapat dari ekspedisi konvensional yang sistem transitnya berbeda.
+Kami pernah mengirim BPKB dari dealer Palembang ke Lahat pukul 10.00. Penerima sudah memegang dokumen itu sebelum tutup jam kerja kantor notaris setempat. Kecepatan ini sulit didapat dari ekspedisi konvensional yang sistem transitnya berbeda.
 
 **Barang yang cocok dititip:**
 - Makanan beku dan segar seperti pempek vakum, pindang patin, model ikan
@@ -55,12 +55,11 @@ Untuk muatan partai besar atau barang tidak mendesak, ekspedisi kargo darat lebi
 
 ## Jadwal Keberangkatan Armada
 
-Armada Lincah Travel rute Palembang-Lahat berangkat tiga kali sehari. Bagi pengirim, jam berangkat menentukan kapan paket tiba di Lahat.
+Armada Lincah Travel rute Palembang-Lahat berangkat dua kali sehari. Bagi pengirim, jam berangkat menentukan kapan paket tiba di Lahat.
 
 | Keberangkatan | Perkiraan Tiba di Lahat | Cocok untuk |
 |---|---|---|
-| 08.00 WIB | Sekitar 13.00-14.00 WIB | Dokumen dan makanan yang mau sampai siang |
-| 14.00 WIB | Sekitar 19.00-20.00 WIB | Kiriman sore, bukan keperluan mendesak |
+| 10.00 WIB | Sekitar 15.00-16.00 WIB | Dokumen dan makanan yang mau sampai sore hari |
 | 20.00 WIB | Keesokan pagi | Barang non-makanan, perjalanan tenang |
 
 Waktu tiba adalah estimasi berdasarkan durasi rute 5-6 jam. Kondisi jalan bisa memengaruhi, terutama di jalur industri sekitar Gelumbang hingga Muara Enim. Untuk paket yang harus tiba di hari yang sama, konfirmasikan dulu slot bagasi ke admin sebelum jam penjemputan.
@@ -169,7 +168,7 @@ Penerima memeriksa kondisi paket sebelum menerima. Jika ada kerusakan atau ketid
 ## Masalah Umum dan Solusinya
 
 **Keterlambatan di Jalur Lintas Tengah**
-Jalur Palembang-Lahat padat, terutama ruas Gelumbang hingga Muara Enim yang banyak truk tambang. Solusi: pilih trip pagi sebelum jam 08.00 supaya waktu tempuh lebih cepat 1-2 jam.
+Jalur Palembang-Lahat padat, terutama ruas Gelumbang hingga Muara Enim yang banyak truk tambang. Solusi: pilih trip pukul 10.00 supaya perjalanan masih terang dan waktu tempuh lebih cepat 1-2 jam.
 
 **Alamat di Luar Kota Lahat**
 Untuk kecamatan terpencil, sistem port-to-port lebih hemat. Barang diantar ke titik serah terima Lahat, penerima mengambil sendiri.

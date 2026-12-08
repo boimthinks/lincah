@@ -19,7 +19,7 @@ faq:
   - q: "Berapa jam perjalanan Palembang ke Empat Lawang?"
     a: "Sekitar 8 sampai 9 jam untuk jarak 330 km ke Tebing Tinggi. Untuk kecamatan di barat daya Empat Lawang, perjalanan bisa memakan 9 sampai 10 jam."
   - q: "Apa saja jam keberangkatan dari Palembang?"
-    a: "Ada tiga keberangkatan harian pukul 08.00, 15.00, dan 20.00 WIB. Trip pukul 20.00 tiba menjelang pagi, jadi cocok untuk yang ingin lanjut urusan keesokan harinya."
+    a: "Ada dua keberangkatan harian pukul 10.00 dan 20.00 WIB. Trip pukul 20.00 tiba menjelang pagi, jadi cocok untuk yang ingin lanjut urusan keesokan harinya."
   - q: "Apakah bisa diantar sampai desa di Empat Lawang?"
     a: "Bisa. Layanan door-to-door, pengantaran menyesuaikan alamat tujuan termasuk desa di wilayah kecamatan. Sebutkan nama desa dan patokan jalan saat memesan."
   - q: "Bedanya travel ke Tebing Tinggi dengan ke Empat Lawang apa?"
@@ -44,7 +44,7 @@ Bagi kami, perbedaan penyebutan itu tidak mengubah layanan. Travel Palembang yan
 
 Perjalanan ke Empat Lawang mengikuti koridor barat Sumatera Selatan. Dari Palembang, kendaraan bergerak ke Indralaya, lalu Gelumbang, Prabumulih, Muara Enim, Lahat, dan baru kemudian masuk ke wilayah Empat Lawang lewat Tebing Tinggi.
 
-Total jaraknya sekitar 330 km. Dengan kondisi jalan normal, waktu tempuh 8 sampai 9 jam. Itu berarti perjalanan ini bukan perjalanan yang bisa dikerjakan sambil mengantar urusan lain di hari yang sama. Kalau Anda berangkat pukul 08.00, tiba di Tebing Tinggi sekitar sore hari.
+Total jaraknya sekitar 330 km. Dengan kondisi jalan normal, waktu tempuh 8 sampai 9 jam. Itu berarti perjalanan ini bukan perjalanan yang bisa dikerjakan sambil mengantar urusan lain di hari yang sama. Kalau Anda berangkat pukul 10.00, tiba di Tebing Tinggi menjelang malam.
 
 Ruas yang paling melelahkan biasanya antara Lahat dan Tebing Tinggi. Jalannya menanjak, berkelok, dan cukup sempit di beberapa bagian. Pada musim hujan, kabut di kawasan perbukitan bisa membatasi jarak pandang, terutama bila berangkat sore atau malam.
 
@@ -54,13 +54,12 @@ Untuk konteks koridor yang sama, artikel [travel Palembang Tebing Tinggi Empat L
 
 | Jam Keberangkatan | Tarif per Kursi | Perkiraan Tiba di Tebing Tinggi |
 |---|---|---|
-| 08.00 WIB | Rp 200.000 | Sekitar pukul 17.00 WIB |
-| 15.00 WIB | Rp 200.000 | Sekitar pukul 24.00 WIB |
+| 10.00 WIB | Rp 200.000 | Sekitar pukul 19.00 WIB |
 | 20.00 WIB | Rp 200.000 | Sekitar pukul 05.00 WIB |
 
 Tarif Rp 200.000 berlaku untuk semua jam, tanpa biaya tambahan malam. Untuk kecamatan yang lebih jauh dari Tebing Tinggi, tarifnya tetap sama tetapi waktu tempuh bertambah 1 sampai 2 jam. Travel Palembang Empat Lawang menyesuaikan titik antar dengan alamat akhir Anda, bukan hanya berhenti di pusat kota.
 
-Trip pukul 20.00 banyak dipilih penumpang yang ingin tiba pagi hari. Caranya sederhana: tidur di perjalanan, lalu bangun sudah dekat tujuan. Tapi perlu dicatat, tidak semua orang nyaman tidur di kendaraan selama 9 jam. Kalau Anda termasuk yang sulit tidur di jalan, trip pagi lebih masuk akal meskipun harus mengorbankan satu hari.
+Trip pukul 20.00 banyak dipilih penumpang yang ingin tiba pagi hari. Caranya sederhana: tidur di perjalanan, lalu bangun sudah dekat tujuan. Tapi perlu dicatat, tidak semua orang nyaman tidur di kendaraan selama 9 jam. Kalau Anda termasuk yang sulit tidur di jalan, trip pukul 10.00 lebih masuk akal meskipun harus mengorbankan satu hari.
 
 ## Titik Jemput dan Pola Pengantaran
 

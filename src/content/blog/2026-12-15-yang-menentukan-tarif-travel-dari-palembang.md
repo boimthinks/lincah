@@ -36,7 +36,7 @@ Berikut hal-hal yang benar-benar menentukan angka pada daftar tarif.
 
 Peta digital menampilkan jarak paling pendek, bukan jalur yang benar-benar dilalui kendaraan.
 
-Contohnya rute Palembang ke Kayu Agung. Jaraknya sekitar 65 kilometer, tetapi tarifnya Rp 150.000 karena melewati jalur arteri tenggara melalui Indralaya, Tanjung Raja, dan Teluk Gelam. Jalur itu bukan jalan tol, sehingga waktu tempuh lebih lama dibanding jarak yang sama di tol.
+Contohnya rute Palembang ke Sekayu. Jaraknya sekitar 120 kilometer, tetapi tarifnya Rp 180.000 karena melewati lintas tengah melalui Simpang Betung dan Lais. Jalur itu bukan jalan tol, sehingga waktu tempuh lebih lama dibanding jarak yang sama di tol.
 
 Bandingkan dengan Palembang ke Indralaya yang hanya 45 menit melalui tol dengan tarif Rp 100.000. Jaraknya lebih pendek, jalurnya lebih cepat, dan tarifnya lebih rendah.
 

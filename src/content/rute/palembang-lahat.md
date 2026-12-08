@@ -3,7 +3,7 @@ from: palembang
 to: lahat
 price: 200000
 duration: 5 - 6 Jam
-departureTimes: ["08:00 WIB", "14:00 WIB", "20:00 WIB"]
+departureTimes: ["10:00 WIB", "20:00 WIB"]
 type: utama
 distance: 220 km
 description: Travel Palembang ke Lahat — 5-6 jam, Rp 200.000 via Lintas Sumatera. Door-to-door, armada AC, udara sejuk. Booking sekarang!
@@ -17,16 +17,15 @@ Lahat adalah kota di dataran tinggi Sumatera Selatan yang terkenal dengan perkeb
 *   **Armada untuk Dataran Tinggi:** Toyota Hiace Premio dengan reclining seat dan AC double blower memastikan kenyamanan selama perjalanan.
 *   **Layanan Door-to-Door:** Kami jemput Anda dari alamat di Palembang dan antar langsung ke hotel atau penginapan di Lahat.
 *   **Driver Berpengalaman:** Sopir kami ahli dalam mengemudi di jalan berkelok dan menanjak dengan aman.
-*   **Jadwal Fleksibel:** Tiga jadwal keberangkatan setiap hari.
+*   **Jadwal Tetap:** Dua jadwal keberangkatan setiap hari, pukul 10.00 dan 20.00 WIB.
 *   **Harga Kompetitif:** Rp 200.000 flat untuk layanan door-to-door.
 
 ## Jadwal Keberangkatan Palembang ke Lahat
 
 | Waktu | Keterangan |
 |-------|-----------|
-| 08.00 WIB | Pagi, tiba siang |
-| 14.00 WIB | Siang, tiba malam |
-| 20.00 WIB | Malam, perjalanan tenang |
+| 10.00 WIB | Pagi menjelang siang, tiba sore hari |
+| 20.00 WIB | Malam, tiba dini hari, perjalanan tenang |
 
 ## Armada yang Tersedia
 
@@ -36,7 +35,7 @@ Lahat adalah kota di dataran tinggi Sumatera Selatan yang terkenal dengan perkeb
 
 ## Tips Perjalanan ke Lahat
 
-1. Pilih jadwal pagi untuk menikmati pemandangan perkebunan teh sepanjang jalan.
+1. Pilih jadwal pukul 10.00 WIB untuk menikmati pemandangan perkebunan teh sepanjang jalan.
 2. Bawa jaket tebal karena suhu di Lahat bisa sangat dingin di malam hari.
 3. Pesan H-1, apalagi akhir pekan karena rute ini populer bagi wisatawan.
 4. Siapkan obat anti mabuk bila rentan pusing di jalan berkelok.

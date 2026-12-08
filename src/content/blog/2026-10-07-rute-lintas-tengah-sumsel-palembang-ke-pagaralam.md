@@ -20,7 +20,7 @@ faq:
   - q: "Kota apa saja yang dilewati sepanjang perjalanan?"
     a: "Perjalanan menyusuri koridor Lintas Tengah Sumatera secara berurutan melewati Palembang, Prabumulih, Muara Enim, Lahat, lalu membelok mendaki melalui Gumay Ulu dan Kota Agung hingga tiba di Pagaralam."
   - q: "Jadwal keberangkatan jam berapa yang paling disarankan?"
-    a: "Jadwal pagi pukul 08.00 WIB sangat disarankan bagi wisatawan yang ingin menikmati pemandangan alam perbukitan dan kebun teh Gunung Dempo di siang hari. Tersedia pula jadwal pukul 15.00 WIB dan 20.00 WIB."
+    a: "Jadwal pukul 10.00 WIB sangat disarankan bagi wisatawan yang ingin menikmati pemandangan alam perbukitan dan kebun teh Gunung Dempo saat hari masih terang. Tersedia pula jadwal malam pukul 20.00 WIB."
   - q: "Apakah armada sanggup melibas tanjakan curam di kawasan Endikat dan Gumay Ulu?"
     a: "Sangat sanggup. Lincah Travel hanya menerjunkan armada terawat seperti Toyota Hiace Premio dan Toyota Innova Reborn dengan pengemudi senior yang hafal teknik engine brake di medan tanjakan dan turunan curam."
   - q: "Bagaimana cara memesan tiket travel rute Palembang Pagaralam?"
@@ -88,10 +88,9 @@ Tarif tersebut sudah bersifat all-in:
 - Pengantaran sampai depan pintu hotel, vila, atau alamat tujuan di Pagaralam.
 - Bebas biaya tol dan tanpa pungutan biaya tambahan untuk bagasi standar.
 
-Jadwal keberangkatan tersedia tiga kali setiap hari:
-- **Pagi pukul 08.00 WIB:** Pilihan terbaik bagi wisatawan yang ingin menikmati pemandangan alam perbukitan dan hamparan kebun teh Gunung Dempo di siang hari.
-- **Sore pukul 15.00 WIB:** Waktu yang pas bagi pegawai atau pebisnis yang baru menyelesaikan jam kerja di Palembang dan ingin tiba di Pagaralam pada malam hari.
-- **Malam pukul 20.00 WIB:** Perjalanan tenang dan lengang. Penumpang dapat tidur beristirahat di kursi dan terbangun saat hawa sejuk Pagaralam menyambut di pagi hari.
+Jadwal keberangkatan tersedia dua kali setiap hari:
+- **Pukul 10.00 WIB:** Pilihan terbaik bagi wisatawan yang ingin menikmati pemandangan alam perbukitan dan hamparan kebun teh Gunung Dempo saat hari masih terang, tiba sore menjelang malam.
+- **Malam pukul 20.00 WIB:** Perjalanan tenang dan lengang. Penumpang dapat tidur beristirahat di kursi dan tiba di Pagaralam pada dini hari.
 
 ## Tips Menghadapi Jalur Berkelok Gumay Ulu
 

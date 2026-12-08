@@ -18,7 +18,7 @@ faq:
   - q: "Berapa jam perjalanan travel dari Palembang menuju Kikim?"
     a: "Perjalanan menempuh jarak sekitar 280 km melintasi Jalur Lintas Tengah Sumatera dengan durasi sekitar 7 hingga 8 jam."
   - q: "Jam berapa saja jadwal keberangkatan travel rute Kikim Lahat?"
-    a: "Tersedia tiga jadwal keberangkatan setiap hari: Pagi pukul 08.00 WIB, Siang pukul 14.00 WIB, dan Malam pukul 20.00 WIB."
+    a: "Tersedia dua jadwal keberangkatan setiap hari: pukul 10.00 WIB dan Malam pukul 20.00 WIB."
   - q: "Daerah mana saja di Kikim yang dijangkau pengantaran alamat?"
     a: "Pengantaran mencakup pemukiman utama di Kikim Timur (Bungamas dan sekitarnya), Kikim Tengah, Kikim Barat (Saung Naga), hingga jalan poros pemukiman di Kikim Selatan."
   - q: "Apakah rute travel Palembang ke Kikim melewati jalan tol?"
@@ -46,15 +46,14 @@ Tarif tersebut sudah mencakup penjemputan dari alamat asal di Palembang serta ja
 
 ## Pilihan jadwal keberangkatan harian
 
-Lincah Travel mengoperasikan tiga kali jadwal keberangkatan setiap hari agar penumpang leluasa menyesuaikan agenda kerja atau keluarga.
+Lincah Travel mengoperasikan dua kali jadwal keberangkatan setiap hari agar penumpang leluasa menyesuaikan agenda kerja atau keluarga.
 
 | Jam Berangkat | Perkiraan Tiba di Kikim | Karakteristik Perjalanan |
 |---|---|---|
-| 08.00 WIB | 15.00 - 16.00 WIB | Pemandangan jalan lintas terlihat jelas, cocok bagi keluarga |
-| 14.00 WIB | 21.00 - 22.00 WIB | Berangkat santai setelah jam kerja kantor atau urusan pagi |
+| 10.00 WIB | 17.00 - 18.00 WIB | Pemandangan jalan lintas terlihat jelas, cocok bagi keluarga |
 | 20.00 WIB | 03.00 - 04.00 WIB | Lalu lintas lebih lancar, penumpang bisa tidur sepanjang jalan |
 
-Jadwal pagi pada pukul 08.00 WIB menjadi pilihan favorit bagi mereka yang ingin tiba saat hari masih terang. Jadwal malam pukul 20.00 WIB banyak dipilih oleh pedagang maupun pekerja yang ingin langsung memulai aktivitas di Kikim pada pagi harinya.
+Jadwal pukul 10.00 WIB menjadi pilihan favorit bagi mereka yang ingin tiba saat hari masih terang. Jadwal malam pukul 20.00 WIB banyak dipilih oleh pedagang maupun pekerja yang ingin langsung memulai aktivitas di Kikim pada pagi harinya.
 
 ## Jalur perjalanan yang dilalui armada
 

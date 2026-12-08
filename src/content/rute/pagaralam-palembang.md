@@ -3,7 +3,7 @@ from: pagaralam
 to: palembang
 price: 250000
 duration: 7 - 8 Jam
-departureTimes: ["08:00 WIB", "15:00 WIB", "20:00 WIB"]
+departureTimes: ["10:00 WIB", "20:00 WIB"]
 type: sumatera selatan
 distance: 290 km
 description: Travel Pagaralam ke Palembang — 7-8 jam, Rp 250.000 via Lintas Sumatera. Door-to-door, armada AC, udara sejuk. Booking sekarang!
@@ -26,9 +26,8 @@ Pagaralam adalah kota di dataran tinggi Sumatera Selatan yang terkenal dengan ud
 
 | Waktu | Keterangan |
 |-------|-----------|
-| 08.00 WIB | Pagi hari, tiba sore |
-| 15.00 WIB | Sore hari, tiba malam |
-| 20.00 WIB | Malam hari, perjalanan tenang |
+| 10.00 WIB | Pagi menjelang siang, tiba sore menjelang malam |
+| 20.00 WIB | Malam hari, perjalanan tenang, tiba dini hari |
 
 ## Tips Perjalanan Pagaralam-Palembang
 

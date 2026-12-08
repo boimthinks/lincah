@@ -99,14 +99,14 @@ Palembang.
 - **Palembang – Muara Enim**: Tarif Rp 180.000 | Durasi 4 - 5 jam | Jadwal 08.00, 14.00, 17.00, 20.00 WIB via Tol Indraprabu & Lintas Tengah.
 - **Palembang – Ujan Mas**: Tarif Rp 140.000 | Durasi 3,5 - 4 jam | Jadwal 08.00, 13.00, 17.00 WIB.
 - **Palembang – Tanjung Enim**: Tarif Rp 180.000 | Durasi 4 - 5 jam | Jadwal 08.00, 14.00, 17.00, 20.00 WIB (Akses Tambang PTBA).
-- **Palembang – Lahat**: Tarif Rp 200.000 | Durasi 5 - 6 jam | Jadwal 08.00, 14.00, 20.00 WIB via Koridor Merapi.
+- **Palembang – Lahat**: Tarif Rp 200.000 | Durasi 5 - 6 jam | Jadwal 10.00, 20.00 WIB via Koridor Merapi.
 - **Palembang – Kikim**: Tarif Rp 200.000 | Durasi 7 - 8 jam | Jadwal 08.00, 14.00, 20.00 WIB.
 - **Palembang – Muara Beliti**: Tarif Rp 250.000 | Durasi 6 jam 40 menit | Jadwal 08.00, 14.00, 20.00 WIB.
 - **Palembang – Lubuklinggau**: Tarif Rp 200.000 | Durasi 7 - 8 jam | Jadwal 09.00, 16.00, 20.00 WIB.
 - **Palembang – Muara Lakitan**: Tarif Rp 200.000 | Durasi 5 - 6 jam | Jadwal 08.00, 10.00, 14.00, 20.00 WIB.
 - **Palembang – Muratara (Muara Rupit)**: Tarif Rp 280.000 | Durasi 8 jam 49 menit | Jadwal 08.00, 20.00 WIB. Door-to-door ke Rawas Ilir, Rawas Ulu, dan Nibung.
-- **Palembang – Tebing Tinggi (Empat Lawang)**: Tarif Rp 210.000 | Durasi 8 - 9 jam | Jadwal 09.00, 16.00, 21.00 WIB.
-- **Palembang – Empat Lawang**: Tarif Rp 200.000 | Durasi 8 - 9 jam | Jadwal 08.00, 15.00, 20.00 WIB (Door-to-door sampai desa di Tebing Tinggi, Pendopo, Muara Pinang, dan Lintang Kanan).
+- **Palembang – Tebing Tinggi (Empat Lawang)**: Tarif Rp 210.000 | Durasi 8 - 9 jam | Jadwal 10.00, 20.00 WIB.
+- **Palembang – Empat Lawang**: Tarif Rp 200.000 | Durasi 8 - 9 jam | Jadwal 10.00, 20.00 WIB (Door-to-door sampai desa di Tebing Tinggi, Pendopo, Muara Pinang, dan Lintang Kanan).
 - **Palembang – Pendopo Lintang**: Tarif Rp 230.000 | Durasi 8 - 9 jam | Jadwal 08.00, 15.00, 20.00 WIB.
 - **Palembang – Lintang Kanan**: Tarif Rp 260.000 | Durasi 9 - 10 jam | Jadwal 08.00, 15.00, 20.00 WIB.
 
@@ -120,7 +120,7 @@ Palembang.
 - **Palembang – Danau Ranau**: Tarif Rp 240.000 | Durasi 8 - 9 jam | Jadwal 08.00, 14.00, 20.00 WIB.
 
 ### Koridor Barat Daya (Wisata Alam)
-- **Palembang – Pagaralam**: Tarif Rp 250.000 | Durasi 7 - 8 jam | Jadwal 08.00, 15.00, 20.00 WIB (Kawasan Wisata Kebun Teh Gunung Dempo).
+- **Palembang – Pagaralam**: Tarif Rp 250.000 | Durasi 7 - 8 jam | Jadwal 10.00, 20.00 WIB (Kawasan Wisata Kebun Teh Gunung Dempo).
 
 ### Koridor Utara & Musi Banyuasin (Lintas Timur)
 - **Palembang – Betung**: Tarif Rp 180.000 | Durasi 3 - 4 jam | Jadwal 08.00, 14.00, 17.00, 20.00 WIB.
@@ -134,7 +134,6 @@ Palembang.
 - **Palembang – PALI (Talang Ubi / Pendopo)**: Tarif Rp 160.000 | Durasi 3,5 - 4 jam | Jadwal 08.00, 13.00, 17.00, 21.00 WIB.
 
 ### Koridor Tenggara & Pesisir
-- **Palembang – Kayu Agung (OKI)**: Tarif Rp 150.000 | Durasi 1,5 jam | Jadwal setiap jam (07.00 - 18.00 WIB).
 - **Palembang – Pelabuhan Tanjung Api-api (TAA)**: Tarif Rp 150.000 | Durasi 1 jam 55 menit | Jadwal 06.00, 09.00, 13.00, 16.00 WIB (Sambungan tiket kapal feri ke Pulau Bangka / Muntok).
 
 ### Koridor Antar-Provinsi (Jambi & Lampung)

@@ -1,28 +1,27 @@
 ---
 title: "Rekap Harga Travel Sumatera 2026"
-judul_seo: "Rekap Harga Travel Palembang ke 10 Kota Sumatera Selatan 2026"
+judul_seo: "Rekap Harga Travel Palembang ke 9 Kota Sumatera Selatan 2026"
 slug: "rekap-harga-travel-sumatera-selatan-2026"
-description: "Rekap tarif travel Palembang ke 10 kota 2026, mulai Rp50.000. Cek harga & durasi Baturaja, Jambi, Lampung. Pesan via WhatsApp 0813-6923-1893."
+description: "Rekap tarif travel Palembang ke 9 kota 2026, mulai Rp50.000. Cek harga & durasi Baturaja, Jambi, Lampung. Pesan via WhatsApp 0813-6923-1893."
 pubDate: "2026-08-06"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitKodktyiYJD5W9W930oqgQv7aMI3aSFgkBCNP5RNb8-R2DPUZiwH4L4-JUmOXyAT29fTE2NyfAkxvNufgJccJ40-iermwHVSwjSeoTZtSToKwqbLNNUj6Tokf_5D4sSHQLcFEFgaleTo2_7-hS-CE0l-g5Qi8QbbxGOO9FVqjR-OO4j5DdbHwDToHzaQ8/s600/travel-palembang-seumsel.webp"
 kategori: "rute"
-pengantar: "Sebelum memesan travel, hampir semua orang bertanya hal yang sama: berapa tarifnya? Artikel ini merangkum harga travel door-to-door dari Palembang ke 10 kota favorit di Sumatera Selatan tahun 2026, lengkap dengan durasi dan jadwalnya, supaya Anda tidak perlu membuka-buka satu per satu."
+pengantar: "Sebelum memesan travel, hampir semua orang bertanya hal yang sama: berapa tarifnya? Artikel ini merangkum harga travel door-to-door dari Palembang ke 9 kota favorit di Sumatera Selatan tahun 2026, lengkap dengan durasi dan jadwalnya, supaya Anda tidak perlu membuka-buka satu per satu."
 kesimpulan: "Kalau rute yang Anda tuju tidak ada di tabel rekap ini, jangan ragu bertanya. Hubungi admin Lincah Travel di WhatsApp 0813-6923-1893, sebutkan kota tujuan dan tanggal keberangkatan, nanti dijawab dengan tarif pasti untuk rute tersebut."
 tags: ["travel palembang", "harga travel", "rekap tarif", "travel sumatera selatan"]
 ---
 
 Minggu lalu seorang pelanggan bertanya lewat WhatsApp: "Besok pagi ke Baturaja berapa, Kak?" Lima menit kemudian dia bertanya lagi, "Kalau ke Lubuklinggau beda berapa?" Pola seperti ini sering kami temui. Banyak orang sibuk membanding-bandingkan tarif travel dari satu pool ke pool lain, padahal ujungnya tetap bertanya ke admin.
 
-Artikel ini merangkum tarif resmi Lincah Travel untuk rute dari Palembang ke 10 kota yang paling sering ditanyakan, ditambah beberapa tujuan lain yang jarang dicari. Angkanya diambil dari daftar tarif yang berlaku tahun 2026. Durasi yang tercantum adalah estimasi normal, bisa lebih lambat saat macet atau hujan deras.
+Artikel ini merangkum tarif resmi Lincah Travel untuk rute dari Palembang ke 9 kota yang paling sering ditanyakan, ditambah beberapa tujuan lain yang jarang dicari. Angkanya diambil dari daftar tarif yang berlaku tahun 2026. Durasi yang tercantum adalah estimasi normal, bisa lebih lambat saat macet atau hujan deras.
 
-## Ringkasan tarif 10 rute favorit
+## Ringkasan tarif 9 rute favorit
 
-Berikut 10 rute yang paling sering kami layani, diurutkan dari yang termurah.
+Berikut 9 rute yang paling sering kami layani, diurutkan dari yang termurah.
 
 | Tujuan | Harga | Durasi |
 |---|---|---|
-| Kayu Agung | Rp 150.000 | 1,5 jam |
 | Prabumulih | Rp 130.000 | 2 jam |
 | Sekayu | Rp 180.000 | 3 jam |
 | Baturaja | Rp 200.000 | 4-5 jam |
@@ -41,9 +40,7 @@ Catatan kecil untuk tabel di atas: ini semua tarif door-to-door. Kalau Anda hany
 
 Perjalanan yang masih satu kawasan Palembang adalah yang paling ringan.
 
-Kayu Agung bisa ditempuh 1,5 jam lewat jalur arteri tenggara dengan tarif Rp 150.000. Keberangkatan setiap jam mulai pukul 07.00 sampai 18.00 WIB. Rute ini dipakai banyak orang yang bekerja di Palembang tapi tinggal di OKI. Informasi lengkapnya ada di artikel [travel Palembang Kayu Agung](/blog/travel-palembang-kayu-agung-door-to-door).
-
-Prabumulih sedikit lebih jauh, Rp 130.000 untuk 2 jam, dengan jadwal setiap jam dari 07.00 sampai 21.00 WIB. Buat yang pulang kampung akhir pekan atau dinas ke lapangan, rute ini yang paling ramai.
+Prabumulih adalah salah satunya, Rp 130.000 untuk 2 jam, dengan jadwal setiap jam dari 07.00 sampai 21.00 WIB. Buat yang pulang kampung akhir pekan atau dinas ke lapangan, rute ini yang paling ramai.
 
 Ada satu lagi yang sering ditanyakan mahasiswa baru: Indralaya, Rp 100.000, 45 menit. Keberangkatan setiap jam dari pagi sampai malam. Karena jalurnya pendek, armada yang kami turunkan biasanya Avanza atau Innova.
 
@@ -85,7 +82,7 @@ Selain 10 rute di atas, masih ada tujuan lain yang tarifnya perlu Anda tahu. Rin
 | Bayung Lencir | Rp 200.000 | 4-5 jam |
 | Danau Ranau | Rp 240.000 | 8-9 jam |
 | Kikim | Rp 250.000 | 7-8 jam |
-| Tebing Tinggi | Rp 350.000 | 8-9 jam |
+| Tebing Tinggi | Rp 210.000 | 8-9 jam |
 | Talang Padang | Rp 400.000 | 10-12 jam |
 | Muara Bulian | Rp 400.000 | 7 jam |
 | Kuala Tungkal | Rp 400.000 | 10-11 jam |
@@ -129,7 +126,7 @@ Rp 300.000 dengan waktu tempuh 4-5 jam via Tol Trans Sumatera. Keberangkatan puk
 
 ### Rute mana yang paling murah?
 
-Kayu Agung Rp 150.000 dengan waktu tempuh 1,5 jam dan Prabumulih Rp 130.000 (2 jam). Rute dekat lainnya seperti Indralaya Rp 100.000 via tol.
+Indralaya Rp 100.000 untuk 45 menit dan Prabumulih Rp 130.000 (2 jam). Rute dekat lainnya seperti Baturaja Rp 200.000 via Prabumulih.
 
 ### Bisakah berangkat malam untuk rute jauh?
 

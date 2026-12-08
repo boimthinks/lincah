@@ -70,7 +70,7 @@ Gunakan data ini sebagai social proof dalam artikel:
 | **Palembang-Pendopo Lintang** | 8-9 jam | - | Rp 230.000 | Empat Lawang |
 | **Palembang-Kikim** | 7-8 jam | - | Rp 200.000 | Lahat |
 | **Palembang-Indralaya** | 45 menit | Tol | Rp 100.000 | Akses Kampus UNSRI |
-| **Palembang-Kayu Agung** | 1,5 jam | Jalur arteri tenggara (Indralaya - Tanjung Raja - Teluk Gelam) | Rp 150.000 | Ibukota OKI, komuter harian, 65 km |
+| **Palembang-Kayu Agung** | ~~1,5 jam~~ | **RUTE DITUTUP** | - | Dihapus 2026-12-08, 301 ke `/travel` |
 | **Palembang-Muara Beliti** | 6 jam 40 menit | Lintas Tengah (tol Indraprabu) | Rp 250.000 | Ibukota Musi Rawas, urusan Pemkab & niaga |
 | **Palembang-Talang Padang** | 10-12 jam | Tol Trans-Sumatera (Terpeka) - Pringsewu | Rp 400.000 | Lampung Barat, perantau & pebisnis kopi |
 | **Palembang-Tugumulyo** | 7-8 jam | Tol Indraprabu - Lintas OKU Timur | Rp 180.000 | Sentra pangan OKU Timur, transmigrasi |
@@ -235,7 +235,7 @@ Validasi ini WAJIB dilakukan saat meminta saran judul ATAU menulis artikel.
 | Palembang-Pagaralam | ✅ Ada | `2026-07-31-travel-palembang-pagaralam.md` |
 | Palembang-Danau Ranau | ✅ Ada | `2026-06-19-perjalanan-danau-ranau.md` |
 | Palembang-Betung | ✅ Ada | `2026-06-21-travel-palembang-ke-betung-rekomendasi-hotel.md` |
-| Palembang-Kayu Agung | ✅ Ada | `2026-08-03-travel-palembang-kayu-agung.md` |
+| Palembang-Kayu Agung | ❌ Ditutup | ~~`2026-08-03-travel-palembang-kayu-agung.md`~~ dihapus 2026-12-08, 301 ke `/travel` |
 | Palembang-Kuala Tungkal | ✅ Ada | `2026-08-02-travel-palembang-kuala-tungkal.md` |
 | Palembang-Muara Enim | ✅ Ada | `2026-08-04-travel-palembang-muara-enim.md` |
 | Palembang-Lahat | ✅ Ada | `2026-08-06-travel-palembang-lahat.md` |

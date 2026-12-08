@@ -20,7 +20,7 @@ faq:
   - q: "Berapa kisaran ongkos kirim paket ke Tebing Tinggi?"
     a: "Ongkos kirim paket disamakan dengan tarif travel passenger reguler rute Palembang Tebing Tinggi. Selama paket muat di bagasi dan tidak melebihi satu bangku penumpang, dokumen maupun muatan kardus dibayar dengan nominal yang sama."
   - q: "Kapan batas waktu penyerahan paket agar tiba di hari yang sama?"
-    a: "Supaya barang Anda terkirim di hari yang sama, serahkan paket ke pool atau jadwalkan penjemputan alamat minimal satu jam sebelum trip pagi pukul 08.00 WIB atau trip siang pukul 13.00 WIB."
+    a: "Supaya barang Anda terkirim di hari yang sama, serahkan paket ke pool atau jadwalkan penjemputan alamat minimal satu jam sebelum trip pukul 10.00 WIB."
   - q: "Bagaimana cara pengemasan untuk barang pecah belah atau cairan?"
     a: "Barang pecah belah wajib dibalut bubble wrap tebal dan dimasukkan ke kardus kokoh berlapis lakban rapat. Jika berisi cairan atau makanan beku, gunakan wadah kedap air dan laporkan ke petugas saat penyerahan."
 ---
@@ -58,10 +58,8 @@ Tabel berikut memuat rincian jadwal trip keberangkatan dan estimasi waktu paket 
 
 | Jadwal Trip Palembang | Estimasi Tiba di Tebing Tinggi | Prioritas Peruntukan Muatan |
 |---|---|---|
-| Trip Pagi (08.00 - 09.00 WIB) | 15.30 - 16.30 WIB | Berkas dinas kantor, pasokan medis apotek, pempek beku konsumsi sore |
-| Trip Siang (13.00 - 14.00 WIB) | 20.30 - 21.30 WIB | Suku cadang bengkel untuk pagi berikutnya, barang kiriman toko |
-| Trip Sore (17.00 - 18.00 WIB) | Tengah Malam / 01.00 WIB | Kiriman darurat malam, paket peralatan kerja teknisi lapangan |
-| Trip Malam (20.00 - 21.00 WIB) | Pagi Hari (04.00 - 05.00 WIB) | Dokumen persiapan operasional pagi, paket belanjaan grosir pedagang pasar |
+| Trip Pukul 10.00 WIB | 17.30 - 18.30 WIB | Berkas dinas kantor, pasokan medis apotek, pempek beku konsumsi malam |
+| Trip Malam Pukul 20.00 WIB | Pagi Hari (04.00 - 05.00 WIB) | Dokumen persiapan operasional pagi, paket belanjaan grosir pedagang pasar |
 
 Perjalanan darat dapat mengalami penyesuaian waktu saat terjadi perbaikan jalan berkala di kawasan Lintas Tengah atau antrean perlintasan kereta pengangkut batubara di koridor Muara Enim. Sopir kami selalu memantau kondisi jalan terkini agar paket dapat terantar seefisien mungkin.
 

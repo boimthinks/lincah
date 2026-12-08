@@ -3,7 +3,7 @@ from: empat lawang
 to: palembang
 price: 200000
 duration: 8 - 9 Jam
-departureTimes: ["09:00 WIB", "16:00 WIB", "21:00 WIB"]
+departureTimes: ["10:00 WIB", "20:00 WIB"]
 type: sumatera selatan
 distance: 330 km
 description: Travel Empat Lawang ke Palembang 8-9 jam Rp 200.000 door-to-door. Jemput di rumah di Tebing Tinggi dan desa sekitar. Pesan via WhatsApp!
@@ -32,11 +32,10 @@ Estimasi total waktu 8 sampai 9 jam. Penjemputan di desa yang jauh dari jalan na
 
 | Jam | Penjemputan | Perkiraan Tiba di Palembang |
 |---|---|---|
-| **09.00 WIB** | 07.30 – 08.30 | Sore hingga menjelang maghrib |
-| **16.00 WIB** | 14.30 – 15.30 | Lewat tengah malam |
-| **21.00 WIB** | 19.30 – 20.30 | Pagi hari, jalan lebih lengang |
+| **10.00 WIB** | 08.30 – 09.30 | Sore menjelang malam |
+| **20.00 WIB** | 18.30 – 19.30 | Dini hari menjelang subuh, jalan lebih lengang |
 
-Jadwal pagi paling sering dipilih penumpang yang harus sampai di Palembang pada hari yang sama untuk berobat atau rapat.
+Jadwal pukul 10.00 WIB paling sering dipilih penumpang yang ingin tiba di Palembang pada hari yang sama.
 
 ## Wilayah Penjemputan
 

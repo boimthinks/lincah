@@ -20,7 +20,7 @@ faq:
   - q: "Berapa harga tiket travel Palembang Pagaralam door to door?"
     a: "Tarif flat tiket travel Palembang Pagaralam adalah Rp250.000 per orang sekali jalan, all-in sudah termasuk penjemputan alamat di Palembang, tol, dan pengantaran sampai hotel/villa di Pagaralam."
   - q: "Kapan saja jadwal keberangkatan travel Palembang Pagaralam?"
-    a: "Lincah Travel melayani tiga kali keberangkatan harian, yaitu trip pagi pukul 08.00 WIB, trip sore pukul 15.00 WIB, dan trip malam pukul 20.00 WIB."
+    a: "Lincah Travel melayani dua kali keberangkatan harian, yaitu trip pukul 10.00 WIB dan trip malam pukul 20.00 WIB."
   - q: "Rute mana saja yang dilintasi armada menuju Pagaralam?"
     a: "Armada melaju via Tol Palembang-Prabumulih, melintasi Kota Prabumulih, Muara Enim, Lahat, lalu menanjak perbukitan ke dataran tinggi Kota Pagaralam."
   - q: "Apakah penumpang dijemput langsung ke alamat rumah di Palembang?"
@@ -51,17 +51,14 @@ Berikut jadwal dan tarif resmi untuk rute Palembang-Pagaralam:
 
 | Keberangkatan | Harga Tiket | Durasi |
 |---|---|---|
-| 08:00 WIB | Rp 250.000 | 7-8 Jam |
-| 15:00 WIB | Rp 250.000 | 7-8 Jam |
+| 10:00 WIB | Rp 250.000 | 7-8 Jam |
 | 20:00 WIB | Rp 250.000 | 7-8 Jam |
 
 Harga Rp 250.000 sudah all-in — penjemputan dari alamat Anda di Palembang, biaya tol, dan antar langsung ke tujuan di Pagaralam. Tidak ada biaya tersembunyi untuk bagasi atau pemberhentian istirahat.
 
 ### Tips Memilih Jadwal
 
-**Jadwal 08.00 WIB** adalah favorit. Anda akan melewati jalur pegunungan di siang hari saat pemandangan paling jelas — hamparan kebun teh dan kabut tipis di kejauhan. Tiba sore hari, suhu sudah mulai turun, pas untuk langsung check-in penginapan.
-
-**Jadwal 15.00 WIB** cocok untuk Anda yang masih bekerja setengah hari. Berangkat setelah jam kantor, tiba malam hari dengan udara yang sudah sangat sejuk. Sarapan pagi berikutnya di kota dingin adalah bonus tersendiri.
+**Jadwal 10.00 WIB** adalah favorit. Anda akan melewati jalur pegunungan saat hari masih terang, dengan pemandangan kebun teh dan kabut tipis di kejauhan. Tiba sore menjelang malam, suhu sudah mulai turun, pas untuk langsung check-in penginapan.
 
 **Jadwal 20.00 WIB** untuk yang suka perjalanan tenang. Jalanan malam lebih sepi, cuaca sejuk, dan Anda bisa tidur nyenyak di kursi sambil menunggu tiba di Pagaralam dini hari.
 
@@ -133,7 +130,7 @@ Jalan berkelok menuju Pagaralam bisa menguji kesabaran perut Anda. Kalau mudah m
 
 ### Pilih Jadwal Pagi untuk Pemandangan
 
-Kalau bisa bangun pagi, jadwal 08.00 WIB memberi Anda bonus: pemandangan pegunungan dan kebun teh terbaik sepanjang perjalanan. Ini salah satu rute paling fotogenik di Sumatera Selatan.
+Kalau bisa berangkat pagi, jadwal 10.00 WIB memberi Anda bonus: pemandangan pegunungan dan kebun teh terbaik sepanjang perjalanan. Ini salah satu rute paling fotogenik di Sumatera Selatan.
 
 ### Sediakan Uang Tunai
 

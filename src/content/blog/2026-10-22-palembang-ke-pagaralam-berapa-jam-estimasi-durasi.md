@@ -24,7 +24,7 @@ faq:
   - q: "Berapa harga tiket travel Palembang ke Pagaralam door to door?"
     a: "Ongkos tiket travel reguler Lincah Travel adalah flat Rp250.000 per orang, sudah mencakup fasilitas jemput di alamat asal Palembang, tarif tol, dan antar sampai ke villa atau rumah di Pagaralam."
   - q: "Kapan jadwal keberangkatan travel Palembang ke Pagaralam?"
-    a: "Tersedia tiga jadwal keberangkatan setiap hari, yakni trip pagi pukul 08.00 WIB, trip sore pukul 15.00 WIB, dan trip malam pukul 20.00 WIB."
+    a: "Tersedia dua jadwal keberangkatan setiap hari, yakni trip pukul 10.00 WIB dan trip malam pukul 20.00 WIB."
 ---
 
 Mengetahui estimasi Palembang ke Pagaralam berapa jam sangat dibutuhkan bagi wisatawan maupun masyarakat yang hendak bepergian ke dataran tinggi Sumatera Selatan. Kota Pagaralam yang berada di lereng Gunung Dempo menyajikan hawa sejuk perkebunan teh, sangat kontras dengan udara hangat Kota Palembang. Perjalanan menuju kota wisata ini menempuh jarak sekitar 290 kilometer melintasi beragam karakter medan jalan raya.
@@ -104,10 +104,9 @@ Menempuh jarak 290 kilometer dengan waktu tempuh 7 hingga 8 jam membutuhkan keny
 
 ## Jadwal Keberangkatan dan Reservasi Tiket Lincah Travel
 
-Lincah Travel menyediakan tiga pilihan waktu keberangkatan reguler setiap hari dari Palembang menuju Pagaralam:
+Lincah Travel menyediakan dua pilihan waktu keberangkatan reguler setiap hari dari Palembang menuju Pagaralam:
 
-* Keberangkatan Pagi pukul 08.00 WIB: Sangat cocok bagi Anda yang ingin menikmati pemandangan alam perbukitan Lahat dan kebun teh Pagaralam saat hari masih terang.
-* Keberangkatan Sore pukul 15.00 WIB: Waktu ideal bagi pekerja atau mahasiswa yang baru menyelesaikan aktivitas kantor dan perkuliahan di Palembang.
-* Keberangkatan Malam pukul 20.00 WIB: Pilihan tepat bagi Anda yang ingin tidur sepanjang perjalanan dan tiba di Pagaralam saat fajar menjelang.
+* Keberangkatan Pukul 10.00 WIB: Sangat cocok bagi Anda yang ingin menikmati pemandangan alam perbukitan Lahat dan kebun teh Pagaralam saat hari masih terang.
+* Keberangkatan Malam pukul 20.00 WIB: Pilihan tepat bagi Anda yang ingin tidur sepanjang perjalanan dan tiba di Pagaralam saat dini hari menjelang subuh.
 
 Tarif tiket travel reguler Palembang ke Pagaralam dipatok flat Rp250.000 per orang sudah termasuk akses jalan tol dan layanan antar jemput alamat. Anda cukup menghubungi layanan pelanggan Lincah Travel melalui WhatsApp di nomor 0813-6923-1893 untuk memesan kursi, menentukan jadwal, dan mengonfirmasi alamat penjemputan.

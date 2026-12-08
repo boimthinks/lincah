@@ -3,7 +3,7 @@ from: palembang
 to: pagaralam
 price: 250000
 duration: 7 - 8 Jam
-departureTimes: ["08:00 WIB", "15:00 WIB", "20:00 WIB"]
+departureTimes: ["10:00 WIB", "20:00 WIB"]
 type: utama
 distance: 290 km
 description: Travel Palembang ke Pagaralam — 7-8 jam, Rp 250.000. Door-to-door, armada AC, udara sejuk Gunung Dempo. Booking sekarang!
@@ -34,13 +34,12 @@ Bagi Anda yang berhenti lebih dulu di jalur induknya, tersedia juga layanan [tra
 
 | Waktu | Keterangan |
 |-------|-----------|
-| 08.00 WIB | Keberangkatan pagi, tiba sore, ideal untuk menikmati pemandangan Gunung Dempo di siang hari |
-| 15.00 WIB | Keberangkatan sore, tiba malam, cocok untuk mereka yang ingin berangkat setelah bekerja |
-| 20.00 WIB | Keberangkatan malam, perjalanan tenang, udara sejuk di malam hari |
+| 10.00 WIB | Keberangkatan pagi menjelang siang, tiba sore menjelang malam |
+| 20.00 WIB | Keberangkatan malam, perjalanan tenang, tiba dini hari |
 
 ## Tips Perjalanan ke Pagaralam
 
-1. **Pilih jadwal pagi** (08.00 WIB) untuk menikmati pemandangan Gunung Dempo dan perkebunan teh sepanjang jalan.
+1. **Pilih jadwal 10.00 WIB** untuk menikmati pemandangan Gunung Dempo dan perkebunan teh di siang hari.
 2. **Bawa jaket tebal**: suhu di Pagaralam bisa sangat dingin, terutama di malam hari dan pagi buta.
 3. **Pesan H-1** terutama di akhir pekan dan hari libur, rute ini sangat populer bagi wisatawan.
 4. **Bawa obat mabuk perjalanan**: jalan berkelok-kelok bisa memicu mabuk bagi sebagian orang.

@@ -3,7 +3,7 @@ from: kikim
 to: palembang
 price: 200000
 duration: 7 - 8 Jam
-departureTimes: ["08:00 WIB", "14:00 WIB", "20:00 WIB"]
+departureTimes: ["10:00 WIB", "20:00 WIB"]
 type: sumatera selatan
 distance: 280 km
 description: Travel Kikim ke Palembang — 7-8 jam, Rp 200.000. Door-to-door, armada AC, driver berpengalaman. Booking sekarang!
@@ -23,8 +23,7 @@ Kikim adalah wilayah di Kabupaten Lahat yang kaya akan kebun kopi dan pemandanga
 
 | Waktu | Keterangan |
 |-------|-----------|
-| 08.00 WIB | Pagi → Tiba siang |
-| 14.00 WIB | Siang → Tiba malam |
+| 10.00 WIB | Pagi menjelang siang → Tiba sore |
 | 20.00 WIB | Malam → Perjalanan tenang |
 
 ## Tips Perjalanan

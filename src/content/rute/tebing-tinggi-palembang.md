@@ -3,10 +3,10 @@ from: tebing tinggi
 to: palembang
 price: 210000
 duration: 8 - 9 Jam
-departureTimes: ["09:00 WIB", "16:00 WIB", "21:00 WIB"]
+departureTimes: ["10:00 WIB", "20:00 WIB"]
 type: sumatera selatan
 distance: 310 km
-description: Travel Tebing Tinggi ke Palembang 8-9 jam Rp 210.000 via Lintas Sumatera. Door-to-door armada Hiace Premio. Jadwal 09.00, 16.00, 21.00 WIB. Booking 0813-6923-1893.
+description: Travel Tebing Tinggi ke Palembang 8-9 jam Rp 210.000 via Lintas Sumatera. Door-to-door armada Hiace Premio. Jadwal 10.00, 20.00 WIB. Booking 0813-6923-1893.
 img: src\content\city-images.md
 ---
 
@@ -28,9 +28,8 @@ Palembang sebagai pusat layanan publik menawarkan fasilitas yang tidak tersedia 
 
 | Waktu | Keterangan |
 |-------|-----------|
-| 09.00 WIB | Pagi hari, tiba sore, pas untuk meeting |
-| 16.00 WIB | Sore hari, tiba malam, selesai dinas |
-| 21.00 WIB | Malam hari, perjalanan tenang dan sejuk |
+| 10.00 WIB | Pagi menjelang siang, tiba sore, pas untuk urusan keesokan hari |
+| 20.00 WIB | Malam hari, perjalanan tenang dan sejuk, tiba dini hari |
 
 ## Armada untuk Rute Tebing Tinggi-Palembang
 

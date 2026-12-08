@@ -3,7 +3,7 @@ from: palembang
 to: empat lawang
 price: 200000
 duration: 8 - 9 Jam
-departureTimes: ["08:00 WIB", "15:00 WIB", "20:00 WIB"]
+departureTimes: ["10:00 WIB", "20:00 WIB"]
 type: sumatera selatan
 distance: 330 km
 description: Travel Palembang ke Empat Lawang 8-9 jam Rp 200.000 door-to-door via Lintas Tengah. Jemput di rumah, antar sampai desa. Booking via WhatsApp!
@@ -34,9 +34,8 @@ Jalur Lahat–Empat Lawang punya tanjakan panjang dan tikungan tajam. Driver kam
 
 | Jam | Penjemputan | Catatan |
 |---|---|---|
-| **08.00 WIB** | 06.30 – 07.30 | Tiba sore, masih sempat beres urusan kantor |
-| **15.00 WIB** | 13.30 – 14.30 | Tiba lewat tengah malam, cocok usai jam kerja |
-| **20.00 WIB** | 18.30 – 19.30 | Perjalanan malam, kabin sejuk untuk tidur |
+| **10.00 WIB** | 08.30 – 09.30 | Tiba sore menjelang malam |
+| **20.00 WIB** | 18.30 – 19.30 | Perjalanan malam, tiba dini hari menjelang subuh |
 
 ## Titik Turun yang Sering Dipesan
 

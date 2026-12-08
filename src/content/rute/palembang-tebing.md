@@ -3,7 +3,7 @@ from: palembang
 to: tebing tinggi
 price: 210000
 duration: 8 - 9 Jam
-departureTimes: ["09:00 WIB", "16:00 WIB", "21:00 WIB"]
+departureTimes: ["10:00 WIB", "20:00 WIB"]
 type: sumatera selatan
 distance: 310 km
 description: Travel Palembang ke Tebing Tinggi Empat Lawang — 8-9 jam Rp 210.000 via Lintas Tengah Sumatera. Door-to-door, armada Hiace Premio & Innova. Booking 0813-6923-1893.
@@ -28,9 +28,8 @@ Menyusuri koridor Lintas Tengah Sumatera melewati Prabumulih, Muara Enim, dan La
 
 | Waktu | Keterangan |
 |-------|-----------|
-| 09.00 WIB | Pagi hari, tiba sore di Empat Lawang, nyaman untuk check-in atau istirahat |
-| 16.00 WIB | Sore hari, perjalanan sejuk menjelang malam |
-| 21.00 WIB | Malam hari, minim hambatan lalu lintas, tidur lelap hingga tujuan |
+| 10.00 WIB | Pagi menjelang siang, tiba sore di Empat Lawang, nyaman untuk check-in atau istirahat |
+| 20.00 WIB | Malam hari, minim hambatan lalu lintas, tiba dini hari, tidur lelap hingga tujuan |
 
 ## Armada untuk Rute Palembang-Tebing Tinggi
 

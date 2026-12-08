@@ -61,7 +61,7 @@ Layanan travel door to door menempuh perjalanan darat sekitar 5 hingga 6 jam pad
 
 Kereta api memiliki jadwal yang tetap dan jumlah perjalanan terbatas setiap hari. Penumpang perlu menyesuaikan agenda dengan jam keberangkatan yang tersedia, serta membeli tiket lebih awal pada periode ramai.
 
-Travel Lincah Travel menyediakan tiga pilihan keberangkatan reguler setiap hari, yaitu pagi pukul 08.00 WIB, siang pukul 14.00 WIB, dan malam pukul 20.00 WIB. Fleksibilitas ini membantu penumpang yang baru menyelesaikan urusan di Palembang atau ingin tiba di Lahat pada waktu tertentu tanpa bergantung pada satu jadwal tunggal.
+Travel Lincah Travel menyediakan dua pilihan keberangkatan reguler setiap hari, yaitu pukul 10.00 WIB dan malam pukul 20.00 WIB. Pilihan ini membantu penumpang yang baru menyelesaikan urusan di Palembang atau ingin tiba di Lahat pada waktu tertentu tanpa bergantung pada satu jadwal tunggal.
 
 ## Kenyamanan, barang bawaan, dan akses tujuan
 

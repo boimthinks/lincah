@@ -3,7 +3,7 @@ from: palembang
 to: kikim
 price: 200000
 duration: 7 - 8 Jam
-departureTimes: ["08:00 WIB", "14:00 WIB", "20:00 WIB"]
+departureTimes: ["10:00 WIB", "20:00 WIB"]
 type: sumatera selatan
 distance: 280 km
 description: Travel Palembang ke Kikim (Lahat) — 7-8 jam, Rp 200.000. Door-to-door, armada AC, driver berpengalaman. Booking sekarang!
@@ -25,8 +25,7 @@ Rute ini memang menantang, tapi kami menawarkan perjalanan yang lebih nyaman:
 
 | Waktu | Keterangan |
 |-------|-----------|
-| 08.00 WIB | Pagi, tiba sore |
-| 14.00 WIB | Siang, tiba malam |
+| 10.00 WIB | Pagi menjelang siang, tiba sore |
 | 20.00 WIB | Malam, tiba pagi |
 
 ## Armada yang Tersedia

@@ -57,9 +57,8 @@ Waktu tempuh normal mobil travel adalah 7 hingga 8 jam. Tabel berikut memberikan
 
 | Trip Keberangkatan dari Palembang | Perkiraan Paket Tiba di Pagaralam | Rekomendasi Jenis Barang Titipan |
 |---|---|---|
-| Trip Pagi (Pukul 08.00 - 09.00 WIB) | Pukul 16.00 - 17.00 WIB Sore | Pempek beku kemasan vakum, berkas kantor, sampel laboratorium |
-| Trip Siang (Pukul 14.00 WIB) | Pukul 21.00 - 22.00 WIB Malam | Belanjaan toko, pakaian titipan keluarga, perlengkapan dinas |
-| Trip Malam (Pukul 20.00 WIB) | Pukul 04.00 - 05.00 WIB Subuh | Suku cadang darurat bengkel, logistik panen pagi, barang proyek |
+| Trip Pukul 10.00 WIB | Pukul 17.00 - 18.00 WIB Sore | Pempek beku kemasan vakum, berkas kantor, sampel laboratorium |
+| Trip Malam Pukul 20.00 WIB | Pukul 04.00 - 05.00 WIB Subuh | Suku cadang darurat bengkel, logistik panen pagi, barang proyek |
 
 Pengemudi kami sangat memahami karakter rute perbukitan ini. Dua simpul perlambatan yang kerap dihadapi di lapangan adalah antrean perlintasan kereta batubara babaranjang di sekitar Muara Enim serta kabut tebal dan jalan menanjak licin di tikungan Liku Endikat saat musim hujan. Pengemudi berpengalaman selalu menyesuaikan kecepatan agar keselamatan armada dan paket bawaan tetap terjaga utuh.
 

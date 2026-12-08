@@ -3,6 +3,22 @@
 # Validasi Nota - serve validasi.html for /validasi/* routes (200 rewrite)
 /validasi/*  /validasi.html  200!
 
+# Rute Palembang-Kayu Agung DITUTUP (301 ke halaman rute).
+# Ditaruh paling atas & menangani SEMUA varian trailing slash sekaligus agar
+# tidak terjadi rantai 301 (Netlify berhenti di aturan pertama yang cocok).
+/palembang/kayu-agung   /travel  301
+/palembang/kayu-agung/  /travel  301
+/kayu-agung/palembang   /travel  301
+/kayu-agung/palembang/  /travel  301
+# Hub kota "/[from]" untuk Kayu Agung tidak lagi dibuat (rute satu-satunya sudah dihapus)
+/kayu-agung   /travel  301
+/kayu-agung/  /travel  301
+# Artikel Kayu Agung dihapus (pilar lama + artikel OKI) -> halaman katalog rute
+/blog/travel-palembang-kayu-agung-door-to-door   /travel  301
+/blog/travel-palembang-kayu-agung-door-to-door/  /travel  301
+/blog/travel-palembang-kayu-agung-oki   /travel  301
+/blog/travel-palembang-kayu-agung-oki/  /travel  301
+
 # Strip trailing slashes from old indexed URLs (301) - must run first
 /:seg1/  /:seg1  301
 /:seg1/:seg2/  /:seg1/:seg2  301
@@ -17,7 +33,7 @@
 /travel/indralaya-palembang/  /indralaya/palembang  301
 /travel/jambi-bangko/  /jambi/bangko  301
 /travel/jambi-palembang/  /jambi/palembang  301
-/travel/kayu-agung-palembang/  /kayu-agung/palembang  301
+/travel/kayu-agung-palembang/  /travel  301
 /travel/kikim-palembang/  /kikim/palembang  301
 /travel/kuala-tungkal-palembang/  /kuala-tungkal/palembang  301
 /travel/lahat-palembang/  /lahat/palembang  301
@@ -36,7 +52,7 @@
 /travel/palembang-danau-ranau/  /palembang/danau-ranau  301
 /travel/palembang-indralaya/  /palembang/indralaya  301
 /travel/palembang-jambi/  /palembang/jambi  301
-/travel/palembang-kayu-agung/  /palembang/kayu-agung  301
+/travel/palembang-kayu-agung/  /travel  301
 /travel/palembang-kikim/  /palembang/kikim  301
 /travel/palembang-kuala-tungkal/  /palembang/kuala-tungkal  301
 /travel/palembang-lahat/  /palembang/lahat  301

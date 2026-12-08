@@ -3,7 +3,7 @@ from: lahat
 to: palembang
 price: 200000
 duration: 5 - 6 Jam
-departureTimes: ["08:00 WIB", "14:00 WIB", "20:00 WIB"]
+departureTimes: ["10:00 WIB", "20:00 WIB"]
 type: sumatera selatan
 distance: 220 km
 description: Travel Lahat ke Palembang — 5-6 jam, Rp 200.000 via Lintas Sumatera. Door-to-door, armada AC, udara sejuk. Booking sekarang!
@@ -23,9 +23,8 @@ Lahat, kota yang akrab disebut "Kota Teh", berada di dataran tinggi Sumatera Sel
 
 | Waktu | Keterangan |
 |-------|-----------|
-| 08.00 WIB | Pagi → Tiba siang |
-| 14.00 WIB | Siang → Tiba malam |
-| 20.00 WIB | Malam → Perjalanan tenang |
+| 10.00 WIB | Pagi menjelang siang → Tiba sore |
+| 20.00 WIB | Malam → Tiba dini hari |
 
 ## Tips Perjalanan
 
