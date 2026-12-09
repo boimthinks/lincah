@@ -3,8 +3,8 @@ title: "Bawaan Anak di Perjalanan Travel"
 judul_seo: "Perlengkapan Anak untuk Perjalanan Darat Jauh Sumatera"
 slug: "perlengkapan-anak-perjalanan-darat-jauh-sumatera"
 description: "Perlengkapan anak untuk perjalanan darat jauh di Sumatera, dari camilan, pakaian ganti, obat ringan, sampai cara mengatur waktu tidur di mobil."
-pubDate: "2026-12-10"
-draft: true
+pubDate: "2026-12-09"
+draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/perlengkapan-anak-perjalanan-darat-jauh-sumatera.webp"
 kategori: "tips"

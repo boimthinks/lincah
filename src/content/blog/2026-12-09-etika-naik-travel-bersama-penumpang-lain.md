@@ -4,7 +4,7 @@ judul_seo: "Etika Naik Travel Bersama Penumpang Lain yang Perlu Diketahui"
 slug: "etika-naik-travel-bersama-penumpang-lain"
 description: "Etika naik travel bersama penumpang lain, dari pengaturan sandaran kursi, telepon, wangi-wangian, sampai kebiasaan berhenti yang membuat perjalanan nyaman."
 pubDate: "2026-12-09"
-draft: true
+draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/etika-naik-travel-bersama-penumpang-lain.webp"
 kategori: "tips"
