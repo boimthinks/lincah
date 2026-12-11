@@ -4,7 +4,7 @@ judul_seo: "Hal yang Perlu Disiapkan Saat Naik Travel di Musim Hujan"
 slug: "persiapan-naik-travel-musim-hujan-sumsel"
 description: "Persiapan naik travel di musim hujan Sumatera Selatan, dari pelindung koper, cadangan waktu tiba, pilihan jam berangkat, sampai pakaian hangat."
 pubDate: "2026-12-11"
-draft: true
+draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/persiapan-naik-travel-musim-hujan-sumsel.webp"
 kategori: "tips"
