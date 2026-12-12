@@ -2,7 +2,7 @@
    Lincah Travel Admin - Service Worker
    ============================================================ */
 
-const CACHE_NAME = 'lincah-travel-v27';
+const CACHE_NAME = 'lincah-travel-v42';
 const BASE_PATH = '/lincah';
 const STATIC_ASSETS = [
   `${BASE_PATH}/`,
@@ -30,6 +30,8 @@ const STATIC_ASSETS = [
   `${BASE_PATH}/js/pages/vendors.js`,
   `${BASE_PATH}/js/pages/expenses.js`,
   `${BASE_PATH}/js/pages/reports.js`,
+  `${BASE_PATH}/js/pages/aset.js`,
+  `${BASE_PATH}/js/pages/investasi.js`,
   `${BASE_PATH}/js/pages/settings.js`,
   `${BASE_PATH}/js/pages/logs.js`,
   `${BASE_PATH}/js/pages/notas.js`,
@@ -63,8 +65,13 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
 
-  // SKIP cache untuk Supabase API
-  if (url.hostname.includes('supabase.co')) {
+  // SKIP cache untuk API eksternal (Supabase, harga BTC, kurs). Tanpa ini,
+  // respons harga tersimpan permanen di cache-first sehingga harga beku.
+  if (url.hostname.includes('supabase.co') ||
+      url.hostname.includes('coingecko.com') ||
+      url.hostname.includes('coinlore.net') ||
+      url.hostname.includes('er-api.com') ||
+      url.hostname.includes('exchangerate-api.com')) {
     return event.respondWith(fetch(event.request));
   }
 

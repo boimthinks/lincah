@@ -11,6 +11,8 @@ const Router = {
     'vendors': 'vendors',
     'expenses': 'expenses',
     'reports': 'reports',
+    'aset': 'aset',
+    'investasi': 'investasi',
     'settings': 'settings',
     'logs': 'logs'
   },
@@ -57,6 +59,14 @@ const Router = {
       case 'reports':
         app.innerHTML = await ReportsPage.render();
         await ReportsPage.init();
+        break;
+      case 'aset':
+        app.innerHTML = await AsetPage.render();
+        await AsetPage.init();
+        break;
+      case 'investasi':
+        app.innerHTML = await InvestasiPage.render();
+        await InvestasiPage.init();
         break;
       case 'settings':
         app.innerHTML = await SettingsPage.render();

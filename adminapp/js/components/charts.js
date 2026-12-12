@@ -49,8 +49,8 @@ const Charts = {
             cornerRadius: 8,
             callbacks: {
               label: function(ctx) {
-                return options.tooltipFormat 
-                  ? options.tooltipFormat(ctx.parsed.y)
+                return options.tooltipFormat
+                  ? options.tooltipFormat(ctx.parsed.y, ctx.dataIndex)
                   : 'Rp ' + ctx.parsed.y.toLocaleString('id-ID');
               }
             }

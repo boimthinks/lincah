@@ -499,3 +499,140 @@
   background: #fee2e2;
   color: var(--danger);
 }
+/* ============================================================
+   Aset (Portofolio BTC) - Daftar Pembelian
+   ============================================================ */
+
+.aset-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 8px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid var(--gray-200);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--gray-400);
+}
+
+.aset-head span:first-child {
+  flex: 1;
+}
+
+.aset-head span:nth-child(2) {
+  text-align: right;
+}
+
+.aset-head span:last-child {
+  width: 32px;
+  flex-shrink: 0;
+}
+
+.aset-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.aset-row:last-child {
+  border-bottom: none;
+}
+
+.aset-row-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.aset-usdt {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--gray-800);
+  line-height: 1.3;
+}
+
+.aset-date {
+  font-size: 11px;
+  color: var(--gray-400);
+  margin-top: 2px;
+  line-height: 1.3;
+}
+
+.aset-btc {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gray-800);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.aset-action {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 32px;
+  flex-shrink: 0;
+}
+
+.aset-edit {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  padding: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--primary);
+  transition: all 0.2s ease;
+}
+
+.aset-edit:hover {
+  background: var(--primary-bg);
+  color: var(--primary-dark);
+}
+
+.aset-edit .material-icons-round {
+  font-size: 18px;
+}
+
+
+/* ============================================================
+   Floating Action Button
+   ============================================================ */
+
+.fab {
+  position: fixed;
+  right: 16px;
+  bottom: 84px;
+  width: 56px;
+  height: 56px;
+  border: none;
+  border-radius: 50%;
+  background: var(--primary);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);
+  cursor: pointer;
+  z-index: 45;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fab:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+
+.fab:active {
+  transform: scale(0.94);
+}
+
+.fab .material-icons-round {
+  font-size: 28px;
+}
