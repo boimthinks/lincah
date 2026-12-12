@@ -2,7 +2,7 @@
 title: "Travel Bandara SMB II Prabumulih"
 judul_seo: "Travel Bandara SMB II Palembang ke Prabumulih 2 Jam"
 slug: "travel-bandara-smb-ii-palembang-ke-prabumulih"
-description: "Jemputan Bandara SMB II Palembang ke Prabumulih langsung pas mendarat. Door to door dua jam, tarif Rp130.000. Pesan cepat lewat WA 081369231893."
+description: "Jemputan Bandara SMB II Palembang ke Prabumulih langsung pas mendarat. Door to door dua jam, tarif Rp120.000. Pesan cepat lewat WA 081369231893."
 pubDate: "2026-11-11"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvd3OdYxvkf38cpGJs3IJfNVyIYj8ETPye4pHYFvfO52U9zO6K4pcTG_gLvJ5qbNysUhxMjyzs_82TUJeT8h9RVZeMOFK0_K0PoZQWMgeFxNFJjyWFgHxSV0FrjDb17bWrRm88WPdL9F8jeJbpK3A36L4sdcmLu604XA3dJPdmDJFG0SNAfg-aIAnh4xFQ/s600/travel-bandara-smb-ii-palembang-ke-prabumulih_poco.webp"
@@ -18,7 +18,7 @@ faq:
   - q: "Berapa lama perjalanan dari Bandara SMB II ke Prabumulih?"
     a: "Sekitar dua jam dari pintu ke pintu. Jarak Palembang ke Prabumulih kurang lebih 95 kilometer dan sebagian besar ditempuh melalui ruas bebas hambatan Indralaya Prabumulih, ditambah 10 sampai 15 menit jalan lingkar menuju pusat kota."
   - q: "Berapa tarif jemputan bandara ke Prabumulih?"
-    a: "Tarif reguler Rp130.000 per orang dengan layanan door to door. Biaya itu sudah mencakup penjemputan di bandara, penggunaan ruas bebas hambatan, dan pengantaran sampai alamat tujuan di Prabumulih tanpa pungutan tambahan."
+    a: "Tarif reguler Rp120.000 per orang dengan layanan door to door. Biaya itu sudah mencakup penjemputan di bandara, penggunaan ruas bebas hambatan, dan pengantaran sampai alamat tujuan di Prabumulih tanpa pungutan tambahan."
   - q: "Bagaimana kalau penerbangan saya delay?"
     a: "Admin memantau nomor penerbangan yang Anda kirim, sehingga jam tunggu sopir menyesuaikan waktu mendarat yang baru. Anda tidak perlu membeli tiket ulang atau kehilangan kursi karena pesawat terlambat."
   - q: "Apakah bisa langsung ke Komperta Pertamina atau mess perusahaan?"
@@ -59,14 +59,14 @@ Penumpang sering membandingkan tarif travel dengan tarif angkutan lain tanpa men
 
 | Komponen Biaya | Menyewa Kendaraan Sendiri | Travel Jemputan Bandara |
 |---|---|---|
-| Tarif per orang | Sewa harian ditanggung sendiri | Rp130.000 all-in |
+| Tarif per orang | Sewa harian ditanggung sendiri | Rp120.000 all-in |
 | Biaya gerbang bebas hambatan | Rp112.000 untuk pulang pergi | Sudah termasuk |
 | Bahan bakar | Rp100.000 sampai Rp150.000 | Sudah termasuk |
 | Waktu tunggu di bandara | Ditagih per jam oleh penyedia sewa | Gratis, menyesuaikan jam mendarat |
 | Kelelahan menyetir | Tinggi setelah perjalanan udara | Nol, Anda bisa beristirahat |
 | Titik antar | Parkiran umum terdekat | Depan alamat tujuan |
 
-Untuk perjalanan dinas perorangan, tarif Rp130.000 dengan cakupan seperti di atas umumnya lebih murah daripada menyewa mobil setengah hari. Angka ini juga memudahkan bagian umum kantor saat menyusun pertanggungjawaban biaya perjalanan, karena nominalnya tetap sejak awal.
+Untuk perjalanan dinas perorangan, tarif Rp120.000 dengan cakupan seperti di atas umumnya lebih murah daripada menyewa mobil setengah hari. Angka ini juga memudahkan bagian umum kantor saat menyusun pertanggungjawaban biaya perjalanan, karena nominalnya tetap sejak awal.
 
 ## Waktu Keberangkatan yang Masuk Akal Setelah Mendarat
 
@@ -92,7 +92,7 @@ Dua format layanan tersedia, dan pilihannya bergantung pada jumlah orang serta v
 
 | Aspek | Kursi Reguler | Carter Privat |
 |---|---|---|
-| Tarif | Rp130.000 per orang | Dihitung per kendaraan |
+| Tarif | Rp120.000 per orang | Dihitung per kendaraan |
 | Armada | Avanza Veloz, Innova Reborn, Hiace | Innova Reborn atau Hiace Premio |
 | Waktu berangkat | Mengikuti rotasi trip harian | Langsung jalan setelah bagasi keluar |
 | Privasi | Berbagi kabin dengan penumpang lain | Satu kendaraan untuk rombongan sendiri |

@@ -18,7 +18,7 @@ faq:
   - q: "Berapa jarak dari Palembang ke Sungai Lilin?"
     a: "Jarak tempuh dari Kota Palembang menuju Kecamatan Sungai Lilin sekitar 110 km melintasi Pangkalan Balai dan Simpang Betung."
   - q: "Berapa ongkos travel ke Sekayu, Sungai Lilin, dan Danau Ranau?"
-    a: "Tarif resmi Lincah Travel adalah Rp180.000 untuk tujuan Sekayu dan Sungai Lilin, serta Rp240.000 per orang untuk rute Danau Ranau."
+    a: "Tarif resmi Lincah Travel adalah Rp 160.000 untuk tujuan Sekayu, Rp 180.000 untuk Sungai Lilin, serta Rp 250.000 per orang untuk rute Danau Ranau."
   - q: "Kapan jam keberangkatan terbaik agar tidak terjebak macet?"
     a: "Untuk rute Sekayu dan Sungai Lilin, jadwal pagi pukul 08.00 WIB sangat ideal untuk menghindari antrean pasar Betung. Untuk Danau Ranau, trip pagi pukul 08.00 WIB memungkinkan Anda tiba sebelum sore gelap."
   - q: "Apakah penumpang dijemput langsung ke alamat rumah?"
@@ -59,9 +59,9 @@ Agar Anda dapat membandingkan rencana perjalanan dengan cepat, berikut rangkuman
 
 | Kota Tujuan | Karakter Rute | Jarak Tempuh | Waktu Tempuh Normal | Ongkos Tiket Flat |
 |---|---|---|---|---|
-| Sekayu (Muba) | Pusat Pemerintahan & Migas | 120 km | 2,5 - 3 jam | Rp180.000 |
+| Sekayu (Muba) | Pusat Pemerintahan & Migas | 120 km | 2,5 - 3 jam | Rp 160.000 |
 | Sungai Lilin (Muba) | Sentra Sawit & Industri | 110 km | 2,5 - 3 jam | Rp180.000 |
-| Danau Ranau (OKU Selatan) | Kawasan Wisata Pegunungan | 330 km | 8 - 9 jam | Rp240.000 |
+| Danau Ranau (OKU Selatan) | Kawasan Wisata Pegunungan | 330 km | 8 - 9 jam | Rp 250.000 |
 
 Semua tarif di atas bersifat flat per penumpang dan sudah mencakup fasilitas antar jemput door to door tanpa ada biaya tersembunyi.
 

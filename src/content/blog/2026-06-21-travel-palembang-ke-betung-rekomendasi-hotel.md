@@ -18,7 +18,7 @@ Lincah Travel merupakan salah satu penyedia jasa transportasi yang cukup populer
 
 ## Keunggulan Lincah Travel
 
-- **Tarif Tiket**: Rp180.000 per orang (Sesuai update Anda).
+- **Tarif Tiket**: Rp120.000 per orang (Sesuai update Anda).
 - **Keunggulan**: Biasanya menggunakan armada seperti Toyota Hiace, Innova Reborn, atau Avanza yang full AC.
 - **Layanan**: Jemput alamat di area Palembang (Sukarami, Alang-Alang Lebar, Ilir Timur, dll) dan antar ke lokasi di Betung.
 - **Estimasi Waktu**: 3 – 4 jam perjalanan (tergantung kondisi kemacetan di area Pangkalan Balai atau perbaikan jalan lintas).

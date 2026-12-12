@@ -2,7 +2,7 @@
 title: "Travel Sekayu Palembang Indralaya"
 judul_seo: "Travel Sekayu Palembang Indralaya: Transit via Palembang Door-to-Door"
 slug: "travel-sekayu-palembang-indralaya"
-description: "Travel Sekayu ke Indralaya via Palembang Rp280.000 total, 6 jam 45 menit perjalanan door-to-door. Jadwal pagi siang sore. Booking WA 0813-6923-1893."
+description: "Travel Sekayu ke Indralaya via Palembang Rp 240.000 total, 6 jam 45 menit perjalanan door-to-door. Jadwal pagi siang sore. Booking WA 0813-6923-1893."
 pubDate: "2026-09-02"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUbhIJAuvfdrhoRDG9qMKJf7TifL5iI2xM1B2bru573_rS2iLu-oQzmrZdOK6iDOz6cP7RRUAKrnjjQS5KXGim4FWD_C1be8KZHTIRsm0pT3rL7FoPkTe-RdrM-iusTd8oj0zwYyPhgawsFC_sx7TsLLLPlCJgkwxBdr8jK8d65ecOgCGFPWVkVnNC8yBt/s600/sekayu-palembang-indralaya_poco.webp"
@@ -26,10 +26,10 @@ Banyak penumpang dari Sekayu memilih transit ini karena waktu tunggu di Palemban
 
 Perjalanan dari Sekayu ke Indralaya terbagi dalam dua segmen:
 
-**Sekayu ke Palembang**: 166 km, sekitar 5 jam, harga Rp180.000
-**Palembang ke Indralaya**: 45 menit, harga Rp100.000
+**Sekayu ke Palembang**: 166 km, sekitar 5 jam, harga Rp 160.000
+**Palembang ke Indralaya**: 45 menit, harga Rp80.000
 
-Total jarak perjalanan mencapai 215 km dengan durasi keseluruhan sekitar 6 jam 45 menit (termasuk waktu transit di Palembang). Harga total flat adalah Rp280.000 untuk layanan door-to-door tanpa biaya tersembunyi.
+Total jarak perjalanan mencapai 215 km dengan durasi keseluruhan sekitar 6 jam 45 menit (termasuk waktu transit di Palembang). Harga total flat adalah Rp 240.000 untuk layanan door-to-door tanpa biaya tersembunyi.
 
 ## Jadwal Keberangkatan
 
@@ -75,7 +75,7 @@ Proses booking sangat mudah dan dilakukan sepenuhnya melalui WhatsApp:
 
 1. Hubungi admin di nomor 0813-6923-1893.
 2. Sampaikan rute Sekayu ke Indralaya, tanggal keberangkatan, jadwal pilihan (pagi/siang/sore), dan alamat penjemputan Anda di Sekayu.
-3. Admin akan mengonfirmasi ketersediaan kursi dan total harga (Rp280.000).
+3. Admin akan mengonfirmasi ketersediaan kursi dan total harga (Rp 240.000).
 4. Lakukan pembayaran sesuai total yang disepakati.
 5. Driver akan menjemput Anda tepat waktu sesuai jadwal yang dipilih.
 

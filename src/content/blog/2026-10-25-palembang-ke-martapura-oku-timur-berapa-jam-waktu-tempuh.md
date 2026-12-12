@@ -22,7 +22,7 @@ faq:
   - q: "Mengapa jalur via Tol Indraprabu lebih cepat dibanding jalur non tol?"
     a: "Jalur tol memungkinkan kendaraan melaju stabil pada kecepatan 80 sampai 100 kilometer per jam tanpa hambatan pasar tumpah pemukiman di Indralaya dan Gelumbang."
   - q: "Berapa tarif tiket travel Palembang Martapura sistem door to door?"
-    a: "Tarif resmi Lincah Travel adalah Rp 220.000 per penumpang, sudah termasuk layanan jemput langsung dari rumah di Palembang dan antar sampai depan pintu alamat tujuan di Martapura."
+    a: "Tarif resmi Lincah Travel adalah Rp 200.000 per penumpang, sudah termasuk layanan jemput langsung dari rumah di Palembang dan antar sampai depan pintu alamat tujuan di Martapura."
   - q: "Apa saja faktor yang bisa memperlambat durasi perjalanan di jalur darat ini?"
     a: "Faktor perlambatan utama meliputi antrean perlintasan sebidang kereta api batubara babaranjang di koridor Prabumulih dan Baturaja, serta truk angkutan hasil bumi di Simpang Lubuk Batang."
   - q: "Kapan jam keberangkatan travel yang paling nyaman dan lancar?"
@@ -92,6 +92,6 @@ Lincah Travel menyediakan tiga pilihan jadwal keberangkatan reguler setiap hari 
 * Siang pukul 14.00 WIB: Menjadi pilihan favorit bagi penumpang yang baru saja menyelesaikan kegiatan pagi hari di Kota Palembang.
 * Malam pukul 20.00 WIB: Pilihan ideal untuk istirahat tidur di jalan karena lalu lintas arteri malam hari cenderung jauh lebih tenang, sejuk, dan lancar.
 
-Dengan ongkos flat Rp 220.000 per orang, Anda sudah mendapatkan layanan door to door tanpa pungutan biaya tambahan. Sopir berpengalaman akan menjemput langsung dari alamat rumah di Palembang dan mengantar sampai ke depan gerbang tujuan di Martapura maupun kecamatan sekitarnya. Pilihan armada seperti Toyota Hiace Premio, Toyota Innova Reborn, dan Toyota Avanza Veloz selalu dirawat berkala demi menjamin AC kabin dingin dan jok reclining empuk.
+Dengan ongkos flat Rp 200.000 per orang, Anda sudah mendapatkan layanan door to door tanpa pungutan biaya tambahan. Sopir berpengalaman akan menjemput langsung dari alamat rumah di Palembang dan mengantar sampai ke depan gerbang tujuan di Martapura maupun kecamatan sekitarnya. Pilihan armada seperti Toyota Hiace Premio, Toyota Innova Reborn, dan Toyota Avanza Veloz selalu dirawat berkala demi menjamin AC kabin dingin dan jok reclining empuk.
 
 Pemesanan tiket dapat dilakukan dengan mudah melalui layanan pelanggan WhatsApp Lincah Travel di nomor 0813-6923-1893. Cukup kirimkan nama penumpang, tanggal dan jam keberangkatan, serta alamat jemput dan tujuan untuk mengamankan kursi perjalanan Anda.

@@ -2,7 +2,7 @@
 title: "Travel Palembang Prabumulih Jadwal Malam"
 judul_seo: "Jadwal Keberangkatan Malam Travel Palembang Prabumulih Cepat via Tol Door to Door"
 slug: "travel-palembang-prabumulih-jadwal-malam"
-description: "Info jadwal malam travel Palembang Prabumulih dan siang sebaliknya. Tarif Rp 130.000 via tol, layanan door to door. Pesan via WhatsApp 0813-6923-1893."
+description: "Info jadwal malam travel Palembang Prabumulih dan siang sebaliknya. Tarif Rp 120.000 via tol, layanan door to door. Pesan via WhatsApp 0813-6923-1893."
 pubDate: "2026-08-24"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjs3B_CSTYWM2CAjr1E7yFtNEfbsjsqiH_bpQCp1UAKsKCzWwv7xhpLVkaZUsp0l36kGp21lYw7f3ITbxYUJy8okTsho1clL6-aXD7MTrcjv-6TvmxtgRIcFSNeNt1Nl0Cb1YnaIxTamWOEQNp3Jgu2T6AZ9IsvYN1tr4Ubqv62nm24ofyn1yplG3kGdAEm/s600/travel-palembang-prabumulih.webp"
@@ -14,7 +14,7 @@ from: palembang
 to: prabumulih
 faq:
   - q: "Berapa tarif tiket travel Palembang Prabumulih jadwal malam?"
-    a: "Tarif flat adalah Rp 130.000 per orang untuk sekali jalan door-to-door via tol, tanpa biaya tambahan tol atau jemput alamat."
+    a: "Tarif flat adalah Rp 120.000 per orang untuk sekali jalan door-to-door via tol, tanpa biaya tambahan tol atau jemput alamat."
   - q: "Jam berapa saja jadwal keberangkatan malam travel Palembang ke Prabumulih?"
     a: "Untuk jadwal malam hari tersedia slot pukul 19.00 WIB, 20.00 WIB, dan pemberangkatan terakhir pukul 21.00 WIB setiap hari."
   - q: "Berapa lama perjalanan dari Palembang ke Prabumulih via jalan tol?"
@@ -47,12 +47,12 @@ Jadwal siang ini banyak dimanfaatkan oleh tenaga medis, vendor perusahaan, serta
 
 ## Tarif Terjangkau dan Fasilitas Armada
 
-Tarif resmi untuk perjalanan travel palembang ke prabumulih maupun arah sebaliknya adalah Rp 130.000 per orang. Biaya ini sudah mencakup penjemputan door to door dan akses jalan tol, sehingga penumpang tidak dikenakan biaya tambahan lagi di tengah jalan.
+Tarif resmi untuk perjalanan travel palembang ke prabumulih maupun arah sebaliknya adalah Rp 120.000 per orang. Biaya ini sudah mencakup penjemputan door to door dan akses jalan tol, sehingga penumpang tidak dikenakan biaya tambahan lagi di tengah jalan.
 
 | Rute | Durasi | Jalur | Tarif per Orang |
 |---|---|---|---|
-| Palembang - Prabumulih | 2 Jam | Tol Trans Sumatera | Rp 130.000 |
-| Prabumulih - Palembang | 2 Jam | Tol Trans Sumatera | Rp 130.000 |
+| Palembang - Prabumulih | 2 Jam | Tol Trans Sumatera | Rp 120.000 |
+| Prabumulih - Palembang | 2 Jam | Tol Trans Sumatera | Rp 120.000 |
 
 Armada yang dioperasikan meliputi Toyota Innova Reborn dan Toyota Avanza Veloz dalam kondisi prima. Setiap mobil dilengkapi dengan AC double blower yang dingin, kursi reclining yang nyaman, serta bagasi yang cukup untuk koper kerja dan tas pakaian.
 

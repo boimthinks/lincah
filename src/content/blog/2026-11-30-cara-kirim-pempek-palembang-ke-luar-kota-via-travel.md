@@ -86,7 +86,7 @@ Untuk tujuan yang lebih jauh, misalnya travel Palembang Tanjung Enim yang memaka
 
 Tarif pengiriman barang mengikuti tarif penumpang rute tujuan, dengan syarat paket muat di bagasi dan tidak melebihi satu bangku penumpang. Tidak ada tarif per kilogram, tidak ada tarif per koli, dan tidak ada biaya tambahan untuk paket yang dikemas rapat.
 
-Artinya, kalau Anda mengirim ke Tanjung Enim dengan tarif Rp 180.000, maka paket pempek Anda juga Rp 180.000. Satu kotak atau tiga kotak yang masih wajar untuk satu penumpang dikenakan tarif yang sama.
+Artinya, kalau Anda mengirim ke Tanjung Enim dengan tarif Rp 170.000, maka paket pempek Anda juga Rp 170.000. Satu kotak atau tiga kotak yang masih wajar untuk satu penumpang dikenakan tarif yang sama.
 
 Kalau jumlahnya melebihi kapasitas satu bangku, sebaiknya bicarakan dengan admin. Bisa jadi opsi carter satu unit lebih masuk akal, terutama kalau Anda mengirim untuk acara keluarga besar.
 

@@ -1,12 +1,12 @@
 ---
 from: palembang
 to: danau ranau
-price: 240000
+price: 250000
 duration: 8 - 9 Jam
 departureTimes: ["08:00 WIB", "14:00 WIB", "20:00 WIB"]
 type: sumatera selatan
 distance: 330 km
-description: Travel Palembang ke Danau Ranau — 8-9 jam, Rp 240.000 via Lintas Sumatera. Door-to-door, armada AC premium. Booking sekarang!
+description: Travel Palembang ke Danau Ranau — 8-9 jam, Rp 250.000 via Lintas Sumatera. Door-to-door, armada AC premium. Booking sekarang!
 img: src\content\city-images.md
 ---
 
@@ -20,7 +20,7 @@ Danau Ranau terletak di perbatasan OKU Selatan dan Lampung. Banyak wisatawan Pal
 
 **Driver Berpengalaman.** Sopir hafal rute pegunungan, termasuk jalan berkelok menuju danau.
 
-**Harga Transparan.** Rp 240.000 flat untuk seluruh perjalanan 8-9 jam.
+**Harga Transparan.** Rp 250.000 flat untuk seluruh perjalanan 8-9 jam.
 
 ## Jadwal Keberangkatan Palembang ke Danau Ranau
 

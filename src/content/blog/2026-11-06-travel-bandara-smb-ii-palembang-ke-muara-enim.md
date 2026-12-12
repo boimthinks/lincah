@@ -20,7 +20,7 @@ faq:
   - q: "Berapa lama waktu tempuh dari Bandara SMB II ke Muara Enim?"
     a: "Waktu tempuh normal berkisar antara 3,5 hingga 4 jam melintasi Jalan Tol Palembang Indralaya dan Tol Indralaya Prabumulih (Tol Indraprabu) keluar di Cambai."
   - q: "Berapa tarif tiket travel reguler dari Bandara SMB II ke Muara Enim?"
-    a: "Tarif reguler untuk perjalanan Palembang ke Muara Enim adalah Rp180.000 per orang dengan sistem antar jemput door to door sampai ke depan pintu tujuan."
+    a: "Tarif reguler untuk perjalanan Palembang ke Muara Enim adalah Rp 160.000 per orang dengan sistem antar jemput door to door sampai ke depan pintu tujuan."
   - q: "Apakah tersedia opsi carter privat satu mobil dari bandara ke Muara Enim?"
     a: "Tersedia carter drop-off privat armada Toyota Innova Reborn atau Toyota Hiace Premio yang cocok untuk rombongan dinas tambang atau rombongan keluarga dengan jam berangkat fleksibel."
   - q: "Bagaimana cara booking travel jemputan Bandara SMB II ke Muara Enim?"
@@ -68,7 +68,7 @@ Kebutuhan setiap penumpang bandara memiliki skala prioritas yang berbeda, mulai 
 
 | Fitur Layanan | Travel Reguler Per Kursi | Carter Privat Drop Off |
 |---|---|---|
-| **Tarif** | Rp180.000 per orang | Sesuai tipe armada (All-in) |
+| **Tarif** | Rp 160.000 per orang | Sesuai tipe armada (All-in) |
 | **Armada** | Hiace Premio / Innova / Avanza | Toyota Innova Reborn / Hiace Premio |
 | **Jadwal Keberangkatan** | Menyesuaikan jadwal rute reguler | Bebas tentukan jam sendiri pas landing |
 | **Privasi Kabin** | Berbagi dengan penumpang lain | Eksklusif rombongan sendiri tanpa orang lain |

@@ -72,6 +72,7 @@ const ROUTE_BLOG_MAP: Record<string, string> = {
   'palembang-empat-lawang': '/blog/travel-palembang-empat-lawang-door-to-door',
   'palembang-lintang-kanan': '/blog/travel-palembang-lintang-kanan',
   'palembang-babat-supat': '/blog/travel-palembang-babat-supat',
+  'palembang-muratara': '/blog/travel-palembang-muratara-rawas-ilir-nibung',
 
   // Kota -> Palembang (arah balik)
   'baturaja-palembang': '/blog/travel-palembang-baturaja-door-to-door',
@@ -111,6 +112,7 @@ const ROUTE_BLOG_MAP: Record<string, string> = {
   'bangko-palembang': '/blog/travel-palembang-bangko-merangin',
   'sungai-penuh-palembang': '/blog/travel-palembang-sungai-penuh',
   'muara-lakitan-palembang': '/blog/travel-palembang-muara-lakitan',
+  'muratara-palembang': '/blog/travel-palembang-muratara-rawas-ilir-nibung',
 
   // Rute non-Palembang (lintas kota)
   'jambi-bangko': '/blog/travel-jambi-bangko-door-to-door',

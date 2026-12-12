@@ -60,16 +60,16 @@ Gunakan data ini sebagai social proof dalam artikel:
 |---|---|---|---|---|
 | **Palembang-Lampung** | 4-5 jam | Tol Trans-Sumatera | Rp 300.000 | Favorit perjalanan umum |
 | **Palembang-Jambi** | 6 jam 57 menit | Lintas Timur | Rp 250.000 | Favorit perjalanan dinas. Carter mobil privat satu unit penuh Rp 1.700.000 (dua arah) |
-| **Palembang-Baturaja** | 4-5 jam | Via Prabumulih | Rp 200.000 | Door-to-door service |
+| **Palembang-Baturaja** | 4-5 jam | Via Prabumulih | Rp 160.000 | Door-to-door service |
 | **Palembang-Lubuklinggau** | 7-8 jam | Lintas Tengah | Rp 200.000 | Akses ke Bengkulu |
-| **Palembang-Prabumulih** | 2 jam | - | Rp 130.000 | Ekonomis |
-| **Palembang-Muara Enim** | 4-5 jam | - | Rp 180.000 | Akses area industri & tambang |
-| **Palembang-Simpang Belimbing** | 3 jam | - | Rp 120.000 | Tambahan Rute |
+| **Palembang-Prabumulih** | 2 jam | - | Rp 120.000 | Ekonomis |
+| **Palembang-Muara Enim** | 4-5 jam | - | Rp 160.000 | Akses area industri & tambang |
+| **Palembang-Simpang Belimbing** | 3 jam | - | Rp 130.000 | Tambahan Rute |
 | **Palembang-Pagaralam** | 7-8 jam | - | Rp 250.000 | Dataran tinggi Gunung Dempo |
 | **Palembang-Tebing Tinggi** | 8-9 jam | - | Rp 210.000 | Empat Lawang |
 | **Palembang-Pendopo Lintang** | 8-9 jam | - | Rp 230.000 | Empat Lawang |
 | **Palembang-Kikim** | 7-8 jam | - | Rp 200.000 | Lahat |
-| **Palembang-Indralaya** | 45 menit | Tol | Rp 100.000 | Akses Kampus UNSRI |
+| **Palembang-Indralaya** | 45 menit | Tol | Rp 80.000 | Akses Kampus UNSRI |
 | **Palembang-Kayu Agung** | ~~1,5 jam~~ | **RUTE DITUTUP** | - | Dihapus 2026-12-08, 301 ke `/travel` |
 | **Palembang-Muara Beliti** | 6 jam 40 menit | Lintas Tengah (tol Indraprabu) | Rp 250.000 | Ibukota Musi Rawas, urusan Pemkab & niaga |
 | **Palembang-Talang Padang** | 10-12 jam | Tol Trans-Sumatera (Terpeka) - Pringsewu | Rp 400.000 | Lampung Barat, perantau & pebisnis kopi |
@@ -77,18 +77,18 @@ Gunakan data ini sebagai social proof dalam artikel:
 | **Palembang-Pelabuhan Tanjung Api-api** | 1 jam 55 menit | Jl. Akses TAA (koridor Gasing) | Rp 150.000 | Gerbang feri ke Bangka (Tanjung Kalian/Muntok) |
 | **Palembang-Muara Lakitan** | 5-6 jam | Sekayu / PALI | Rp 200.000 | 20 desa di Musi Rawas, door-to-door |
 | **Palembang-Bangko (Merangin)** | 8-9 jam | Lintas Tengah (Lubuklinggau - Sarolangun) | Rp 450.000 | Ibu kota Kab. Merangin Jambi, perkebunan sawit & karet, gerbang Geopark Merangin |
-| **Palembang-Martapura** | 5 jam | Lintas Tengah | Rp 220.000 | OKU Timur, perbatasan Lampung |
-| **Palembang-Batu Marta** | 5-6 jam | Lintas Tengah / OKU Timur | Rp 250.000 | Batas antar maks. Unit 2 (jalan unit dalam rusak) |
+| **Palembang-Martapura** | 5 jam | Lintas Tengah | Rp 200.000 | OKU Timur, perbatasan Lampung |
+| **Palembang-Batu Marta** | 5-6 jam | Lintas Tengah / OKU Timur | Rp 200.000 | Batas antar maks. Unit 2 (jalan unit dalam rusak) |
 | **Palembang-Babat Supat** | 3 jam 15 menit | Lintas Timur (Betung - Babat Supat) | Rp 160.000 | Jalintim Muba, door-to-door, 92 km |
 | **Palembang-PALI (Talang Ubi)** | 3,5-4 jam | Tol Palindra / Lintas Tengah (Simpang Belimbing) | Rp 160.000 | Ibukota Kab. PALI, antar sampai desa |
 | **Palembang-Empat Lawang** | 8-9 jam | Lintas Tengah (Prabumulih - Muara Enim - Lahat) | Rp 200.000 | Door-to-door sampai desa, 330 km |
 | **Palembang-Lintang Kanan** | 9-10 jam | Lintas Tengah - Muara Pinang | Rp 260.000 | Barat daya Empat Lawang, 345 km |
-| **Palembang-Tanjung Enim** | 4-5 jam | Tol Indraprabu - Lintas Tengah | Rp 180.000 | Kawasan tambang PTBA & Lawang Kidul |
+| **Palembang-Tanjung Enim** | 4-5 jam | Tol Indraprabu - Lintas Tengah | Rp 170.000 | Kawasan tambang PTBA & Lawang Kidul |
 | **Palembang-Ujan Mas** | 3,5-4 jam | Tol Indraprabu - Lintas Tengah | Rp 140.000 | Kecamatan Muara Enim, jalur Gunung Megang |
 | **Palembang-Sungai Penuh** | 11-12 jam | Lintas Barat (Lubuklinggau - Bangko - Muara Emat) | Rp 500.000 | Lembah Kerinci, Jambi, 490 km, door-to-door |
 | **Palembang-Lahat** | 5-6 jam | Lintas Tengah (Prabumulih - Muara Enim) | Rp 200.000 | Kota Lahat, koridor Merapi |
-| **Palembang-Betung** | 3-4 jam | Lintas Timur | Rp 180.000 | Gerbang Musi Banyuasin |
-| **Palembang-Sekayu** | 3 jam | Lintas Tengah Muba (Simpang Betung - Lais) | Rp 180.000 | Ibukota Musi Banyuasin |
+| **Palembang-Betung** | 3-4 jam | Lintas Timur | Rp 120.000 | Gerbang Musi Banyuasin |
+| **Palembang-Sekayu** | 3 jam | Lintas Tengah Muba (Simpang Betung - Lais) | Rp 160.000 | Ibukota Musi Banyuasin |
 | **Palembang-Babat Toman** | 4 jam 20 menit | Lintas Sumatera dan Betung - Sekayu | Rp 180.000 | Musi Banyuasin |
 | **Palembang-Sungai Lilin** | 3 jam | Lintas Timur | Rp 180.000 | Musi Banyuasin, jalur Jambi |
 | **Palembang-Bayung Lencir** | 4-5 jam | Lintas Timur | Rp 200.000 | Musi Banyuasin, gerbang Jambi |
@@ -97,7 +97,7 @@ Gunakan data ini sebagai social proof dalam artikel:
 | **Palembang-Kuala Tungkal** | 10-11 jam | Lintas Timur | Rp 400.000 | Tanjung Jabung Barat, gerbang feri Batam |
 | **Palembang-Muara Dua** | 7-8 jam | Lintas Sumatera | Rp 220.000 | OKU Selatan |
 | **Palembang-Belitang** | 5-6 jam | Lintas OKU Timur | Rp 150.000 | OKU Timur, sentra pangan |
-| **Palembang-Danau Ranau** | 8-9 jam | Lintas Sumatera via Muara Dua | Rp 240.000 | Wisata alam OKU Selatan |
+| **Palembang-Danau Ranau** | 8-9 jam | Lintas Sumatera via Muara Dua | Rp 250.000 | Wisata alam OKU Selatan |
 | **Palembang-Muratara (Muara Rupit)** | 8 jam 49 menit | Lintas Tengah via Sekayu - Babat Toman - Mangunjaya | Rp 280.000 | Kabupaten Musi Rawas Utara, door-to-door ke Rawas Ilir, Rawas Ulu, dan Nibung |
 
 **Sumber data:** `src/content/rute/*.md` (41 rute resmi dari Palembang)

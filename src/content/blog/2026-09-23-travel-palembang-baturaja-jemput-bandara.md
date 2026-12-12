@@ -7,16 +7,16 @@ pubDate: "2026-09-23"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjE8X8y27ov6vBB7Mkw2WAnCGfCQAT63U-aV3vLLnQi3jt-O1-PXqmyCWPqbJNF2xuYxoZLD0gR_jjE4YiC6Rl73GOG8tYEUCTeQqozgqIhoDwPZr3ez0RR5S9UFDjflNOxIjPqSjJ7X1oyoJErqdGAvH-uclK6KJXH8ykax3cMvfLccIDk11KR4gGhGvfg/s600/Travel-Palembang-Baturaja-Jemput-di-Bandara.webp"
 kategori: "rute"
-pengantar: "Tarif travel Palembang-Baturaja Rp200.000. Tapi kalau Anda minta dijemput dari Bandara SMB II, ongkosnya Rp250.000 dan kami mewajibkan DP minimal Rp50.000. Kenapa bisa begitu? Ini kisah nyata di lapangan yang mengubah kebijakan kami."
+pengantar: "Tarif travel Palembang-Baturaja Rp160.000. Tapi kalau Anda minta dijemput dari Bandara SMB II, ongkosnya Rp210.000 dan kami mewajibkan DP minimal Rp50.000. Kenapa bisa begitu? Ini kisah nyata di lapangan yang mengubah kebijakan kami."
 kesimpulan: "Kalau pesan travel Palembang-Baturaja jemput bandara, siapkan DP Rp50.000 via QRIS Lincah Travel supaya sopir kami benar-benar stand-by menjemput Anda. Hubungi 0813-6923-1893 untuk booking."
 tags: ["travel palembang baturaja", "travel palembang baturaja jemput bandara", "ongkos travel palembang baturaja", "harga travel palembang baturaja"]
 to: baturaja
 from: palembang
 faq:
   - q: "Berapa ongkos travel Palembang Baturaja kalau dijemput di rumah?"
-    a: "Rp 200.000 per kursi untuk penjemputan alamat dalam kota Palembang dengan layanan door-to-door langsung sampai Baturaja tanpa wajib DP."
+    a: "Rp 160.000 per kursi untuk penjemputan alamat dalam kota Palembang dengan layanan door-to-door langsung sampai Baturaja tanpa wajib DP."
   - q: "Berapa tarif travel Palembang Baturaja jika dijemput di Bandara SMB II?"
-    a: "Tarif jemput bandara adalah Rp 250.000 per kursi (ada selisih operasional Rp 50.000 untuk biaya masuk bandara, parkir, dan waktu tunggu sopir)."
+    a: "Tarif jemput bandara adalah Rp 210.000 per kursi (ada selisih operasional Rp 50.000 untuk biaya masuk bandara, parkir, dan waktu tunggu sopir)."
   - q: "Mengapa penjemputan di Bandara SMB II mewajibkan uang muka (DP) Rp 50.000?"
     a: "DP diwajibkan sebagai jaminan kepastian jadwal dan komitmen kedatangan, agar sopir yang sudah stand-by di bandara tidak menunggu sia-sia."
   - q: "Apakah DP tiket jemput bandara bisa dialihkan jika penerbangan delay?"
@@ -31,9 +31,9 @@ Pernah dengar cerita sopir travel yang sudah ngangkat penumpang di bandara, tapi
 
 ## Cerita di Balik Tambahan Ongkos Jemput Bandara
 
-Mari kita mulai dari harga dasar dulu. Ongkos travel Palembang-Baturaja untuk penjemputan di dalam kota Palembang adalah **Rp200.000 per kursi**. Tarif ini sudah termasuk layanan door-to-door: driver kami jemput di alamat Anda, langsung meluncur via Prabumulih, tiba di Baturaja tanpa transit.
+Mari kita mulai dari harga dasar dulu. Ongkos travel Palembang-Baturaja untuk penjemputan di dalam kota Palembang adalah **Rp160.000 per kursi**. Tarif ini sudah termasuk layanan door-to-door: driver kami jemput di alamat Anda, langsung meluncur via Prabumulih, tiba di Baturaja tanpa transit.
 
-Tapi kalau Anda mendarat di **Bandara Internasional Sultan Mahmud Badaruddin II (SMB II)** dan minta dijemput langsung dari bandara, ongkosnya menjadi **Rp250.000**. Ada tambahan Rp50.000. Kenapa?
+Tapi kalau Anda mendarat di **Bandara Internasional Sultan Mahmud Badaruddin II (SMB II)** dan minta dijemput langsung dari bandara, ongkosnya menjadi **Rp210.000**. Ada tambahan Rp50.000. Kenapa?
 
 Karena bandara itu zona khusus. Driver harus masuk ke area penjemputan, memutar cukup jauh, dan biasanya menghabiskan waktu 30–45 menit hanya untuk parkir, koordinasi, dan menunggu penumpang keluar dari kedatangan. Itu waktu dan BBM yang tidak kami bebankan ke penumpang kota—makanya ada selisih wajar Rp50.000.
 
@@ -73,9 +73,9 @@ Setelah transfer, kirim bukti screenshot ke admin via WhatsApp. Kami akan langsu
 
 | Rute & Titik Jemput | Ongkos per Kursi | Catatan |
 |---|---|---|
-| Palembang (dalam kota) → Baturaja | Rp 200.000 | Door-to-door, tanpa DP wajib |
-| Bandara SMB II → Baturaja | Rp 250.000 | Wajib DP minimal Rp50.000 via QRIS |
-| Bandara SMB II → Baturaja (lunas di awal) | Rp 250.000 | Bebas repot, sopir langsung stand-by |
+| Palembang (dalam kota) → Baturaja | Rp 160.000 | Door-to-door, tanpa DP wajib |
+| Bandara SMB II → Baturaja | Rp 210.000 | Wajib DP minimal Rp50.000 via QRIS |
+| Bandara SMB II → Baturaja (lunas di awal) | Rp 210.000 | Bebas repot, sopir langsung stand-by |
 
 Perbedaan Rp50.000 murni untuk biaya masuk dan penantian di area bandara. Tidak ada biaya tersembunyi lainnya.
 

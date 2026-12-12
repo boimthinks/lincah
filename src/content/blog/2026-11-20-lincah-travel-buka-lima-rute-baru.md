@@ -12,7 +12,7 @@ kesimpulan: "Lima rute baru ini dibuka karena jaringan mitra sopir dan pool trav
 tags: ["rute baru lincah travel", "agensi travel palembang", "travel palembang pali", "travel palembang tanjung enim", "rute baru sumatera selatan"]
 faq:
   - q: "Rute baru apa saja yang dibuka Lincah Travel?"
-    a: "Ada lima koridor: Palembang ke PALI (Talang Ubi) Rp 160.000, Empat Lawang Rp 200.000, Lintang Kanan Rp 260.000, Tanjung Enim Rp 180.000, dan Ujan Mas Rp 140.000. Semuanya berjalan dua arah, jadi penumpang dari kota tujuan juga bisa memesan ke Palembang."
+    a: "Ada lima koridor: Palembang ke PALI (Talang Ubi) Rp 160.000, Empat Lawang Rp 200.000, Lintang Kanan Rp 260.000, Tanjung Enim Rp 170.000, dan Ujan Mas Rp 140.000. Semuanya berjalan dua arah, jadi penumpang dari kota tujuan juga bisa memesan ke Palembang."
   - q: "Apakah Lincah Travel punya armada sendiri?"
     a: "Tidak. Lincah Travel adalah agensi perjalanan. Kendaraan yang menjemput Anda dioperasikan oleh sopir atau pool travel mitra yang bekerja sama dengan kami. Tugas kami mencocokkan rute, memastikan ketersediaan kursi, dan mengunci tarif sebelum Anda berangkat."
   - q: "Kenapa bisa membuka lima rute dalam waktu bersamaan?"
@@ -22,7 +22,7 @@ faq:
   - q: "Apakah tarif bisa berubah setelah pesanan dikonfirmasi?"
     a: "Tarif yang tercantum di website adalah tarif yang disepakati bersama mitra pada koridor tersebut. Angkanya tidak berubah saat penjemputan. Yang bisa berubah adalah ketersediaan kursi, terutama pada akhir bulan dan musim liburan."
   - q: "Bisa jemput di Bandara SMB II untuk rute baru ini?"
-    a: "Bisa. Penjemputan di terminal kedatangan bandara dikenakan tambahan Rp 50.000 dari tarif reguler. Contohnya Tanjung Enim: tarif reguler Rp 180.000, menjadi Rp 230.000 bila dijemput langsung di bandara."
+    a: "Bisa. Penjemputan di terminal kedatangan bandara dikenakan tambahan Rp 50.000 dari tarif reguler. Contohnya Tanjung Enim: tarif reguler Rp 170.000, menjadi Rp 220.000 bila dijemput langsung di bandara."
   - q: "Bagaimana kalau saya pesan mendadak dan tidak ada kursi?"
     a: "Admin tidak langsung menutup pesanan. Bagian manajemen mitra akan menghubungi beberapa sopir dan pool travel lain di koridor yang sama untuk mencari kursi. Biasanya Anda menerima kabar dalam waktu kurang dari 30 menit, apakah ada unit pengganti atau memang tidak ada yang bisa berangkat pada jam tersebut."
 ---
@@ -54,7 +54,7 @@ Penolakan itu bukan akhir prosesnya. Karena jaringan mitra kami cukup lebar, adm
 | Palembang ke PALI (Talang Ubi) | 165 km | 3,5 - 4 jam | Rp 160.000 | 08.00, 13.00, 17.00, 21.00 |
 | Palembang ke Empat Lawang | 330 km | 8 - 9 jam | Rp 200.000 | 10.00, 20.00 |
 | Palembang ke Lintang Kanan | 345 km | 9 - 10 jam | Rp 260.000 | 08.00, 15.00, 20.00 |
-| Palembang ke Tanjung Enim | 205 km | 4 - 5 jam | Rp 180.000 | 08.00, 14.00, 17.00, 20.00 |
+| Palembang ke Tanjung Enim | 205 km | 4 - 5 jam | Rp 170.000 | 08.00, 14.00, 17.00, 20.00 |
 | Palembang ke Ujan Mas | 165 km | 3,5 - 4 jam | Rp 140.000 | 08.00, 13.00, 17.00 |
 
 Antrean travel Palembang PALI berangkat empat kali sehari karena permintaan ke Talang Ubi cukup padat. Ibukota kabupaten hasil pemekaran dari Muara Enim ini ramai oleh urusan dinas, proyek, dan belanja warga enam kecamatan. Penjemputan sudah dimulai pukul 06.30 untuk keberangkatan pagi.
@@ -63,11 +63,11 @@ Koridor travel Palembang Lintang Kanan memakan waktu paling lama, 9 sampai 10 ja
 
 Untuk wilayah Muara Enim, kami memilih membuka travel Palembang Ujan Mas secara terpisah karena titik antar penumpangnya berbeda. Kecamatan ini berada di antara Gunung Megang dan pusat Kota Muara Enim, dengan banyak permukiman pekerja tambang. Tarifnya Rp 140.000 untuk 165 km.
 
-Rute travel Palembang Tanjung Enim kami rapikan ulang mengikuti tarif resmi Rp 180.000. Kawasan Lawang Kidul dan mess PTBA tetap menjadi titik antar utama, seperti sebelumnya. Sementara Empat Lawang kami buka sebagai rute kabupaten karena titik antar penumpang tersebar dari Tebing Tinggi sampai Sikap Dalam.
+Rute travel Palembang Tanjung Enim kami rapikan ulang mengikuti tarif resmi Rp 170.000. Kawasan Lawang Kidul dan mess PTBA tetap menjadi titik antar utama, seperti sebelumnya. Sementara Empat Lawang kami buka sebagai rute kabupaten karena titik antar penumpang tersebar dari Tebing Tinggi sampai Sikap Dalam.
 
 ## Satu tarif justru turun
 
-Kabar yang jarang terjadi: tarif Simpang Belimbing turun dari Rp 150.000 menjadi Rp 120.000 untuk jarak 135 km dan waktu tempuh sekitar 3 jam. Penyebabnya bukan perang harga, tetapi bertambahnya mitra di koridor Lintas Tengah bagian selatan.
+Kabar yang jarang terjadi: tarif Simpang Belimbing turun dari Rp 150.000 menjadi Rp 130.000 untuk jarak 135 km dan waktu tempuh sekitar 3 jam. Penyebabnya bukan perang harga, tetapi bertambahnya mitra di koridor Lintas Tengah bagian selatan.
 
 Semakin banyak mitra yang melintas, semakin kecil kemungkinan kendaraan berangkat dengan kursi kosong. Biaya per penumpang turun, dan angka itu kami teruskan ke tarif. Rute yang sama juga dipakai sebagai jalur alternatif menuju Talang Ubi saat jalur utama padat.
 

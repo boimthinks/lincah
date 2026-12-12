@@ -22,7 +22,7 @@ faq:
   - q: "Mengapa lewat jalan tol lebih cepat padahal jaraknya lebih jauh?"
     a: "Hampir dua pertiga perjalanan dihabiskan di jalur tol bebas hambatan, sehingga hanya sepertiga rute terakhir yang melewati jalan arteri berkecepatan sedang."
   - q: "Berapa ongkos travel Palembang Muara Enim door to door?"
-    a: "Tarif resmi tiket travel reguler Lincah Travel dipatok flat Rp180.000 per orang, sudah mencakup layanan antar jemput sampai depan rumah atau kantor."
+    a: "Tarif resmi tiket travel reguler Lincah Travel dipatok flat Rp160.000 per orang, sudah mencakup layanan antar jemput sampai depan rumah atau kantor."
   - q: "Apa faktor yang bisa menambah waktu perjalanan di jalan arteri?"
     a: "Faktor penambah waktu biasanya adalah antrean perlintasan sebidang kereta api batubara babaranjang di lintas Prabumulih ke Muara Enim serta antrean truk logistik."
 ---
@@ -83,7 +83,7 @@ Jika dibandingkan dengan kereta api lokal seperti KA Serelo atau Sindang Marga, 
 
 Total waktu tunggu di stasiun dan biaya ojek daring lanjutan sering kali membuat waktu perjalanan menjadi sama saja atau bahkan lebih panjang.
 
-Dengan memesan travel door to door di Lincah Travel, Anda cukup menunggu dengan santai di rumah, kantor, atau hotel. Sopir kami datang menjemput tepat waktu dan membawa Anda langsung ke alamat tujuan di Muara Enim hingga kawasan perkantoran Tanjung Enim dengan tarif flat Rp180.000 per orang tanpa biaya tersembunyi.
+Dengan memesan travel door to door di Lincah Travel, Anda cukup menunggu dengan santai di rumah, kantor, atau hotel. Sopir kami datang menjemput tepat waktu dan membawa Anda langsung ke alamat tujuan di Muara Enim hingga kawasan perkantoran Tanjung Enim dengan tarif flat Rp160.000 per orang tanpa biaya tersembunyi.
 
 Jadwal keberangkatan tersedia empat kali sehari, mulai dari pukul 08.00 WIB, 14.00 WIB, 17.00 WIB, hingga 20.00 WIB. Bagi Anda yang baru tiba di Bandara Sultan Mahmud Badaruddin II, kami juga menyediakan layanan jemputan langsung di pintu kedatangan agar perjalanan ke Muara Enim terasa mulus tanpa jeda.
 

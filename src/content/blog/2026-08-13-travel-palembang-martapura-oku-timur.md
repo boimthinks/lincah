@@ -2,7 +2,7 @@
 title: "Travel Palembang Martapura"
 judul_seo: "Travel Palembang Martapura OKU Timur Door to Door 2026"
 slug: "travel-palembang-martapura-oku-timur"
-description: "Travel Palembang ke Martapura door to door Rp220.000. Jadwal pagi siang malam, armada prima ber-AC, via Tol Indraprabu. Pesan via WA 081369231893."
+description: "Travel Palembang ke Martapura door to door Rp200.000. Jadwal pagi siang malam, armada prima ber-AC, via Tol Indraprabu. Pesan via WA 081369231893."
 pubDate: "2026-08-13"
 updatedDate: "2026-11-02"
 author: "Tim Konten Lincah Travel"
@@ -10,12 +10,12 @@ image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbSeBSKCS
 kategori: "rute"
 from: "palembang"
 to: "martapura"
-pengantar: "Perjalanan dari Palembang menuju Martapura di Kabupaten OKU Timur kini semakin mudah dengan sistem antar jemput door to door dari Lincah Travel. Mulai tarif Rp220.000 per orang, Anda dijemput langsung dari alamat rumah atau Bandara SMB II Palembang dan diantar sampai depan pintu tujuan di Martapura."
+pengantar: "Perjalanan dari Palembang menuju Martapura di Kabupaten OKU Timur kini semakin mudah dengan sistem antar jemput door to door dari Lincah Travel. Mulai tarif Rp200.000 per orang, Anda dijemput langsung dari alamat rumah atau Bandara SMB II Palembang dan diantar sampai depan pintu tujuan di Martapura."
 kesimpulan: "Perjalanan darat melintasi Lintas Tengah Sumatera menuju Bumi Sebiduk Sehaluan tidak lagi melelahkan berkat armada ber-AC dan sopir berpengalaman. Segera pesan tiket Anda via WhatsApp resmi di nomor 0813-6923-1893 untuk mendapatkan kursi terbaik hari ini."
 tags: ["travel palembang martapura", "travel door to door", "travel oku timur", "travel palembang"]
 faq:
   - q: "Berapa harga tiket travel Palembang Martapura OKU Timur?"
-    a: "Tarif resmi Lincah Travel adalah Rp220.000 per penumpang untuk sekali jalan. Biaya ini bersifat flat door to door mencakup penjemputan alamat di Palembang dan pengantaran dalam kota Martapura tanpa biaya tambahan."
+    a: "Tarif resmi Lincah Travel adalah Rp200.000 per penumpang untuk sekali jalan. Biaya ini bersifat flat door to door mencakup penjemputan alamat di Palembang dan pengantaran dalam kota Martapura tanpa biaya tambahan."
   - q: "Berapa jam perjalanan dari Palembang ke Martapura?"
     a: "Waktu tempuh normal rata-rata berkisar 4 jam 30 menit hingga 5 jam melintasi jarak 210 sampai 220 km via Tol Palindra, Tol Indraprabu, Prabumulih, dan Baturaja."
   - q: "Jam berapa saja jadwal keberangkatan travel Palembang ke Martapura?"
@@ -63,11 +63,11 @@ Tabel di bawah merangkum jadwal trip reguler beserta peruntukan perjalanannya:
 
 | Jadwal Keberangkatan | Tarif per Kursi | Rata-Rata Waktu Tempuh | Rekomendasi Kebutuhan Perjalanan |
 |---|---|---|---|
-| Trip Pagi (08.00 - 09.00 WIB) | Rp 220.000 | 4,5 hingga 5 Jam | Perjalanan dinas kantor, rapat siang, urusan perbankan di Martapura |
-| Trip Siang (14.00 - 15.00 WIB) | Rp 220.000 | 4,5 hingga 5 Jam | Penjemputan penumpang pesawat siang, tiba sebelum malam hari |
-| Trip Malam (20.00 - 21.00 WIB) | Rp 220.000 | 4,5 hingga 5 Jam | Perjalanan malam bebas macet, tiba subuh untuk agenda pagi hari |
+| Trip Pagi (08.00 - 09.00 WIB) | Rp 200.000 | 4,5 hingga 5 Jam | Perjalanan dinas kantor, rapat siang, urusan perbankan di Martapura |
+| Trip Siang (14.00 - 15.00 WIB) | Rp 200.000 | 4,5 hingga 5 Jam | Penjemputan penumpang pesawat siang, tiba sebelum malam hari |
+| Trip Malam (20.00 - 21.00 WIB) | Rp 200.000 | 4,5 hingga 5 Jam | Perjalanan malam bebas macet, tiba subuh untuk agenda pagi hari |
 
-Besaran tarif Rp220.000 per kursi berlaku flat all-in untuk penjemputan dalam area Kota Palembang dan pengantaran dalam kota Martapura. Tidak ada biaya tambahan bagasi standar untuk satu koper dan satu tas ransel penumpang.
+Besaran tarif Rp200.000 per kursi berlaku flat all-in untuk penjemputan dalam area Kota Palembang dan pengantaran dalam kota Martapura. Tidak ada biaya tambahan bagasi standar untuk satu koper dan satu tas ransel penumpang.
 
 ## Area Jangkauan Antar Jemput di Palembang dan Martapura
 

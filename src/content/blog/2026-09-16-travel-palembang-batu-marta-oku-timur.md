@@ -2,7 +2,7 @@
 title: "Travel Palembang Batu Marta"
 judul_seo: "Travel Palembang Batu Marta OKU Timur Jadwal dan Harga Tiket"
 slug: "travel-palembang-batu-marta-oku-timur"
-description: "Travel Palembang Batu Marta OKU Timur Rp 250.000. Jadwal 08.00/15.00/20.00 WIB, batas antar Unit 2. Booking WhatsApp 0813-6923-1893."
+description: "Travel Palembang Batu Marta OKU Timur Rp 200.000. Jadwal 08.00/15.00/20.00 WIB, batas antar Unit 2. Booking WhatsApp 0813-6923-1893."
 pubDate: "2026-09-16"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMIcxeA_nSvubDxw-kaZ-DOGzTWt8XTkP3I7tPb15LheTp_0HreA1aHrt-Gz7z27tJpP9IIiDebrjDj12mRg-rpKnNPhLVHw_Rf0horGnIoD6MyXIVSLrQ0FTB0vkR_uCjx21e1m6rCQimHrlexWOv_R_r9FuEcSAyzvODKKYkPj_3f8L3xk8hyphenhyphenP-F8ndU/s600/travel-palembang-batu-marta-oku-timur_poco.webp"
@@ -14,7 +14,7 @@ from: "palembang"
 to: "batu marta"
 faq:
   - q: "Berapa harga tiket travel Palembang ke Batu Marta OKU Timur?"
-    a: "Tarif resmi adalah Rp 250.000 per kursi untuk sekali jalan door-to-door dengan batas penurunan penumpang di Batumarta Unit 2."
+    a: "Tarif resmi adalah Rp 200.000 per kursi untuk sekali jalan door-to-door dengan batas penurunan penumpang di Batumarta Unit 2."
   - q: "Mengapa pengantaran travel dibatasi hanya sampai Batumarta Unit 2?"
     a: "Akses jalan dari Unit 2 menuju unit-unit bagian dalam (Unit 6 dan sekitarnya) mengalami kerusakan dan lubang jalan yang parah, sehingga demi keamanan armada dan kenyamanan penumpang penurunan dipusatkan di Unit 2."
   - q: "Berapa lama durasi perjalanan travel Palembang ke Batu Marta?"
@@ -71,11 +71,11 @@ Pengemudi melakukan penyisiran alamat penumpang 1 hingga 1,5 jam sebelum jadwal 
 
 ### Tarif Tiket Per Orang
 
-Tarif travel Palembang Batu Marta ditetapkan Rp 250.000 per kursi secara flat untuk sekali jalan (pengantaran hingga batas akhir Batumarta Unit 2). Harga tersebut sudah mencakup layanan penjemputan alamat di Palembang tanpa biaya tambahan tersembunyi di perjalanan.
+Tarif travel Palembang Batu Marta ditetapkan Rp 200.000 per kursi secara flat untuk sekali jalan (pengantaran hingga batas akhir Batumarta Unit 2). Harga tersebut sudah mencakup layanan penjemputan alamat di Palembang tanpa biaya tambahan tersembunyi di perjalanan.
 
 | Rute | Tarif |
 |---|---|
-| Palembang - Batumarta (Maks. Unit 2) | Rp 250.000 / kursi |
+| Palembang - Batumarta (Maks. Unit 2) | Rp 200.000 / kursi |
 
 ### Ketentuan Tambahan dan Bagasi
 

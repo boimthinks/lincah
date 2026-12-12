@@ -1,12 +1,12 @@
 ---
 from: tanjung enim
 to: palembang
-price: 180000
+price: 170000
 duration: 4 - 5 Jam
 departureTimes: ["07:00 WIB", "13:00 WIB", "16:00 WIB", "20:00 WIB"]
 type: sumatera selatan
 distance: 205 km
-description: Travel Tanjung Enim ke Palembang 4-5 jam Rp 180.000 door-to-door. Jemput di mess dan rumah, antar sampai alamat Palembang. Chat WhatsApp!
+description: Travel Tanjung Enim ke Palembang 4-5 jam Rp 170.000 door-to-door. Jemput di mess dan rumah, antar sampai alamat Palembang. Chat WhatsApp!
 img: src\content\city-images.md
 ---
 
@@ -28,7 +28,7 @@ Durasi bisa bertambah bila ada perlintasan kereta batubara di Gunung Megang atau
 * **Penjemputan di Tanjung Enim:** mess, perumahan pekerja, kantor kontraktor, atau rumah di Lawang Kidul.
 * **Pengantaran di Palembang:** rumah, kantor, hotel, kampus, atau bandara SMB II.
 * **Armada nyaman:** Hiace Premio, Innova Reborn, dan Avanza/Veloz, semua ber-AC double blower.
-* **Ongkos Rp 180.000** per orang tanpa biaya tambahan penjemputan standar.
+* **Ongkos Rp 170.000** per orang tanpa biaya tambahan penjemputan standar.
 
 ## Jadwal Keberangkatan
 

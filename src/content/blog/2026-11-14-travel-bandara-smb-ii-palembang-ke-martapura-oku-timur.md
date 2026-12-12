@@ -2,7 +2,7 @@
 title: "Jemputan Bandara SMB II ke Martapura OKU Timur"
 judul_seo: "Travel Bandara SMB II Palembang ke Martapura OKU Timur"
 slug: "travel-bandara-smb-ii-palembang-ke-martapura-oku-timur"
-description: "Jemputan Bandara SMB II Palembang ke Martapura OKU Timur langsung pas mendarat. Door to door lima jam, tarif Rp220.000, antar sampai kantor Pemkab."
+description: "Jemputan Bandara SMB II Palembang ke Martapura OKU Timur langsung pas mendarat. Door to door lima jam, tarif Rp200.000, antar sampai kantor Pemkab."
 pubDate: "2026-11-14"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJqyBOCBrWDRx7Iz2OhL_6pTvxzmSvfwZAKo9D4fBSQzQfOFzLtxn5ziC4AH7dv-bR_RH8vcDLRepn67XJQf5KVEYiK-qEOCAokeZsBV6Saj8pQ14LqfAiBrMWzu7YoUJxcjV2Ol7-PcsYG7cNwZLSCk4FVLQ9PCUj1m6zEdst-r2qBcL-OojhIEELxubC/s600/travel-bandara-smb-ii-palembang-ke-martapura-oku-timur_poco.webp"
@@ -18,7 +18,7 @@ faq:
   - q: "Berapa lama perjalanan dari Bandara SMB II ke Martapura?"
     a: "Rata-rata lima jam dari lobi kedatangan sampai alamat tujuan, dengan jarak sekitar 220 kilometer. Rinciannya 40 sampai 50 menit keluar bandara menuju Gerbang Tol Kramasan, sekitar 75 menit di Tol Palindra dan Indraprabu sampai exit Cambai, lalu 2,5 jam terakhir di jalur arteri Lintas Tengah lewat Baturaja."
   - q: "Berapa tarif jemputan bandara ke Martapura OKU Timur?"
-    a: "Rp220.000 per orang untuk kursi reguler dengan layanan door to door. Tarif itu sudah mencakup penjemputan di terminal kedatangan, biaya Tol Palindra dan Indraprabu, serta pengantaran sampai depan kantor, rumah, atau mess di Martapura dan kecamatan sekitarnya."
+    a: "Rp200.000 per orang untuk kursi reguler dengan layanan door to door. Tarif itu sudah mencakup penjemputan di terminal kedatangan, biaya Tol Palindra dan Indraprabu, serta pengantaran sampai depan kantor, rumah, atau mess di Martapura dan kecamatan sekitarnya."
   - q: "Penerbangan saya delay dua jam, apakah kursi tetap aman?"
     a: "Aman. Admin memantau nomor penerbangan yang Anda kirim, jadi jam jemput sopir menyesuaikan waktu mendarat terbaru. Tidak ada biaya tambahan untuk penyesuaian jam dan kursi tidak dilepas ke penumpang lain selama data penerbangan sudah tercatat."
   - q: "Bisa antar langsung ke kompleks kantor Pemkab OKU Timur atau RSUD Martapura?"
@@ -84,7 +84,7 @@ Dua format layanan tersedia, dan pilihannya bergantung pada jumlah orang serta v
 
 | Aspek | Kursi reguler | Carter privat |
 |---|---|---|
-| Tarif | Rp220.000 per orang | Dihitung per kendaraan |
+| Tarif | Rp200.000 per orang | Dihitung per kendaraan |
 | Armada | Avanza Veloz, Innova Reborn, Hiace | Innova Reborn atau Hiace Premio |
 | Waktu berangkat | Mengikuti rotasi trip harian | Langsung jalan setelah bagasi keluar |
 | Privasi | Berbagi kabin dengan penumpang lain | Satu kendaraan untuk rombongan sendiri |

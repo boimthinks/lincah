@@ -18,7 +18,7 @@ faq:
   - q: "Berapa lama estimasi perjalanan darat dari Bandara SMB II ke Sekayu?"
     a: "Waktu tempuh normal berkisar antara 2,5 hingga 3 jam menempuh jarak sekitar 120 kilometer melewati Jalintim KM 12, Pangkalan Balai, Simpang Betung, dan Lais."
   - q: "Berapa ongkos travel reguler jemputan Bandara SMB II ke Sekayu?"
-    a: "Tarif tiket reguler travel dengan penjemputan langsung di bandara tujuan Sekayu dipatok Rp200.000 per orang dengan layanan door to door sampai ke depan pintu tujuan."
+    a: "Tarif tiket reguler travel dengan penjemputan langsung di bandara tujuan Sekayu dipatok Rp210.000 per orang dengan layanan door to door sampai ke depan pintu tujuan."
   - q: "Apakah tersedia armada carter privat drop off langsung ke kantor dinas di Sekayu?"
     a: "Kami menyediakan opsi carter privat satu mobil penuh menggunakan Toyota Innova Reborn atau Hiace Premio, sangat cocok untuk rombongan dinas OPD, auditor, maupun tenaga ahli rekanan."
   - q: "Bagaimana cara memesan tiket travel bandara tujuan Sekayu?"
@@ -67,7 +67,7 @@ Kebutuhan perjalanan setiap penumpang bervariasi, mulai dari staf perorangan yan
 
 | Fitur Layanan | Tiket Reguler Per Bangku | Carter Privat Drop Off |
 |---|---|---|
-| **Tarif Perjalanan** | Rp200.000 per orang | Disesuaikan jenis armada (All-in) |
+| **Tarif Perjalanan** | Rp210.000 per orang | Disesuaikan jenis armada (All-in) |
 | **Pilihan Armada** | Toyota Innova Reborn / Avanza | Innova Reborn / Hiace Premio |
 | **Privasi Kabin** | Berbagi dengan penumpang lain | Eksklusif satu rombongan dinas |
 | **Waktu Berangkat** | Mengikuti jadwal reguler terdekat | Fleksibel tepat saat pesawat landing |

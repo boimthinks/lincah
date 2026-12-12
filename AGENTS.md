@@ -98,6 +98,7 @@
 - **RoutesPrices `showMainRoutes`**: Component accepts `showMainRoutes` prop (default `true`). Set to `false` on `/travel` page to hide the "Rute Utama Unggulan" cards section.
 - **Content Config**: Use `src/content.config.ts` (Astro v6 format with `loader: glob`).
 - **City Names**: Stored as **lowercase** in Markdown frontmatter (`from`, `to`). Frontend display uses a capitalization helper.
+- **Judul Rute Khusus**: Field opsional `judul` di `src/content/rute/*.md` menimpa pola bawaan "Travel {from} ke {to}" untuk H1, `<title>`, breadcrumb, dan nama schema Product/Breadcrumb. URL tetap mengikuti `from`/`to`. Dipakai contohnya oleh rute Palembang-Batu Marta (`judul: Travel Palembang Batu Marta Unit 2`).
 - **WhatsApp Integration**: Use `ADMIN_WA = '6281369231893'` for all call-to-actions.
 - **Interactivity**: Use `client:load` on React components (Navbar, RoutesPrices, FAQ, Hero) to ensure they function as islands.
 - **Slugification**: For city data lookup, use: `.toLowerCase().replace(/\s+/g, '-').replace(/[()]/g, '')`.
@@ -106,7 +107,7 @@
 ## Content Collections (src/content/)
 Semua data dinamis disimpan dalam Markdown, didefinisikan di `src/content.config.ts`:
 
-1. **`rute`**: `from`, `to` (lowercase), `price`, `duration`, `departureTimes`, `type` (`utama`|`semua`), `distance`, `description`, `img`.
+1. **`rute`**: `from`, `to` (lowercase), `judul` (opsional, judul tampilan khusus H1/meta title per rute), `price`, `duration`, `departureTimes`, `type` (`utama`|`semua`), `distance`, `description`, `img`.
 2. **`blog`**: `title`, `judul_seo`, `slug`, `description`, `pubDate`, `updatedDate?`, `draft`, `author`, `image_url`, `kategori` (`rute`|`armada`|`tips`|`lokal`), `pengantar`, `kesimpulan`, `tags`, `faq`. Simpan artikel langsung di `src/content/blog/` (tanpa subfolder), nama file `YYYY-MM-DD-slug.md`.
 3. **`city_images`**: Pemetaan gambar kota (prioritas: mapping → route `img` → Unsplash).
 4. **`hotels`**: `city`, `items: [{ name, image, address, phone }]`.

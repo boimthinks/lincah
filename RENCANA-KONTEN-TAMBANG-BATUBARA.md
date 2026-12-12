@@ -413,9 +413,9 @@ macet, apa itu hauling, apakah jalan umum tertutup, kapan kebijakan berlaku.
 
 1. **Tarif sudah disamakan (2026-12-04).** Harga di `public/llms.txt`,
    `public/llms-full.txt`, dan `SUMBER-PENGETAHUAN.md` kini mengikuti halaman
-   rute. Contoh koreksi: Tanjung Enim Rp 180.000, Simpang Belimbing Rp 120.000,
+   rute. Contoh koreksi: Tanjung Enim Rp 170.000, Simpang Belimbing Rp 130.000,
    Babat Toman Rp 180.000, Muara Bulian Rp 400.000, Sekernan Rp 230.000, dan
-   Baturaja Rp 200.000. Katalog di `public/llms-full.txt` dan tabel di
+   Baturaja Rp 160.000. Katalog di `public/llms-full.txt` dan tabel di
    `SUMBER-PENGETAHUAN.md` juga sudah disamakan penuh dengan 41 rute Palembang
    di `src/content/rute/` pada 2026-12-04, termasuk menambahkan Ujan Mas, Muara
    Lakitan, PALI, Babat Supat, Lintang Kanan, dan Muratara. Tidak ada lagi

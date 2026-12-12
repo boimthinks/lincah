@@ -2,7 +2,7 @@
 title: "Travel Palembang Sekayu"
 judul_seo: "Harga Travel Palembang Sekayu Jadwal Rute dan Durasi 3 Jam"
 slug: "travel-palembang-sekayu"
-description: "Harga travel Palembang Sekayu Rp180.000 door-to-door. Durasi 3 jam jarak 120 km via Lais Betung. Jadwal 3x sehari. Pesan via WhatsApp."
+description: "Harga travel Palembang Sekayu Rp160.000 door-to-door. Durasi 3 jam jarak 120 km via Lais Betung. Jadwal 3x sehari. Pesan via WhatsApp."
 pubDate: "2026-08-10"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7u2HEMwdSlzpEzn4hrLfIB0F2-hwrCdAa8LddoWCiLx-vuVXR5fzcrh_wV9nRgAHL4KLyC2h-R9KX1bVI4I82pKpDPJmnmIFTfhCh6faxDww6W8zFKH0AAI78ujGv3Nz0KP7LUyXQraVDgzCsPrMK94PBdmGzrdzoiuP0tRdg0F1fLogMBkUjnnA0qbiN/s600/travel-palembang-sekayu.webp"
@@ -18,7 +18,7 @@ faq:
   - q: "Dari Sekayu ke Palembang berapa jam naik travel?"
     a: "Perjalanan dari Sekayu ke Palembang membutuhkan waktu rata-rata 3 jam langsung ke alamat tujuan tanpa harus berganti kendaraan di jalan."
   - q: "Berapa harga tiket travel Palembang ke Sekayu per orang?"
-    a: "Harga tiket travel Palembang Sekayu dipatok flat Rp180.000 per orang, sudah mencakup layanan penjemputan dan pengantaran alamat door to door."
+    a: "Harga tiket travel Palembang Sekayu dipatok flat Rp160.000 per orang, sudah mencakup layanan penjemputan dan pengantaran alamat door to door."
   - q: "Berapa jarak tempuh dari Palembang ke Sekayu Musi Banyuasin?"
     a: "Jarak darat antara Kota Palembang menuju Sekayu, ibu kota Kabupaten Musi Banyuasin, adalah sekitar 120 kilometer."
   - q: "Kapan jadwal keberangkatan travel Palembang Sekayu setiap hari?"
@@ -57,7 +57,7 @@ Kami menyediakan jadwal keberangkatan harian untuk mengakomodasi berbagai kebutu
 
 ## Harga Tiket dan Pilihan Armada
 
-Lincah Travel menawarkan tarif flat yang kompetitif untuk semua jenis armada. Anda cukup membayar Rp180.000 per orang untuk sekali jalan tanpa biaya tersembunyi.
+Lincah Travel menawarkan tarif flat yang kompetitif untuk semua jenis armada. Anda cukup membayar Rp160.000 per orang untuk sekali jalan tanpa biaya tersembunyi.
 
 Pilihan armada kami meliputi:
 

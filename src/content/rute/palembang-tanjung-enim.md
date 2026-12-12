@@ -1,16 +1,16 @@
 ---
 from: palembang
 to: tanjung enim
-price: 180000
+price: 170000
 duration: 4 - 5 Jam
 departureTimes: ["08:00 WIB", "14:00 WIB", "17:00 WIB", "20:00 WIB"]
 type: utama
 distance: 205 km
-description: Travel Palembang ke Tanjung Enim 4-5 jam Rp 180.000 door-to-door via Tol Indraprabu. Antar sampai mess PTBA dan Lawang Kidul. Pesan via WA!
+description: Travel Palembang ke Tanjung Enim 4-5 jam Rp 170.000 door-to-door via Tol Indraprabu. Antar sampai mess PTBA dan Lawang Kidul. Pesan via WA!
 img: src\content\city-images.md
 ---
 
-Tanjung Enim di Kecamatan Lawang Kidul adalah jantung industri batubara Sumatera Selatan. Ribuan pekerja PT Bukit Asam, kontraktor tambang, vendor logistik, serta keluarga mereka rutin berpindah antara Palembang dan kawasan tambang ini setiap pekan. Lincah Travel melayani travel Palembang Tanjung Enim dengan tarif Rp 180.000 per orang dan sistem antar jemput sampai depan mess, kantor, atau rumah.
+Tanjung Enim di Kecamatan Lawang Kidul adalah jantung industri batubara Sumatera Selatan. Ribuan pekerja PT Bukit Asam, kontraktor tambang, vendor logistik, serta keluarga mereka rutin berpindah antara Palembang dan kawasan tambang ini setiap pekan. Lincah Travel melayani travel Palembang Tanjung Enim dengan tarif Rp 170.000 per orang dan sistem antar jemput sampai depan mess, kantor, atau rumah.
 
 ## Koridor Palembang ke Tanjung Enim
 
@@ -28,7 +28,7 @@ Titik perhatian perjalanan adalah perlintasan kereta batubara babaranjang di kaw
 * **Penjemputan fleksibel:** rumah, kantor, hotel, atau bandara SMB II, tinggal sebutkan saat memesan.
 * **Pengantaran sampai titik kerja:** mess karyawan, kantor PTBA, kontraktor, dan perumahan pekerja di Lawang Kidul.
 * **Armada siap dinas:** Hiace Premio untuk rombongan karyawan, Innova Reborn untuk eksekutif, Avanza/Veloz untuk perorangan.
-* **Tarif Rp 180.000** per orang, tanpa biaya tambahan untuk penjemputan area Palembang.
+* **Tarif Rp 170.000** per orang, tanpa biaya tambahan untuk penjemputan area Palembang.
 
 ## Jadwal Keberangkatan
 

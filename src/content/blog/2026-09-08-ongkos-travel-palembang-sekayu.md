@@ -2,19 +2,19 @@
 title: "Ongkos Travel Palembang Sekayu"
 judul_seo: "Rincian Ongkos Travel Palembang Sekayu Tarif Reguler Carter dan Paket"
 slug: "ongkos-travel-palembang-sekayu"
-description: "Ongkos travel Palembang Sekayu mulai Rp180.000 per orang, carter Rp1,8 juta, paket kilat Rp30.000. Cek rincian tarif dan booking via WA 0813-6923-1893."
+description: "Ongkos travel Palembang Sekayu mulai Rp160.000 per orang, carter Rp1,8 juta, paket kilat Rp30.000. Cek rincian tarif dan booking via WA 0813-6923-1893."
 pubDate: "2026-09-08"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8Pfsa8VNkegrbUnefqO5eZjtuoIftpZbGRytSBYfvUEs8hmbq487mRFIu-wIyyd1PbIx4If9sjfC_zR7chKsg7-5_jLQ7b5z4SLvf8cL6dJPSCMfX9Uo_GepmD_ZQPznsCORRuv3P3x1oyV2D0LNMKj9zawYk1wJpHIHwuEnNfJh97638I_4P6jkNK91V/s600/ongkos-travel-palembang-sekayu_poco.webp"
 kategori: "rute"
 pengantar: "Sebelum memesan kursi, calon penumpang biasanya ingin tahu pasti berapa ongkos travel Palembang Sekayu agar bisa menyiapkan bujet. Artikel ini merinci tarif per orang, biaya carter satu mobil, dan ongkos titip paket kilat berdasarkan data operasional Lincah Travel."
-kesimpulan: "Ongkos travel Palembang Sekayu tetap transparan: Rp180.000 per orang untuk reguler, sekitar Rp1,8 juta untuk carter HiAce penuh, dan mulai Rp30.000 untuk paket kilat. Hubungi WhatsApp 0813-6923-1893 untuk konfirmasi titik jemput dan pemesanan kursi."
+kesimpulan: "Ongkos travel Palembang Sekayu tetap transparan: Rp160.000 per orang untuk reguler, sekitar Rp1,8 juta untuk carter HiAce penuh, dan mulai Rp30.000 untuk paket kilat. Hubungi WhatsApp 0813-6923-1893 untuk konfirmasi titik jemput dan pemesanan kursi."
 tags: ["travel palembang sekayu", "tarif travel", "palembang", "sekayu"]
 from: palembang
 to: sekayu
 faq:
   - q: "Berapa ongkos travel Palembang Sekayu door to door?"
-    a: "Ongkos standar travel Palembang Sekayu adalah Rp180.000 per orang untuk sekali jalan. Tarif flat ini sudah all-in termasuk bensin, sopir, dan layanan jemput antar alamat tanpa biaya tersembunyi."
+    a: "Ongkos standar travel Palembang Sekayu adalah Rp160.000 per orang untuk sekali jalan. Tarif flat ini sudah all-in termasuk bensin, sopir, dan layanan jemput antar alamat tanpa biaya tersembunyi."
   - q: "Palembang ke Sekayu berapa jam perjalanannya jika naik travel?"
     a: "Waktu tempuh normal dari Palembang ke Sekayu adalah sekitar 2,5 hingga 3 jam perjalanan darat dengan jarak tempuh 120 km melintasi Simpang Betung dan Lais."
   - q: "Dari Sekayu ke Palembang berapa jam naik travel?"
@@ -37,9 +37,9 @@ Lincah Travel menerapkan tarif flat untuk rute Palembang Sekayu. Satu harga berl
 
 ### 1.1 Berapa Ongkos Standar Travel Palembang ke Sekayu?
 
-Ongkos standar travel Palembang ke Sekayu adalah Rp180.000 per orang untuk sekali jalan. Harga tersebut berlaku baik untuk armada Avanza/Veloz, Innova Reborn, maupun HiAce Premio karena layanan yang dijual adalah kursi door-to-door, bukan kelas mobil.
+Ongkos standar travel Palembang ke Sekayu adalah Rp160.000 per orang untuk sekali jalan. Harga tersebut berlaku baik untuk armada Avanza/Veloz, Innova Reborn, maupun HiAce Premio karena layanan yang dijual adalah kursi door-to-door, bukan kelas mobil.
 
-> Tarif Rp180.000 sudah termasuk biaya bahan bakar, jasa sopir, dan layanan antar-jemput dari alamat jemput di Palembang hingga alamat tujuan di Sekayu. Tidak ada tambahan ongkos terminal karena perjalanan tidak singgah di terminal.
+> Tarif Rp160.000 sudah termasuk biaya bahan bakar, jasa sopir, dan layanan antar-jemput dari alamat jemput di Palembang hingga alamat tujuan di Sekayu. Tidak ada tambahan ongkos terminal karena perjalanan tidak singgah di terminal.
 
 Nominal ini cenderung stabil di luar musim puncak. Saat mendekati Lebaran atau libur panjang, admin akan mengonfirmasi apakah ada penyesuaian tarif resmi agar tidak ada biaya mendadak di hari keberangkatan.
 
@@ -57,7 +57,7 @@ Berikut ringkasan ongkos travel Palembang Sekayu berdasarkan jenis layanan yang 
 
 | Jenis Layanan | Tipe Armada | Kapasitas | Kisaran Biaya | Catatan Fasilitas |
 |---|---|---|---|---|
-| Travel Reguler | Avanza/Veloz, Innova, HiAce | 6 - 11 orang | Rp180.000 per orang | Door-to-door, AC full, kursi nyaman |
+| Travel Reguler | Avanza/Veloz, Innova, HiAce | 6 - 11 orang | Rp160.000 per orang | Door-to-door, AC full, kursi nyaman |
 | Carter Satu Mobil | HiAce Premio | 11 orang | Rp1.800.000 - Rp2.200.000 sekali jalan | Privat, jadwal fleksibel, driver profesional |
 | Carter Satu Mobil | Innova Reborn | 7 orang | Quoted per kasus via WA | Captain seat, cocok VIP atau rombongan kecil |
 | Titip Paket Kilat | Armada reguler | - | Mulai Rp30.000 | Ikut jadwal harian, sampai alamat tujuan |
@@ -66,7 +66,7 @@ Tabel di atas memudahkan Anda membandingkan langsung mana yang lebih hemat antar
 
 ### 2.1 Tarif Travel Reguler (Door-to-Door)
 
-Tarif reguler Rp180.000 berlaku untuk rute harian titik kota ke titik kota di Sekayu. Anda cukup menyebutkan alamat jemput di Palembang dan alamat antar di Sekayu saat pemesanan lewat WhatsApp.
+Tarif reguler Rp160.000 berlaku untuk rute harian titik kota ke titik kota di Sekayu. Anda cukup menyebutkan alamat jemput di Palembang dan alamat antar di Sekayu saat pemesanan lewat WhatsApp.
 
 Jadwal keberangkatan tersedia tiga slot setiap hari, yaitu 08.00 WIB, 13.00 WIB, dan 16.00 WIB. Pemesanan H-1 sangat disarankan untuk slot pagi karena kursi cepat penuh, terutama menjelang akhir pekan.
 
@@ -96,7 +96,7 @@ Tidak semua pemesanan berakhir di angka yang sama. Beberapa variabel berikut men
 
 ### 3.1 Jenis dan Kelas Armada Mobil
 
-Pada layanan reguler, kelas armada tidak mengubah harga karena yang dijual adalah kursi door-to-door. Anda tetap bayar Rp180.000 baik naik Avanza/Veloz, Innova Reborn, maupun HiAce Premio.
+Pada layanan reguler, kelas armada tidak mengubah harga karena yang dijual adalah kursi door-to-door. Anda tetap bayar Rp160.000 baik naik Avanza/Veloz, Innova Reborn, maupun HiAce Premio.
 
 Perbedaan baru muncul saat carter. HiAce Premio menampung 11 orang sehingga per orang lebih murah untuk rombongan besar, sementara Innova Reborn dengan captain seat diposisikan untuk kenyamanan privat rombongan kecil.
 
@@ -120,7 +120,7 @@ Menghindari pemesanan mendadak di puncak musim juga membantu Anda terhindar dari
 
 ## 4. Fasilitas yang Termasuk dalam Pembayaran Tiket
 
-Tarif Rp180.000 bukan sekadar tiket duduk. Beberapa fasilitas di bawah ini sudah termasuk tanpa biaya tambahan.
+Tarif Rp160.000 bukan sekadar tiket duduk. Beberapa fasilitas di bawah ini sudah termasuk tanpa biaya tambahan.
 
 ### 4.1 Layanan Antar-Jemput Alamat Langsung
 
@@ -164,6 +164,6 @@ Rute sekoridor juga bisa dijadikan rujukan jika tujuan Anda melenceng sedikit da
 
 ## 7. Kesimpulan dan Rekomendasi Pemesanan
 
-Pilih kelas layanan sesuai bujet dan kebutuhan agenda Anda. Untuk satu sampai tujuh orang, tiket reguler Rp180.000 per kepala sudah mencakup jemput-antar alamat. Untuk rombongan besar, carter HiAce Premio sekitar Rp1,8 juta lebih masuk akal per orang.
+Pilih kelas layanan sesuai bujet dan kebutuhan agenda Anda. Untuk satu sampai tujuh orang, tiket reguler Rp160.000 per kepala sudah mencakup jemput-antar alamat. Untuk rombongan besar, carter HiAce Premio sekitar Rp1,8 juta lebih masuk akal per orang.
 
 Jasa travel door to door [travel Palembang Sekayu](/palembang/sekayu) dari Lincah Travel memberi kepastian ongkos tanpa biaya tersembunyi. Hubungi WhatsApp 0813-6923-1893 untuk konfirmasi titik jemput, ketersediaan kursi, dan pemesanan di jadwal 08.00, 13.00, atau 16.00 WIB.

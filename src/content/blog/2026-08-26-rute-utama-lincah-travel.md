@@ -29,7 +29,7 @@ Tiga simpul ini bukan sekadar catatan geografi. Bagi Anda yang rumah atau kantor
 | Rute | Jarak | Durasi | Tarif | Penumpang khas |
 |---|---|---|---|---|
 | Palembang-Jambi | 269 km | 6-7 jam | Rp250.000 | Perjalanan dinas lintas provinsi |
-| Palembang-Sekayu | 120 km | 3 jam | Rp180.000 | PNS dan pekerja migas |
+| Palembang-Sekayu | 120 km | 3 jam | Rp 160.000 | PNS dan pekerja migas |
 | Palembang-Lubuklinggau | 320 km | 7-8 jam | Rp200.000 | Pekerja tambang, mahasiswa |
 | Palembang-Pagaralam | 290 km | 7-8 jam | Rp250.000 | Wisatawan akhir pekan |
 | Palembang-Muara Dua | 290 km | 7-8 jam | Rp220.000 | Pedagang hasil bumi |
@@ -52,7 +52,7 @@ Jalur yang sama sebenarnya berlanjut lebih jauh lagi ke wilayah Jambi bagian dal
 
 Dari Simpang Betung, satu cabang belok ke barat memasuki jantung Musi Banyuasin: Lais, Sekayu, lalu Babat Toman. Inilah rute tercepat dalam daftar karena baru menempuh 120 km dalam tiga jam. Penumpangnya didominasi PNS Pemkab Muba dan pekerja migas yang berdomisili di Palembang.
 
-Untuk staf yang rutin bertugas ke ibukota kabupaten, layanan travel Palembang ke Sekayu menghilangkan repotnya pindah kendaraan di terminal. Tarif Rp180.000 sudah mencakup antar sampai depan kantor atau rumah.
+Untuk staf yang rutin bertugas ke ibukota kabupaten, layanan travel Palembang ke Sekayu menghilangkan repotnya pindah kendaraan di terminal. Tarif Rp 160.000 sudah mencakup antar sampai depan kantor atau rumah.
 
 ![Travel Palembang Lubuk Linggau](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLdks0RiNylqZSlM5P3cCXvyKIWQSBKmFHQ1QufLC0O2tZgD52BoocfH9Wu_zaY7ZAWjk5dnD33_GYv-JKhb0hQBYzMoIcGVFB3cmdiHSnCRj-jETiVlkFUtBfM2cDc6_4mKKBkrsv8srPuj24hbO_DKd2A93fzY3d-Uzqi_1fJM4X6JgFEPP8D77dUfEO/s600/lubuklinggau.webp)
 

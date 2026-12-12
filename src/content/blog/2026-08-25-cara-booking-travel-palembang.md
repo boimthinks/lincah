@@ -34,16 +34,16 @@ Kami melayani keberangkatan dari Kota Palembang menuju berbagai daerah di Sumate
 
 Berikut adalah daftar harga tiket resmi dari Palembang menuju kota tujuan:
 
-* Palembang ke Baturaja: Rp 200.000 per orang
+* Palembang ke Baturaja: Rp 160.000 per orang
 * Palembang ke Lampung: Rp 300.000 per orang
 * Palembang ke Jambi: Rp 250.000 per orang
 * Palembang ke Lubuklinggau: Rp 200.000 per orang
-* Palembang ke Prabumulih: Rp 130.000 per orang
-* Palembang ke Muara Enim: Rp 180.000 per orang
+* Palembang ke Prabumulih: Rp 120.000 per orang
+* Palembang ke Muara Enim: Rp 160.000 per orang
 * Palembang ke Pagaralam: Rp 250.000 per orang
 * Palembang ke Tebing Tinggi: Rp 210.000 per orang
 * Palembang ke Pendopo Lintang: Rp 230.000 per orang
-* Palembang ke Indralaya: Rp 100.000 per orang
+* Palembang ke Indralaya: Rp 80.000 per orang
 
 Bagi Anda yang berencana bepergian ke wilayah Ogan Komering Ulu, Anda bisa menggunakan layanan travel palembang baturaja untuk perjalanan yang nyaman dan tepat waktu. Layanan ini menjadi pilihan utama baik bagi perjalanan dinas maupun urusan keluarga.
 

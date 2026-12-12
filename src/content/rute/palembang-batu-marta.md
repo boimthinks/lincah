@@ -1,12 +1,13 @@
 ---
 from: palembang
 to: batu marta
-price: 250000
+judul: Travel Palembang Batu Marta Unit 2
+price: 200000
 duration: 5 - 6 Jam
 departureTimes: ["08:00 WIB", "15:00 WIB", "20:00 WIB"]
 type: sumatera selatan
 distance: 230 km
-description: Travel Palembang ke Batu Marta (OKU Timur) — 5-6 jam, Rp 250.000. Door-to-door, batas antar sampai Unit 2, armada AC. Booking sekarang!
+description: Travel Palembang ke Batu Marta (OKU Timur) — 5-6 jam, Rp 200.000. Door-to-door, batas antar sampai Unit 2, armada AC. Booking sekarang!
 img: src\content\city-images.md
 ---
 
@@ -20,7 +21,7 @@ Perjalanan jauh biasanya menguras tenaga. Sebagian besar kelelahan itu lahir dar
 
 **Driver Paham Jalan.** Sopir kami hafal rute Lintas Timur Palembang-Batu Marta dan tahu di mana harus berhenti untuk istirahat.
 
-**Harga Jelas.** Rp 250.000 flat untuk perjalanan hingga titik batas antar.
+**Harga Jelas.** Rp 200.000 flat untuk perjalanan hingga titik batas antar.
 
 > **Penting Diketahui Penumpang:** Untuk tujuan Batumarta, semua layanan travel tanpa terkecuali menerapkan batas pengantaran hanya sampai **Batumarta Unit 2**. Hal ini dikarenakan kondisi akses jalan di Batumarta menuju unit-unit di bagian dalam (seperti ke arah Unit 6 dan seterusnya) kurang baik dan jalannya jelek/rusak. Oleh karena itu, secara umum penumpang travel hanya di-drop sampai Unit 2 saja demi keamanan kendaraan dan kenyamanan bersama.
 

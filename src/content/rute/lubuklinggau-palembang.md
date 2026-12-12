@@ -6,7 +6,7 @@ duration: 7 - 8 Jam
 departureTimes: ["09:00 WIB", "16:00 WIB", "20:00 WIB"]
 type: sumatera selatan
 distance: 320 km
-description: Travel Lubuklinggau ke Palembang — 7-8 jam, Rp 180.000 via Lintas Sumatera. Door-to-door, armada AC nyaman. Booking sekarang!
+description: Travel Lubuklinggau ke Palembang — 7-8 jam, Rp 200.000 via Lintas Sumatera. Door-to-door, armada AC nyaman. Booking sekarang!
 img: src\content\city-images.md
 ---
 
@@ -19,7 +19,7 @@ Perjalanan jauh lebih nyaman bila tidak harus ganti-ganti kendaraan:
 *   **Door-to-Door Service:** Kami jemput langsung dari alamat Anda di Lubuklinggau dan antar sampai tujuan di Palembang. Tidak perlu repot ke terminal.
 *   **Armada Prima:** Toyota Hiace Premio dengan reclining seat dan AC double blower membuat perjalanan 7-8 jam terasa lebih singkat.
 *   **Driver Berpengalaman:** Sopir kami menguasai rute Lintas Sumatera, termasuk jalur pegunungan yang cukup menantang.
-*   **Harga Transparan:** Rp 180.000 flat, tidak ada biaya tambahan.
+*   **Harga Transparan:** Rp 200.000 flat, tidak ada biaya tambahan.
 
 ## Jadwal Keberangkatan
 

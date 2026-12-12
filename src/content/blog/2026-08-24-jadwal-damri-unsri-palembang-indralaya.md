@@ -22,7 +22,7 @@ faq:
   - q: "Berapa tarif tiket bus Damri rute Palembang Indralaya terbaru?"
     a: "Tarif umum tiket bus DAMRI dipatok sekitar Rp15.000 per orang, sedangkan tarif integrasi antarmoda LRT bersubsidi mahasiswa dipatok mulai dari Rp7.000 per perjalanan."
   - q: "Berapa ongkos travel Palembang Indralaya door to door di Lincah Travel?"
-    a: "Tarif travel Palembang Indralaya dipatok flat Rp100.000 per orang dengan penjemputan langsung di alamat rumah di Palembang dan diantar sampai depan fakultas tujuan di Kampus Unsri."
+    a: "Tarif travel Palembang Indralaya dipatok flat Rp80.000 per orang dengan penjemputan langsung di alamat rumah di Palembang dan diantar sampai depan fakultas tujuan di Kampus Unsri."
   - q: "Kapan mahasiswa atau dosen disarankan memilih travel door to door dibanding bus DAMRI?"
     a: "Travel door to door ideal dipilih saat membawa barang praktikum berat, berkas skripsi, koper perlengkapan wisuda, atau mengejar jadwal kuliah pagi buta tanpa harus repot berjalan ke halte bus umum."
 ---
@@ -93,7 +93,7 @@ Lincah Travel menghadirkan layanan travel palembang indralaya dan rute kepulanga
 - **Jemput Depan Pintu**: Driver menjemput langsung dari depan pagar kos, rumah, atau apartemen di Palembang, lalu mengantar tepat di depan gerbang gedung fakultas di Unsri Indralaya.
 - **Bebas Macet via Tol Palindra**: Armada langsung melaju penuh via jalan tol dengan estimasi durasi hanya 35 sampai 45 menit.
 - **Kenyamanan Kabin Privat**: Menggunakan unit Toyota Avanza Veloz atau Innova Reborn ber-AC dingin dengan ruang bagasi luas dan kapasitas tempat duduk yang lega.
-- **Tarif Flat Transparan**: Ongkos ditetapkan flat Rp100.000 per penumpang tanpa biaya transit tambahan.
+- **Tarif Flat Transparan**: Ongkos ditetapkan flat Rp80.000 per penumpang tanpa biaya transit tambahan.
 
 ## Cara Pesan Travel Palembang Indralaya via WhatsApp
 

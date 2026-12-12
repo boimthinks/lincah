@@ -18,7 +18,7 @@ faq:
   - q: "Di mana gerbang tol keluar untuk menuju ke Prabumulih?"
     a: "Pintu keluar tol berada di Gerbang Tol Prabumulih yang terletak di kawasan Karangan, Kecamatan Rambang Kapak Tengah, sekitar 10 menit dari pusat kota."
   - q: "Apakah naik travel Lincah Travel dikenakan biaya tol tambahan?"
-    a: "Tidak. Tarif travel sebesar Rp 130.000 sudah bersifat all-in, mencakup biaya akses jalan tol dan penjemputan door to door langsung di alamat Anda."
+    a: "Tidak. Tarif travel sebesar Rp 120.000 sudah bersifat all-in, mencakup biaya akses jalan tol dan penjemputan door to door langsung di alamat Anda."
   - q: "Kapan sebaiknya memilih jalur non-tol Palembang Prabumulih?"
     a: "Jalur non-tol cocok jika Anda ingin menikmati wisata kuliner lokal khas di sepanjang jalan seperti pindang pegagan di Indralaya atau nanas madu di Lembak."
   - q: "Mengapa travel door to door via tol lebih disukai penumpang komuter?"
@@ -117,7 +117,7 @@ Jika analisis di atas terdengar rumit, ada solusi praktis: gunakan jasa travel P
 
 Driver berpengalaman kami sudah hafal kondisi kedua jalur dan tahu kapan harus memilih yang terbaik berdasarkan situasi saat itu. Armada Toyota Avanza/Veloz, Innova Reborn, atau Hiace Premio kami siap mengantar Anda dengan nyaman.
 
-Harga travel Palembang Prabumulih di Lincah Travel tetap Rp 130.000 untuk layanan door-to-door, terlepas dari jalur yang dipilih. Anda hanya perlu duduk santai sementara kami yang mengurus sisanya.
+Harga travel Palembang Prabumulih di Lincah Travel tetap Rp 120.000 untuk layanan door-to-door, terlepas dari jalur yang dipilih. Anda hanya perlu duduk santai sementara kami yang mengurus sisanya.
 
 Rian Hidayat, pengusaha dari Palembang yang sering menggunakan layanan kami, memberikan testimoni: "Tidak perlu pusing pilih jalur. Booking via WhatsApp, driver yang datang sesuai jadwal. Sampai di Prabumulih tepat waktu setiap kali."
 

@@ -1,12 +1,12 @@
 ---
 from: betung
 to: palembang
-price: 180000
+price: 120000
 duration: 3 - 4 Jam
 departureTimes: ["08:00 WIB", "14:00 WIB", "17:00 WIB", "20:00 WIB"]
 type: sumatera selatan
 distance: 150 km
-description: Travel Betung ke Palembang — 3-4 jam, Rp 180.000 via jalan utama. Door-to-door, armada AC. Pesan via WhatsApp sekarang!
+description: Travel Betung ke Palembang — 3-4 jam, Rp 120.000 via jalan utama. Door-to-door, armada AC. Pesan via WhatsApp sekarang!
 img: src\content\city-images.md
 ---
 
@@ -19,7 +19,7 @@ Dengan jarak 150 km, waktu tempuh 3-4 jam terasa singkat bersama Lincah Travel:
 *   **Penjemputan dari Rumah:** Driver kami jemput di alamat Anda di Betung, tidak perlu ke terminal.
 *   **Armada Prima:** Hiace Premio, Innova Reborn, Avanza/Veloz, semua dalam kondisi terbaik.
 *   **Driver Profesional:** Sopir kami hafal jalan Betung-Palembang dan jalur alternatif.
-*   **Harga Transparan:** Rp 180.000 flat, tidak ada biaya tambahan.
+*   **Harga Transparan:** Rp 120.000 flat, tidak ada biaya tambahan.
 
 ## Jadwal Keberangkatan Betung ke Palembang
 

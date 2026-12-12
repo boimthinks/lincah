@@ -2,7 +2,7 @@
 title: "Travel Palembang Prabumulih Door to Door"
 judul_seo: "Ongkos Travel Palembang Prabumulih Jadwal Tol Door to Door"
 slug: "travel-palembang-prabumulih"
-description: "Layanan travel Palembang Prabumulih via tol cepat 2 jam door to door. Tarif Rp 130.000 all-in jadwal tiap jam dari pagi hingga malam. Pesan di WA 081369231893."
+description: "Layanan travel Palembang Prabumulih via tol cepat 2 jam door to door. Tarif Rp 120.000 all-in jadwal tiap jam dari pagi hingga malam. Pesan di WA 081369231893."
 pubDate: "2026-10-15"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOtknhxNYnQhQr203bi47jIlHx-BYOVXrU79rqbSjMXM904wCFyZAviyTqfusGcCj_Msfj4AvX0_wfjFMmOvrOfLCdCpY0R7xAFockaVN27w19_T7M6-NlLUB2yWdiwLy4drOSrJou39f0ZhYOgzc6Kw4vd7VllO0gZSoZEn5zkk8VBdm3N__4GxCbF5ux/s600/travel-palembang-prabumulih_poco.webp"
@@ -14,7 +14,7 @@ to: prabumulih
 from: palembang
 faq:
   - q: "Berapa tarif travel Palembang Prabumulih di Lincah Travel?"
-    a: "Tarif resmi adalah Rp 130.000 per orang. Biaya tersebut sudah mencakup layanan penjemputan door to door dan akses jalan tol tanpa pungutan tambahan."
+    a: "Tarif resmi adalah Rp 120.000 per orang. Biaya tersebut sudah mencakup layanan penjemputan door to door dan akses jalan tol tanpa pungutan tambahan."
   - q: "Kapan saja jadwal keberangkatan travel dari Palembang ke Prabumulih?"
     a: "Keberangkatan tersedia setiap jam mulai pukul 07.00 WIB pagi hingga jadwal paling malam pukul 21.00 WIB setiap hari."
   - q: "Berapa lama waktu tempuh dari Palembang ke Prabumulih via tol?"
@@ -37,14 +37,14 @@ Salah satu pertimbangan utama penumpang saat memilih transportasi antarkota adal
 
 | Rincian Komponen Biaya | Naik Kendaraan Pribadi | Naik Travel Lincah Travel |
 |---|---|---|
-| Tarif Tiket per Orang | - | Rp 130.000 all-in |
+| Tarif Tiket per Orang | - | Rp 120.000 all-in |
 | Biaya Gerbang Tol (Gol I) | Rp 112.000 (PP / seksi tol) | Gratis (sudah termasuk) |
 | Konsumsi Bahan Bakar (BBM) | Rp 100.000 hingga Rp 150.000 | Gratis (sudah termasuk) |
 | Layanan Antar Jemput | Menyetir sendiri | Langsung depan pintu rumah |
 | Tingkat Kelelahan Fisik | Tinggi (fokus menyetir) | Nol (dapat tidur dan istirahat) |
 | Estimasi Waktu Tempuh | Sekitar 2 jam | Sekitar 2 jam door to door |
 
-Tarif Rp 130.000 tersebut bersifat all-in. Anda tidak akan diminta uang tambahan untuk ongkos gerbang tol, biaya bahan bakar, maupun biaya bagasi standar. Kepastian biaya ini memberi rasa tenang bagi instansi perkantoran maupun kontraktor yang mengelola anggaran perjalanan dinas karyawan ke area Prabumulih.
+Tarif Rp 120.000 tersebut bersifat all-in. Anda tidak akan diminta uang tambahan untuk ongkos gerbang tol, biaya bahan bakar, maupun biaya bagasi standar. Kepastian biaya ini memberi rasa tenang bagi instansi perkantoran maupun kontraktor yang mengelola anggaran perjalanan dinas karyawan ke area Prabumulih.
 
 ## Jadwal Keberangkatan Fleksibel Sepanjang Hari
 

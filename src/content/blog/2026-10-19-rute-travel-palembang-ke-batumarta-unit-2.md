@@ -22,7 +22,7 @@ faq:
   - q: "Di mana posisi belokan Simpang Batumarta dari jalan poros utama?"
     a: "Simpang Batumarta berada di jalan poros Lintas Tengah antara Baturaja dan Martapura, posisinya sekitar setengah perjalanan setelah melewati pusat kota Baturaja sebelum memasuki ibukota Martapura. Armada belok kiri masuk ke koridor Batumarta."
   - q: "Berapa tarif resmi travel dari Palembang menuju Batumarta Unit 2?"
-    a: "Tarif flat tiket travel Palembang menuju Batumarta adalah Rp 250.000 per orang untuk sekali jalan dengan layanan antar sampai Pasar Unit 2 Lubuk Raja."
+    a: "Tarif flat tiket travel Palembang menuju Batumarta adalah Rp 200.000 per orang untuk sekali jalan dengan layanan antar sampai Pasar Unit 2 Lubuk Raja."
   - q: "Bagaimana cara penumpang melanjutkan perjalanan ke Unit 6 atau unit pedalaman lain?"
     a: "Dari titik penurunan di Pasar Unit 2 Batumarta, penumpang biasanya dijemput pihak keluarga menggunakan sepeda motor atau memanfaatkan jasa ojek pangkalan lokal yang terbiasa melintasi jalur tanah perkebunan."
   - q: "Apakah armada travel melayani penjemputan dari alamat di Palembang?"
@@ -86,7 +86,7 @@ Untuk memudahkan perencanaan agenda Anda, berikut estimasi jarak dan durasi berk
 | Simpang Batumarta ke Pasar Unit 2 | Jalan Kolektor Kabupaten | 35 menit | Aspal unit, pusat ekonomi Lubuk Raja |
 | Pasar Unit 2 ke Unit 6 (Madang Suku 3) | Jalan Lingkungan Pedalaman | 45-60 menit | Rusak parah, jalur ojek motor |
 
-Tarif tiket travel Palembang menuju Pasar Unit 2 Batumarta dibanderol Rp 250.000 per orang untuk sekali perjalanan. Biaya ini flat tanpa tambahan ongkos liar di tengah jalan.
+Tarif tiket travel Palembang menuju Pasar Unit 2 Batumarta dibanderol Rp 200.000 per orang untuk sekali perjalanan. Biaya ini flat tanpa tambahan ongkos liar di tengah jalan.
 
 ## Panduan Praktis Saat Hendak Bepergian ke Batumarta
 

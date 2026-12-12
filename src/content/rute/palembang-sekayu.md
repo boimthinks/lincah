@@ -1,12 +1,12 @@
 ---
 from: palembang
 to: sekayu
-price: 180000
+price: 160000
 duration: 3 Jam
 departureTimes: ["08:00 WIB", "13:00 WIB", "16:00 WIB"]
 type: utama
 distance: 120 km
-description: Travel Palembang ke Sekayu — 3 jam, Rp 180.000 via lintas tengah Muba. Door-to-door, armada AC. Booking sekarang!
+description: Travel Palembang ke Sekayu — 3 jam, Rp 160.000 via lintas tengah Muba. Door-to-door, armada AC. Booking sekarang!
 img: src\content\city-images.md
 ---
 
@@ -28,7 +28,7 @@ Koridor ini ramai oleh PNS Pemkab Muba, guru, serta pekerja migas dan tambang ya
 
 **Sopir Ahli Rute Muba.** Driver kami menguasai jalur Betung-Sekayu beserta jalan alternatifnya jika ada gangguan lalu lintas.
 
-**Harga Kompetitif.** Rp 180.000 flat untuk semua jenis armada, tidak ada biaya tersembunyi.
+**Harga Kompetitif.** Rp 160.000 flat untuk semua jenis armada, tidak ada biaya tersembunyi.
 
 ## Jadwal Keberangkatan Palembang ke Sekayu
 

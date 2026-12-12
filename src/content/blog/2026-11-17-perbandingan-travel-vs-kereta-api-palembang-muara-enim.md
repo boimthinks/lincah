@@ -14,7 +14,7 @@ from: palembang
 to: muara enim
 faq:
   - q: "Mana yang lebih murah, travel atau kereta api dari Palembang ke Muara Enim?"
-    a: "Tiket kereta kelas ekonomi jauh lebih murah, mulai sekitar Rp29.000 untuk KA Bukit Serelo. Namun biaya ke Stasiun Kertapati dan dari Stasiun Muara Enim ke alamat tujuan tetap keluar, sehingga total ongkos pintu ke pintu bisa mendekati Rp70.000 sampai Rp100.000 tergantung jarak. Travel Lincah Travel tarifnya Rp180.000 flat sudah termasuk jemput dan antar sampai alamat."
+    a: "Tiket kereta kelas ekonomi jauh lebih murah, mulai sekitar Rp29.000 untuk KA Bukit Serelo. Namun biaya ke Stasiun Kertapati dan dari Stasiun Muara Enim ke alamat tujuan tetap keluar, sehingga total ongkos pintu ke pintu bisa mendekati Rp70.000 sampai Rp100.000 tergantung jarak. Travel Lincah Travel tarifnya Rp160.000 flat sudah termasuk jemput dan antar sampai alamat."
   - q: "Berapa lama perjalanan Palembang ke Muara Enim naik kereta api?"
     a: "KA Bukit Serelo menempuh Kertapati ke Muara Enim sekitar 2 jam 41 menit berdasarkan jadwal yang beredar. Waktu total dari rumah ke alamat tujuan tetap lebih panjang karena Anda perlu berangkat ke Kertapati, tiba lebih awal untuk boarding, lalu mencari angkutan lanjutan setelah turun."
   - q: "Kereta apa yang melayani rute Palembang ke Muara Enim?"
@@ -45,7 +45,7 @@ Harga tiket kereta memang jauh lebih rendah. Berdasarkan jadwal yang beredar pad
 
 | Komponen biaya | Kereta api | Travel Lincah Travel |
 |---|---|---|
-| Tiket utama | Mulai sekitar Rp29.000 kelas ekonomi, naik untuk kelas di atasnya | Rp180.000 per orang |
+| Tiket utama | Mulai sekitar Rp29.000 kelas ekonomi, naik untuk kelas di atasnya | Rp160.000 per orang |
 | Perjalanan ke Stasiun Kertapati | Ojek atau taksi online, belasan sampai puluhan ribu rupiah | Rp0, dijemput di alamat |
 | Perjalanan dari Stasiun Muara Enim | Ojek atau angkutan lokal ke alamat tujuan | Rp0, diantar sampai alamat |
 | Parkir atau titip kendaraan | Mungkin ada bila membawa mobil pribadi | Rp0 |

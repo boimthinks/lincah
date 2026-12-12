@@ -1,12 +1,12 @@
 ---
 from: danau ranau
 to: palembang
-price: 240000
+price: 250000
 duration: 8 - 9 Jam
 departureTimes: ["08:00 WIB", "14:00 WIB", "20:00 WIB"]
 type: sumatera selatan
 distance: 330 km
-description: Travel Danau Ranau ke Palembang — 8-9 jam, Rp 240.000 via Lintas Sumatera. Door-to-door, armada AC nyaman. Booking sekarang!
+description: Travel Danau Ranau ke Palembang — 8-9 jam, Rp 250.000 via Lintas Sumatera. Door-to-door, armada AC nyaman. Booking sekarang!
 img: src\content\city-images.md
 ---
 
@@ -19,7 +19,7 @@ Kami memahami perjalanan 8-9 jam membutuhkan armada dan driver terbaik:
 *   **Door-to-Door Service:** Jemput langsung dari penginapan Anda di Danau Ranau, antar sampai ke depan alamat tujuan di Palembang.
 *   **Armada Premium:** Toyota Hiace Premio dengan reclining seat premium adalah pilihan tepat agar Anda bisa beristirahat sepanjang perjalanan.
 *   **Driver Profesional:** Sopir kami hafal medan pegunungan yang menantang dengan standar keselamatan tinggi.
-*   **Harga Transparan:** Rp 240.000 flat untuk perjalanan panjang yang nyaman.
+*   **Harga Transparan:** Rp 250.000 flat untuk perjalanan panjang yang nyaman.
 
 ## Jadwal Keberangkatan
 

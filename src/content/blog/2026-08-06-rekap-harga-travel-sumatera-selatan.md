@@ -2,7 +2,7 @@
 title: "Rekap Harga Travel Sumatera 2026"
 judul_seo: "Rekap Harga Travel Palembang ke 9 Kota Sumatera Selatan 2026"
 slug: "rekap-harga-travel-sumatera-selatan-2026"
-description: "Rekap tarif travel Palembang ke 9 kota 2026, mulai Rp50.000. Cek harga & durasi Baturaja, Jambi, Lampung. Pesan via WhatsApp 0813-6923-1893."
+description: "Rekap tarif travel Palembang ke 9 kota 2026, mulai Rp80.000. Cek harga & durasi Baturaja, Jambi, Lampung. Pesan via WhatsApp 0813-6923-1893."
 pubDate: "2026-08-06"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitKodktyiYJD5W9W930oqgQv7aMI3aSFgkBCNP5RNb8-R2DPUZiwH4L4-JUmOXyAT29fTE2NyfAkxvNufgJccJ40-iermwHVSwjSeoTZtSToKwqbLNNUj6Tokf_5D4sSHQLcFEFgaleTo2_7-hS-CE0l-g5Qi8QbbxGOO9FVqjR-OO4j5DdbHwDToHzaQ8/s600/travel-palembang-seumsel.webp"
@@ -22,10 +22,10 @@ Berikut 9 rute yang paling sering kami layani, diurutkan dari yang termurah.
 
 | Tujuan | Harga | Durasi |
 |---|---|---|
-| Prabumulih | Rp 130.000 | 2 jam |
-| Sekayu | Rp 180.000 | 3 jam |
-| Baturaja | Rp 200.000 | 4-5 jam |
-| Muara Enim | Rp 180.000 | 4-5 jam |
+| Prabumulih | Rp 120.000 | 2 jam |
+| Sekayu | Rp 160.000 | 3 jam |
+| Baturaja | Rp 160.000 | 4-5 jam |
+| Muara Enim | Rp 160.000 | 4-5 jam |
 | Lahat | Rp 200.000 | 5-6 jam |
 | Pagaralam | Rp 250.000 | 7-8 jam |
 | Jambi | Rp 250.000 | 6-7 jam |
@@ -36,25 +36,25 @@ Harga di atas sudah termasuk penjemputan dari alamat Anda di Palembang dan penga
 
 Catatan kecil untuk tabel di atas: ini semua tarif door-to-door. Kalau Anda hanya mau berangkat dari terminal atau pool, angkanya bisa berbeda karena layanannya memang tidak sama.
 
-## Rute dekat, tarif di bawah seratus ribu
+## Rute dekat, tarif paling ringan
 
 Perjalanan yang masih satu kawasan Palembang adalah yang paling ringan.
 
-Prabumulih adalah salah satunya, Rp 130.000 untuk 2 jam, dengan jadwal setiap jam dari 07.00 sampai 21.00 WIB. Buat yang pulang kampung akhir pekan atau dinas ke lapangan, rute ini yang paling ramai.
+Prabumulih adalah salah satunya, Rp 120.000 untuk 2 jam, dengan jadwal setiap jam dari 07.00 sampai 21.00 WIB. Buat yang pulang kampung akhir pekan atau dinas ke lapangan, rute ini yang paling ramai.
 
-Ada satu lagi yang sering ditanyakan mahasiswa baru: Indralaya, Rp 100.000, 45 menit. Keberangkatan setiap jam dari pagi sampai malam. Karena jalurnya pendek, armada yang kami turunkan biasanya Avanza atau Innova.
+Ada satu lagi yang sering ditanyakan mahasiswa baru: Indralaya, Rp 80.000, 45 menit. Keberangkatan setiap jam dari pagi sampai malam. Karena jalurnya pendek, armada yang kami turunkan biasanya Avanza atau Innova.
 
 ## Rute menengah ke arah barat
 
 Begitu masuk jalur Lintas Sumatera ke arah barat, tarif naik seiring bertambahnya jarak.
 
-Baturaja Rp 200.000 untuk 4-5 jam via Prabumulih. Jadwalnya paling fleksibel, ada empat kali keberangkatan. Rute ini sudah kami ulas panjang lebar di artikel [travel Palembang Baturaja](/blog/travel-palembang-baturaja-door-to-door).
+Baturaja Rp 160.000 untuk 4-5 jam via Prabumulih. Jadwalnya paling fleksibel, ada empat kali keberangkatan. Rute ini sudah kami ulas panjang lebar di artikel [travel Palembang Baturaja](/blog/travel-palembang-baturaja-door-to-door).
 
-Muara Enim Rp 180.000, 4-5 jam, dengan empat jadwal juga. Kota ini jadi persinggahan penting karena posisinya di jalur menuju Lahat dan Lubuklinggau. Detail tarif dan tipsnya ada di artikel [travel Palembang Muara Enim](/blog/travel-palembang-muara-enim-door-to-door).
+Muara Enim Rp 160.000, 4-5 jam, dengan empat jadwal juga. Kota ini jadi persinggahan penting karena posisinya di jalur menuju Lahat dan Lubuklinggau. Detail tarif dan tipsnya ada di artikel [travel Palembang Muara Enim](/blog/travel-palembang-muara-enim-door-to-door).
 
 Lahat Rp 200.000 untuk 5-6 jam. Pemandangan perbukitan mulai terlihat setelah melewati Muara Enim, dan udara perlahan terasa sejuk. Jadwal serta tips naiknya bisa dibaca di artikel [travel Palembang Lahat](/blog/travel-palembang-lahat-door-to-door).
 
-Sekayu, ibu kota Musi Banyuasin, tarifnya Rp 180.000 untuk 3 jam via lintas tengah. Kalau urusan Anda ke arah Muba, rute ini yang paling pas, bukan lewat Kayu Agung.
+Sekayu, ibu kota Musi Banyuasin, tarifnya Rp 160.000 untuk 3 jam via lintas tengah. Kalau urusan Anda ke arah Muba, rute ini yang paling pas, bukan lewat Kayu Agung.
 
 ## Rute jauh: Pagaralam, Jambi, Lubuklinggau, Lampung
 
@@ -73,14 +73,14 @@ Selain 10 rute di atas, masih ada tujuan lain yang tarifnya perlu Anda tahu. Rin
 | Tujuan | Harga | Durasi |
 |---|---|---|
 | Sungai Lilin | Rp 180.000 | 3 jam |
-| Betung | Rp 180.000 | 3-4 jam |
+| Betung | Rp 120.000 | 3-4 jam |
 | Belitang | Rp 150.000 | 5-6 jam |
-| Martapura | Rp 220.000 | 5 jam |
-| Batu Marta | Rp 250.000 | 5-6 jam |
+| Martapura | Rp 200.000 | 5 jam |
+| Batu Marta | Rp 200.000 | 5-6 jam |
 | Muara Dua | Rp 220.000 | 7-8 jam |
 | Tugumulyo | Rp 180.000 | 7-8 jam |
 | Bayung Lencir | Rp 200.000 | 4-5 jam |
-| Danau Ranau | Rp 240.000 | 8-9 jam |
+| Danau Ranau | Rp 250.000 | 8-9 jam |
 | Kikim | Rp 250.000 | 7-8 jam |
 | Tebing Tinggi | Rp 210.000 | 8-9 jam |
 | Talang Padang | Rp 400.000 | 10-12 jam |
@@ -126,7 +126,7 @@ Rp 300.000 dengan waktu tempuh 4-5 jam via Tol Trans Sumatera. Keberangkatan puk
 
 ### Rute mana yang paling murah?
 
-Indralaya Rp 100.000 untuk 45 menit dan Prabumulih Rp 130.000 (2 jam). Rute dekat lainnya seperti Baturaja Rp 200.000 via Prabumulih.
+Indralaya Rp 80.000 untuk 45 menit dan Prabumulih Rp 120.000 (2 jam). Rute dekat lainnya seperti Baturaja Rp 160.000 via Prabumulih.
 
 ### Bisakah berangkat malam untuk rute jauh?
 
@@ -138,6 +138,6 @@ Harga bisa menyesuaikan kondisi, misalnya kenaikan BBM atau musim libur. Pantau 
 
 ## Rekap ini untuk pegangan
 
-Intinya, tarif travel dari Palembang ke kota-kota Sumatera Selatan tahun 2026 berkisar Rp 100.000 sampai Rp 400.000, tergantung jarak dan layanan. Yang paling sering dicari Baturaja dan Jambi, dan yang paling mahal rute lintas ke arah Lampung bagian barat dan Jambi Barat.
+Intinya, tarif travel dari Palembang ke kota-kota Sumatera Selatan tahun 2026 berkisar Rp 80.000 sampai Rp 400.000, tergantung jarak dan layanan. Yang paling sering dicari Baturaja dan Jambi, dan yang paling mahal rute lintas ke arah Lampung bagian barat dan Jambi Barat.
 
 Kalau tabel di atas belum menjawab pertanyaan Anda, hubungi admin Lincah Travel di WhatsApp 0813-6923-1893. Sampaikan tujuan dan tanggal keberangkatan, nanti dijawab dengan tarif pasti untuk rute tersebut.

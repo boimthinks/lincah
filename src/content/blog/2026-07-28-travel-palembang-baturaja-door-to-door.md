@@ -2,20 +2,20 @@
 title: "Travel Palembang Baturaja Door to Door"
 judul_seo: "Travel Palembang Baturaja Door to Door Jadwal Tiket dan Jemput Bandara"
 slug: "travel-palembang-baturaja-door-to-door"
-description: "Travel Palembang Baturaja door to door Rp200.000. Jadwal 4x sehari, jemput Bandara SMB II, Innova dan Hiace sampai pelosok OKU. WA 0813-6923-1893."
+description: "Travel Palembang Baturaja door to door Rp160.000. Jadwal 4x sehari, jemput Bandara SMB II, Innova dan Hiace sampai pelosok OKU. WA 0813-6923-1893."
 pubDate: "2026-07-28"
 updatedDate: "2026-11-06"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrTckT_NTxuf8bZtOnqWwcGmopI7J1ftg_5skvzhGqXKkm38gKtM92z4ElIcsTACEDHp0S2WsSRbcr_-5cxbg8a3EAW2VNmhGA8JvPdjkTOCm9xRXZQ-J34Vm_zm3RdCNMAwhGcwRYhPCDQlDFrRzfk5CugjKBbIzJO2DWqsn6hsaw8fUUanalYfVz1w0/s600/travel-palembang-baturaja.webp"
 kategori: "rute"
-pengantar: "Perjalanan dari Palembang ke Baturaja kini semakin praktis tanpa perlu datang ke loket atau stasiun. Lincah Travel menghadirkan layanan door-to-door dengan tarif flat Rp200.000 per orang, menjemput langsung dari rumah atau lobi Bandara SMB II hingga ke depan pintu tujuan Anda di Baturaja."
+pengantar: "Perjalanan dari Palembang ke Baturaja kini semakin praktis tanpa perlu datang ke loket atau stasiun. Lincah Travel menghadirkan layanan door-to-door dengan tarif flat Rp160.000 per orang, menjemput langsung dari rumah atau lobi Bandara SMB II hingga ke depan pintu tujuan Anda di Baturaja."
 kesimpulan: "Perjalanan ke Kabupaten Ogan Komering Ulu kini bebas repot. Hubungi admin WhatsApp Lincah Travel di 0813-6923-1893 untuk booking tiket keberangkatan dan penjemputan alamat."
 tags: ["travel palembang baturaja", "travel door to door", "harga travel palembang baturaja", "jadwal travel baturaja"]
 to: baturaja
 from: palembang
 faq:
   - q: "Berapa tarif travel Palembang Baturaja door-to-door?"
-    a: "Tarif tiket resmi adalah Rp200.000 per orang sekali jalan. Harga flat ini sudah mencakup penjemputan alamat di Kota Palembang, pengantaran sampai tujuan di Baturaja, dan bagasi reguler."
+    a: "Tarif tiket resmi adalah Rp160.000 per orang sekali jalan. Harga flat ini sudah mencakup penjemputan alamat di Kota Palembang, pengantaran sampai tujuan di Baturaja, dan bagasi reguler."
   - q: "Apakah melayani penjemputan langsung di Bandara SMB II Palembang?"
     a: "Ya, kami melayani penjemputan langsung di Bandara Sultan Mahmud Badaruddin II. Penumpang cukup mengabarkan kode penerbangan dan jam mendarat saat pemesanan."
   - q: "Apa keunggulan Lincah Travel dibanding travel loket seperti 2002 atau BHW?"
@@ -32,7 +32,7 @@ Perjalanan darat dari Palembang menuju Baturaja merupakan salah satu koridor den
 
 Jarak tempuh sejauh 200 km melalui koridor Prabumulih membutuhkan kendaraan yang nyaman agar stamina tetap terjaga. Naik angkutan umum biasa sering kali merepotkan karena Anda harus membawa koper ke pangkalan atau terminal terlebih dahulu.
 
-Layanan travel palembang baturaja dari Lincah Travel menghadirkan kenyamanan penuh dengan sistem antar jemput door to door. Pengemudi kami siap menjemput Anda langsung dari alamat rumah, kos, kantor, hingga gerbang kedatangan bandara, lalu melaju langsung menuju Baturaja dengan tarif flat Rp200.000 per orang.
+Layanan travel palembang baturaja dari Lincah Travel menghadirkan kenyamanan penuh dengan sistem antar jemput door to door. Pengemudi kami siap menjemput Anda langsung dari alamat rumah, kos, kantor, hingga gerbang kedatangan bandara, lalu melaju langsung menuju Baturaja dengan tarif flat Rp160.000 per orang.
 
 Bagi calon penumpang yang membutuhkan mobilitas antar kota yang terorganisasi, operator travel palembang siap melayani jadwal harian dengan pilihan armada terbaik.
 
@@ -55,7 +55,7 @@ Lincah Travel mengoperasikan empat kali keberangkatan setiap hari agar penumpang
 | 17.00 WIB (Sore) | 21.00 - 22.00 WIB | Berangkat setelah jam kantor Palembang usai |
 | 20.00 WIB (Malam) | 00.00 - 01.00 WIB | Perjalanan malam yang lengang dan bebas macet jalanan |
 
-Tarif tiket travel Palembang Baturaja adalah Rp200.000 flat per orang. Ongkos ini sudah mencakup penjemputan di wilayah Kota Palembang serta pengantaran alamat di Baturaja tanpa ada biaya tersembunyi untuk bagasi standar.
+Tarif tiket travel Palembang Baturaja adalah Rp160.000 flat per orang. Ongkos ini sudah mencakup penjemputan di wilayah Kota Palembang serta pengantaran alamat di Baturaja tanpa ada biaya tersembunyi untuk bagasi standar.
 
 Jika Anda berencana melanjutkan perjalanan lebih jauh ke arah selatan OKU Timur, kami juga menyediakan layanan rutin [travel Palembang Martapura](/blog/travel-palembang-martapura-oku-timur) setiap harinya.
 

@@ -6,6 +6,9 @@ const routesCollection = defineCollection({
   schema: z.object({
     from: z.string(),
     to: z.string(),
+    // Judul tampilan khusus untuk rute tertentu (H1, title, breadcrumb).
+    // Bila kosong, dipakai pola bawaan "Travel {from} ke {to}".
+    judul: z.string().optional(),
     price: z.number(),
     duration: z.string(),
     departureTimes: z.array(z.string()),
