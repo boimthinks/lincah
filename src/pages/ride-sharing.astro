@@ -1,0 +1,435 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/NavbarInner.tsx';
+import Footer from '../components/Footer.astro';
+import RideSharingForm from '../components/RideSharingForm.tsx';
+import NebengPostCards from '../components/NebengPostCards.astro';
+import { WILAYAH_TRAVEL_SEARAH } from '../data/wilayah-travel-searah';
+
+const title = 'Travel Searah Palembang Jakarta - Nebeng Unit Baru';
+const description =
+  'Layanan travel searah (nebeng unit kiriman) koridor Medan sampai Bandung dan sebaliknya. Unit tahun baru, tarif lebih hemat, jemput antar sampai alamat.';
+
+const ADMIN_WA = '6281369231893';
+const waUmum = `https://wa.me/${ADMIN_WA}?text=${encodeURIComponent(
+  'Halo Admin Lincah Travel, saya ingin tanya jadwal unit travel searah (nebeng) untuk rute saya.'
+)}`;
+
+const koridor = [
+  { nama: 'Medan', ket: 'Titik ujung utara koridor Sumatera' },
+  { nama: 'Pekanbaru', ket: 'Simpul Riau, lanjut Dumai' },
+  { nama: 'Jambi', ket: 'Gerbang Lintas Timur Sumatera' },
+  { nama: 'Palembang', ket: 'Basis operasional Lincah Travel' },
+  { nama: 'Bandar Lampung', ket: 'Penyeberangan Bakauheni' },
+  { nama: 'Jabodetabek', ket: 'Jakarta, Bekasi, Tangerang' },
+  { nama: 'Bandung', ket: 'Titik ujung selatan via Cipularang' },
+];
+
+const langkah = [
+  {
+    nomor: '01',
+    judul: 'Isi rute dan tanggal',
+    isi: 'Tentukan kota asal, kota tujuan, jenis layanan, dan tanggal keberangkatan. Form akan merangkum permintaan Anda dan mengirimkannya ke WhatsApp admin.',
+  },
+  {
+    nomor: '02',
+    judul: 'Admin cek unit yang melintas',
+    isi: 'Karena jadwal mengikuti pergerakan unit kiriman, admin mencocokkan permintaan Anda dengan unit yang melintas di koridor itu pada tanggal tersebut.',
+  },
+  {
+    nomor: '03',
+    judul: 'Konfirmasi tarif dan titik jemput',
+    isi: 'Setelah unit ditemukan, admin mengabari tarif final, estimasi durasi, dan titik jemput yang memungkinkan. Baru setelah sepakat, perjalanan dikunci.',
+  },
+];
+
+const faq = [
+  {
+    q: 'Apa itu layanan travel searah atau ride sharing?',
+    a: 'Travel searah memanfaatkan kapasitas kosong pada unit mobil kiriman yang tetap harus melintas dari satu kota ke kota lain. Penumpang berbagi satu unit yang memang sedang menuju arah yang sama, sehingga tarifnya lebih hemat dibandingkan carter satu unit penuh searah maupun travel antarpulau reguler.',
+  },
+  {
+    q: 'Kota mana saja yang dilayani travel searah Lincah Travel?',
+    a: 'Koridor utama membentang dari Medan, Pekanbaru, Jambi, Palembang, Bandar Lampung, Jabodetabek, sampai Bandung, dan arah sebaliknya. Penjemputan dan pengantaran bisa dilakukan di kota atau kabupaten mana pun sepanjang jalur itu dilintasi unit, tidak harus dari titik ujung ke titik ujung.',
+  },
+  {
+    q: 'Berapa tarif travel searah Palembang ke Jakarta?',
+    a: 'Tarif dihitung per permintaan, bergantung pada jenis unit yang tersedia dan titik jemput yang Anda minta, karena itu tidak dipatok di halaman ini. Isi form rute Anda, admin akan mengirim tarif final via WhatsApp sebelum Anda memutuskan. Tidak ada biaya yang muncul setelah tarif disepakati.',
+  },
+  {
+    q: 'Apakah jadwalnya pasti sesuai tanggal yang saya pilih?',
+    a: 'Keberangkatan nebeng paling cepat satu hari setelah pemesanan, jadi tanggal hari ini tidak bisa dipilih. Unit kiriman tetap bergerak mengikuti jadwal pengiriman, sehingga jam berangkat bisa bergeser beberapa jam. Admin akan mengabari pergeseran itu lewat WhatsApp sebelum hari keberangkatan, dan Anda bisa membatalkan tanpa biaya bila jadwalnya tidak cocok.',
+  },
+  {
+    q: 'Unit apa yang dipakai dan seberapa nyaman?',
+    a: 'Unit yang beroperasi berada dalam kondisi prima karena mobil kiriman yang aktif melintas umumnya kendaraan terbaru. Besar kemungkinan Anda mendapat unit dengan kapasitas enam sampai tujuh penumpang. Jika Anda memesan carter satu unit, Anda dapat memakai seluruh bangku di kendaraan itu.',
+  },
+  {
+    q: 'Bagaimana dengan bagasi dan barang bawaan?',
+    a: 'Setiap penumpang boleh membawa barang yang muat di bagasi, sama seperti travel reguler. Untuk titip paket, muatan maksimal setara satu bangku penumpang. Barang yang melebihi kapasitas itu harus dihitung sebagai carter armada privat atau dikirim terpisah, dan admin akan menjelaskan pilihannya.',
+  },
+  {
+    q: 'Apakah penjemputan benar-benar sampai depan rumah?',
+    a: 'Ya. Anda tidak perlu datang ke terminal atau pool. Titik jemput disepakati lewat WhatsApp, termasuk patokan alamat atau koordinat peta bila lokasi rumah sulit ditemukan pengemudi. Pengantaran dilakukan di titik yang sama-sama disepakati di kota tujuan.',
+  },
+];
+
+const jsonLdService = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  '@id': 'https://lincahtravel.web.id/ride-sharing#layanan',
+  name: 'Travel Searah Lincah Travel',
+  alternateName: 'Ride Sharing Lincah Travel',
+  serviceType: 'Travel searah antarkota dan antarpulau',
+  description:
+    'Layanan travel searah memanfaatkan kapasitas kosong unit mobil kiriman pada koridor Medan, Pekanbaru, Jambi, Palembang, Lampung, Jabodetabek, dan Bandung.',
+  provider: {
+    '@type': 'TravelAgency',
+    '@id': 'https://lincahtravel.web.id/#organization',
+    name: 'Lincah Travel',
+    url: 'https://lincahtravel.web.id/',
+    telephone: '+6281369231893',
+  },
+  areaServed: [
+    'Sumatera Utara',
+    'Riau',
+    'Jambi',
+    'Sumatera Selatan',
+    'Lampung',
+    'Banten',
+    'DKI Jakarta',
+    'Jawa Barat',
+  ],
+  url: 'https://lincahtravel.web.id/ride-sharing',
+  offers: {
+    '@type': 'Offer',
+    availability: 'https://schema.org/InStock',
+    priceCurrency: 'IDR',
+    description:
+      'Tarif per permintaan, dikonfirmasi admin setelah unit pada koridor yang diminta ditemukan.',
+    url: 'https://lincahtravel.web.id/ride-sharing',
+  },
+};
+
+const jsonLdFaq = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
+};
+
+const jsonLdBreadcrumb = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Beranda',
+      item: 'https://lincahtravel.web.id/',
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Travel Searah',
+      item: 'https://lincahtravel.web.id/ride-sharing',
+    },
+  ],
+};
+---
+
+<Layout title={title} description={description} bottomNavMode="nebeng">
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content="https://lincahtravel.web.id/ride-sharing" />
+  <meta property="og:type" content="website" />
+
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLdService)} />
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLdFaq)} />
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLdBreadcrumb)} />
+
+  <Navbar client:load />
+
+  <main>
+    {/* Hero */}
+    <section class="relative min-h-[62vh] flex items-center justify-center pt-32 pb-16 bg-slate-950 overflow-hidden">
+      <div class="absolute inset-0">
+        <img
+          src="/img/hero_ampera_sunset_1781441848926.webp"
+          alt="Ilustrasi perjalanan lintas Sumatera Lincah Travel"
+          width="1920"
+          height="1080"
+          class="w-full h-full object-cover object-top opacity-25 scale-105"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/85 to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-slate-950/95 via-transparent to-slate-950/40"></div>
+      </div>
+
+      <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="inline-block text-[10px] font-extrabold uppercase tracking-widest text-yellow-400 bg-yellow-400/10 border border-yellow-400/25 px-3 py-1 mb-5">
+          Layanan Baru - Koridor Sumatera sampai Jawa
+        </span>
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-light text-white tracking-tight leading-tight uppercase mb-5">
+          <span class="font-extrabold text-yellow-400">Travel Searah</span>
+          <br class="hidden sm:block" />
+          Nebeng Unit Baru, Hemat Sampai Tujuan
+        </h1>
+        <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed mb-8">
+          Unit mobil kiriman yang tetap melintas dari Medan, Pekanbaru, Jambi,
+          Palembang, Lampung, Jabodetabek, sampai Bandung menyisakan bangku
+          kosong. Anda bisa ikut di bangku itu dengan tarif jauh lebih ringan
+          daripada carter penuh searah.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-3">
+          <a
+            href="#form-ride-sharing"
+            class="bg-yellow-400 hover:bg-yellow-300 text-blue-950 font-extrabold uppercase tracking-widest text-xs px-7 py-4 transition-colors"
+          >
+            Isi Rute Sekarang
+          </a>
+          <a
+            href={waUmum}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-blue-700 hover:bg-blue-800 text-white font-extrabold uppercase tracking-widest text-xs px-7 py-4 border border-blue-600 transition-colors"
+          >
+            Tanya Admin
+          </a>
+        </div>
+      </div>
+    </section>
+
+    {/* Koridor */}
+    <section class="py-16 bg-slate-950 border-t border-slate-800">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10">
+          <span class="text-[10px] font-bold text-yellow-400 uppercase tracking-widest block mb-2">
+            Koridor yang Dilalui Unit
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-black text-white uppercase tracking-tight leading-tight">
+            Satu Jalur, Tujuh Simpul Utama
+          </h2>
+          <p class="text-sm text-slate-400 mt-3 leading-relaxed">
+            Anda tidak harus berangkat dari ujung ke ujung. Sepanjang unit
+            melintasi kota Anda, penjemputan bisa diatur di titik yang
+            disepakati.
+          </p>
+        </div>
+
+        <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-slate-800">
+          {koridor.map((item, idx) => (
+            <li class="bg-slate-900 p-5">
+              <span class="text-[10px] font-black text-yellow-400/70 tracking-widest block mb-2">
+                {String(idx + 1).padStart(2, '0')}
+              </span>
+              <span class="text-base font-extrabold text-white uppercase tracking-tight block">
+                {item.nama}
+              </span>
+              <span class="text-[11px] text-slate-400 leading-relaxed block mt-1">
+                {item.ket}
+              </span>
+            </li>
+          ))}
+          <li class="bg-blue-900 p-5 flex flex-col justify-center">
+            <span class="text-[11px] text-blue-200 leading-relaxed">
+              Arah sebaliknya juga dilayani, dari Bandung menuju Medan.
+            </span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    {/* Form */}
+    <RideSharingForm client:load />
+
+    {/* Kenapa lebih hemat */}
+    <section class="py-16 bg-slate-50 border-y border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-5">
+            <span class="text-[10px] font-bold text-blue-700 uppercase tracking-widest block mb-2">
+              Kenapa Tarifnya Lebih Ringan
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-black text-blue-900 uppercase tracking-tight leading-tight">
+              Unit Sudah Harus Lewat, Anda Ikut Menumpang
+            </h2>
+            <p class="text-sm text-slate-600 mt-4 leading-relaxed">
+              Mobil kiriman tetap berangkat walaupun tidak ada penumpang, karena
+              ada barang yang harus tiba di kota tujuan. Biaya tol, bahan bakar,
+              dan pengemudi sudah menjadi bagian perjalanan itu. Anda hanya
+              menutup sebagian biaya untuk bangku yang kosong.
+            </p>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              Karena itu tarifnya tidak bisa disamakan dengan carter satu unit
+              penuh searah, dan tidak bisa juga disamakan dengan bus AKAP yang
+              berhenti di terminal.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-white border border-slate-200 p-5">
+              <h3 class="text-sm font-extrabold text-blue-900 uppercase tracking-tight mb-2">
+                Lebih hemat dari carter
+              </h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                Carter penuh searah membebankan seluruh biaya perjalanan ke satu
+                pemesan. Dengan travel searah, biaya dibagi ke penumpang yang
+                ikut di unit yang sama.
+              </p>
+            </div>
+            <div class="bg-white border border-slate-200 p-5">
+              <h3 class="text-sm font-extrabold text-blue-900 uppercase tracking-tight mb-2">
+                Lebih dekat dari terminal
+              </h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                Penjemputan dan pengantaran diatur di alamat, bukan di terminal
+                bus. Untuk perjalanan antarpulau, ini menghemat satu perjalanan
+                ojek dari rumah ke pool.
+              </p>
+            </div>
+            <div class="bg-white border border-slate-200 p-5">
+              <h3 class="text-sm font-extrabold text-blue-900 uppercase tracking-tight mb-2">
+                Unit dalam kondisi prima
+              </h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                Mobil kiriman yang aktif melintas jarak jauh umumnya kendaraan
+                tahun terbaru, karena pemilik menjaga unitnya tetap layak untuk
+                perjalanan lintas pulau.
+              </p>
+            </div>
+            <div class="bg-white border border-slate-200 p-5">
+              <h3 class="text-sm font-extrabold text-blue-900 uppercase tracking-tight mb-2">
+                Bisa lintas pulau
+              </h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                Rute Palembang ke Jakarta atau Bandung melewati penyeberangan
+                Bakauheni sampai Merak. Tiket feri sudah diurus pengemudi,
+                penumpang tinggal ikut.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Cara kerja */}
+    <section class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10">
+          <span class="text-[10px] font-bold text-blue-700 uppercase tracking-widest block mb-2">
+            Cara Kerja
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-black text-blue-900 uppercase tracking-tight leading-tight">
+            Tiga Langkah Sampai Kursi Terkunci
+          </h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {langkah.map((item) => (
+            <div class="border-t-4 border-blue-900 bg-slate-50 p-6">
+              <span class="text-2xl font-black text-blue-200 block mb-3">{item.nomor}</span>
+              <h3 class="text-base font-extrabold text-blue-900 uppercase tracking-tight mb-2">
+                {item.judul}
+              </h3>
+              <p class="text-xs text-slate-600 leading-relaxed">{item.isi}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    {/* Panduan rute nebeng: kartu artikel blog bertanda rideSearah */}
+    <NebengPostCards />
+
+    {/* Wilayah cakupan */}
+    <section class="py-16 bg-blue-950 text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-8">
+          <span class="text-[10px] font-bold text-yellow-400 uppercase tracking-widest block mb-2">
+            Wilayah Cakupan
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-black uppercase tracking-tight leading-tight">
+            Kota dan Kabupaten yang Bisa Dijemput
+          </h2>
+          <p class="text-sm text-blue-200 mt-3 leading-relaxed">
+            Daftar ini yang muncul di form pemesanan. Bila wilayah Anda tidak
+            tercantum, tulis kota terdekat pada kolom pencarian lalu tanyakan
+            titik jemput yang memungkinkan ke admin.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-7">
+          {WILAYAH_TRAVEL_SEARAH.map((grup) => (
+            <div>
+              <h3 class="text-[11px] font-black uppercase tracking-widest text-yellow-400 mb-2.5">
+                {grup.provinsi}
+              </h3>
+              <p class="text-xs text-blue-100 leading-relaxed">{grup.kota.join(', ')}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    {/* FAQ */}
+    <section class="py-16 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-8">
+          <span class="text-[10px] font-bold text-blue-700 uppercase tracking-widest block mb-2">
+            Pertanyaan Umum
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-black text-blue-900 uppercase tracking-tight leading-tight">
+            Hal yang Sering Ditanyakan Sebelum Ikut Nebeng
+          </h2>
+        </div>
+        <div class="space-y-3">
+          {faq.map((item) => (
+            <details class="bg-slate-50 border border-slate-200 group">
+              <summary class="cursor-pointer px-5 py-4 text-sm font-bold text-blue-900 flex items-center justify-between gap-4 list-none">
+                <span>{item.q}</span>
+                <span class="text-blue-400 group-open:rotate-45 transition-transform text-lg leading-none">+</span>
+              </summary>
+              <div class="px-5 pb-5 text-xs text-slate-600 leading-relaxed border-t border-slate-200 pt-4">
+                {item.a}
+              </div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    {/* CTA akhir */}
+    <section class="py-14 bg-slate-950">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-2xl sm:text-3xl font-black text-white uppercase tracking-tight leading-tight mb-3">
+          Sudah Tahu Rute dan Tanggalnya
+        </h2>
+        <p class="text-sm text-slate-400 leading-relaxed mb-7 max-w-xl mx-auto">
+          Isi form sekali, admin akan mengabari unit yang melintas, tarif final,
+          dan titik jemput yang paling dekat dengan alamat Anda.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-3">
+          <a
+            href="#form-ride-sharing"
+            class="bg-yellow-400 hover:bg-yellow-300 text-blue-950 font-extrabold uppercase tracking-widest text-xs px-7 py-4 transition-colors"
+          >
+            Isi Form Rute
+          </a>
+          <a
+            href={waUmum}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-blue-700 hover:bg-blue-800 text-white font-extrabold uppercase tracking-widest text-xs px-7 py-4 border border-blue-600 transition-colors"
+          >
+            Chat Admin
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

@@ -3,7 +3,7 @@ title: "Travel Palembang Muratara Door to Door"
 judul_seo: "Ongkos Travel Palembang Muratara 8 Jam 49 Menit Door to Door"
 slug: "travel-palembang-muratara-rawas-ilir-nibung"
 description: "Travel Palembang Muratara Rp 280.000 door to door 8 jam 49 menit. Antar sampai Muara Rupit, Rawas Ilir, Rawas Ulu, dan Nibung. Booking WA 0813-6923-1893."
-pubDate: "2026-12-18"
+pubDate: "2026-12-26"
 draft: true
 author: "Tim Konten Lincah Travel"
 image_url: "/img/travel-palembang-muratara-rawas-ilir-nibung.webp"

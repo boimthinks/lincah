@@ -106,7 +106,7 @@ export default defineConfig({
       // halaman statis level-1 yang memang ingin di-index (blog, booking,
       // kontak, rental, dll), dan exclude path level-1 sisanya (slug kota).
       const indexableStaticRoots = new Set([
-        'blog', 'booking', 'kontak', 'rental',
+        'blog', 'booking', 'kontak', 'rental', 'ride-sharing',
         'tentang-kami', 'travel', 'kebijakan-privasi', 'syarat-dan-ketentuan'
       ]);
 

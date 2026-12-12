@@ -142,10 +142,10 @@ tidak menabrak target keyword rute yang sudah ada. Semua `draft: true`, `kategor
 | 6 | 2026-12-09 | `etika-naik-travel-bersama-penumpang-lain` | Etika penumpang | [x] draf |
 | 7 | 2026-12-10 | `perlengkapan-anak-perjalanan-darat-jauh-sumatera` | Perjalanan bersama anak | [x] draf |
 | 8 | 2026-12-11 | `persiapan-naik-travel-musim-hujan-sumsel` | Musim hujan dan jadwal | [x] draf |
-| 9 | 2026-12-12 | `fasilitas-armada-travel-wajib-dicek` | Pemeriksaan armada | [x] draf |
-| 10 | 2026-12-13 | `urutan-antre-travel-berbasis-rute` | Mekanisme antrean keberangkatan | [x] draf |
-| 11 | 2026-12-14 | `persiapan-perjalanan-dinas-naik-travel-sumsel` | Perjalanan dinas dan administrasi | [x] draf |
-| 12 | 2026-12-15 | `yang-menentukan-tarif-travel-dari-palembang` | Dasar perhitungan tarif | [x] draf |
+| 9 | 2026-12-20 | `fasilitas-armada-travel-wajib-dicek` | Pemeriksaan armada | [x] draf |
+| 10 | 2026-12-21 | `urutan-antre-travel-berbasis-rute` | Mekanisme antrean keberangkatan | [x] draf |
+| 11 | 2026-12-22 | `persiapan-perjalanan-dinas-naik-travel-sumsel` | Perjalanan dinas dan administrasi | [x] draf |
+| 12 | 2026-12-23 | `yang-menentukan-tarif-travel-dari-palembang` | Dasar perhitungan tarif | [x] draf |
 
 ---
 

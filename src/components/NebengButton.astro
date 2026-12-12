@@ -1,0 +1,75 @@
+---
+/**
+ * CTA "Cari Unit Searah" untuk artikel rute nebeng (travel searah).
+ *
+ * Bentuknya sengaja meniru `SidebarCTA.astro` (kotak biru tua, ikon kuning,
+ * judul uppercase, tombol kuning penuh) supaya bahasa visual halaman artikel
+ * tetap satu. Bedanya: kartu ini ditaruh di alur konten, tepat di bawah
+ * pengantar, bukan di sidebar.
+ *
+ * Kenapa label "Cari Unit Searah" dan bukan "Booking":
+ * di layanan ini tidak ada kursi yang bisa dipesan langsung. Pembaca mengirim
+ * permintaan, lalu admin mencari unit kiriman yang melintas pada tanggal itu.
+ * Label ini jujur pada alurnya dan tidak menjanjikan kursi yang pasti ada.
+ */
+import { Navigation } from 'lucide-react';
+
+interface Props {
+  asal: string;
+  tujuan: string;
+  layanan?: 'kursi' | 'carter' | 'paket';
+}
+
+const { asal, tujuan, layanan } = Astro.props;
+
+const query = new URLSearchParams({ asal, tujuan });
+if (layanan) query.set('layanan', layanan);
+// Hash ikut dikirim supaya browser langsung melompat ke form, dan
+// RideSharingForm juga menggulir halus saat mendeteksi rute di query.
+const href = `/ride-sharing?${query.toString()}#form-ride-sharing`;
+
+const ADMIN_WA = '6281369231893';
+const waText = encodeURIComponent(
+  `Halo Admin Lincah Travel, saya ingin tanya unit nebeng (travel searah) rute ${asal} ke ${tujuan}.`
+);
+const waUrl = `https://wa.me/${ADMIN_WA}?text=${waText}`;
+---
+
+<div class="not-prose mb-8 bg-blue-900 border border-blue-800 overflow-hidden shadow-lg p-6 lg:p-8 relative">
+  <div class="absolute top-0 right-0 w-32 h-32 bg-yellow-400/10 rounded-full blur-2xl"></div>
+
+  <div class="relative z-10 text-center space-y-4">
+    <div class="w-12 h-12 bg-yellow-400 text-blue-900 flex items-center justify-center rounded-none mx-auto">
+      <Navigation className="w-6 h-6" />
+    </div>
+
+    <h3 class="text-lg font-black text-white uppercase tracking-tight">
+      Cari Unit Nebeng {asal} ke {tujuan}
+    </h3>
+
+    <p class="text-sm text-blue-100 leading-relaxed font-medium">
+      Unit kiriman yang melintas di koridor ini menyisakan bangku kosong. Isi
+      rute dan tanggal Anda, admin akan mengecek unit yang tersedia beserta
+      tarifnya.
+    </p>
+
+    <a
+      href={href}
+      class="block w-full bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-extrabold uppercase tracking-widest text-xs py-4 transition-colors text-center cursor-pointer"
+    >
+      Cari Unit Searah
+    </a>
+
+    <p class="text-[11px] text-blue-200 leading-relaxed">
+      Belum yakin dengan jadwalnya?{' '}
+      <a
+        href={waUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="font-bold text-yellow-400 hover:text-yellow-300 underline underline-offset-2"
+      >
+        Tanya admin via WhatsApp
+      </a>
+    </p>
+  </div>
+</div>

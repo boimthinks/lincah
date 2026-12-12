@@ -5,9 +5,13 @@ interface Props {
 	canonical?: string;
 	noindex?: boolean;
 	hideFloatingWhatsApp?: boolean;
+	/** Mode tombol bilah bawah mobile: `booking` (bawaan) atau `nebeng`. */
+	bottomNavMode?: 'booking' | 'nebeng';
+	/** Tujuan tombol bilah bawah saat mode `nebeng` (opsional). */
+	bottomNavHref?: string;
 }
 
-const { title, description = "Lincah Travel menyediakan layanan travel door-to-door dan rental mobil di Palembang, Sumatera Selatan, Lampung, dan Jambi dengan armada nyaman.", canonical, noindex, hideFloatingWhatsApp = false } = Astro.props;
+const { title, description = "Lincah Travel menyediakan layanan travel door-to-door dan rental mobil di Palembang, Sumatera Selatan, Lampung, dan Jambi dengan armada nyaman.", canonical, noindex, hideFloatingWhatsApp = false, bottomNavMode = 'booking', bottomNavHref } = Astro.props;
 const canonicalURL = new URL((canonical || Astro.url.pathname).replace(/\.html$/, "").replace(/\/index$/, "/"), Astro.site).href;
 import '../index.css';
 import FloatingWhatsApp from '../components/FloatingWhatsApp.astro';
@@ -121,7 +125,7 @@ import { ClientRouter } from 'astro:transitions';
   <body>
     <slot />
     {!hideFloatingWhatsApp && <FloatingWhatsApp />}
-    {!hideFloatingWhatsApp && <MobileBottomNav />}
+    {!hideFloatingWhatsApp && <MobileBottomNav mode={bottomNavMode} href={bottomNavHref} />}
   </body>
 
 </html>

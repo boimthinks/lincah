@@ -170,6 +170,15 @@ Palembang.
 - Tidak ada minimum charge dan tidak ada biaya tambahan untuk pickup luar radius kota, antar ke pelosok, atau layanan malam.
 - Muatan yang melebihi satu bangku penumpang perlu dikonsultasikan ke admin untuk carter armada privat atau ekspedisi kargo dengan tarif terpisah.
 
+### Travel Searah (Ride Sharing) Lintas Sumatera - Jawa
+- Halaman resmi: https://lincahtravel.web.id/ride-sharing
+- Memanfaatkan kapasitas kosong unit mobil kiriman (one-way backhaul) yang tetap melintas dari Medan, Pekanbaru, Jambi, Palembang, Bandar Lampung, Jabodetabek, sampai Bandung dan sebaliknya.
+- Tiga kategori: penumpang perorangan (nebeng per kursi), carter satu unit private drop-off searah, dan titip paket kilat/dokumen.
+- Titik jemput dan antar bisa di kota atau kabupaten mana pun sepanjang jalur dilintasi unit, tidak harus dari titik ujung ke titik ujung.
+- Tarif per permintaan, lebih hemat dari carter penuh searah karena dibagi antar penumpang unit yang sama. Tarif final dikonfirmasi admin setelah unit pada koridor dimaksud ditemukan.
+- Tanggal keberangkatan paling cepat H+1 (besok). Pemesanan untuk hari yang sama tidak dilayani karena unit dan tarif perlu dicocokkan admin lebih dulu. Tidak ada opsi tanggal fleksibel; jam berangkat bisa bergeser beberapa jam mengikuti pergerakan unit dan dikabari admin lewat WhatsApp.
+- Form permintaan: /ride-sharing?asal=[KotaAsal]&tujuan=[KotaTujuan] (parameter opsional &layanan=carter|paket|kursi).
+
 ---
 
 ## 6. Indeks Artikel Panduan Blog Resmi

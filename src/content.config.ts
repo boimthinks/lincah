@@ -40,6 +40,10 @@ const blogCollection = defineCollection({
     tags: z.array(z.string()).default([]),
     from: z.string().optional(),
     to: z.string().optional(),
+    /** Tandai artikel rute lintas pulau yang memakai layanan travel searah
+     *  (`/ride-sharing`). Menampilkan CTA khusus karena rute seperti Jakarta,
+     *  Bandung, atau Medan belum terdaftar di koleksi `rute`. */
+    rideSearah: z.boolean().default(false),
     faq: z.array(z.object({
       q: z.string(),
       a: z.string(),

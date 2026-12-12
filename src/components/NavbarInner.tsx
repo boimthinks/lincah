@@ -10,6 +10,7 @@ export default function NavbarInner() {
     { name: 'Travel Palembang', id: '', path: '/' },
     { name: 'Harga', id: 'travel', path: '/travel' },
     { name: 'Booking', id: 'booking', path: '/booking' },
+    { name: 'Nebeng', id: 'ride-sharing', path: '/ride-sharing' },
     { name: 'Blog', id: 'blog', path: '/blog' },
     { name: 'Tentang Kami', id: 'tentang-kami', path: '/tentang-kami' },
   ];
@@ -48,7 +49,7 @@ export default function NavbarInner() {
               <a
                 key={item.id}
                 href={item.path}
-                className="px-3 py-2 rounded-none text-xs font-bold uppercase tracking-wider transition-colors duration-200 text-slate-600 hover:text-blue-700 hover:bg-slate-50"
+                className="px-2 lg:px-3 py-2 rounded-none text-[11px] lg:text-xs font-bold uppercase tracking-wider whitespace-nowrap transition-colors duration-200 text-slate-600 hover:text-blue-700 hover:bg-slate-50"
               >
                 {item.name}
               </a>

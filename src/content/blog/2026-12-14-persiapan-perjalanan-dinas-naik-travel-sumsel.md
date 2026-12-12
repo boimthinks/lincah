@@ -3,7 +3,7 @@ title: "Persiapan Perjalanan Dinas Travel"
 judul_seo: "Persiapan Perjalanan Dinas Naik Travel di Sumatera Selatan"
 slug: "persiapan-perjalanan-dinas-naik-travel-sumsel"
 description: "Persiapan perjalanan dinas naik travel di Sumatera Selatan, dari dokumen tugas, kebutuhan nota resmi, pilihan armada, sampai cadangan jadwal."
-pubDate: "2026-12-14"
+pubDate: "2026-12-22"
 draft: true
 author: "Tim Konten Lincah Travel"
 image_url: "/img/persiapan-perjalanan-dinas-naik-travel-sumsel.webp"

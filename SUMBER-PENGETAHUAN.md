@@ -52,6 +52,84 @@ Rute-rute berikut adalah **fokus utama bisnis dan target optimasi SEO/pemasaran 
 
 ---
 
+## 3b. Layanan Travel Searah (Ride Sharing) Sumatera sampai Jawa
+
+Halaman resmi: `/ride-sharing` (`src/pages/ride-sharing.astro`).
+Form: `src/components/RideSharingForm.tsx`. Daftar wilayah: `src/data/wilayah-travel-searah.ts`.
+
+**Konsep:** memanfaatkan kapasitas kosong unit mobil kiriman (mobil profit atau
+one-way backhaul) yang tetap melintas searah pada koridor Sumatera sampai Jawa.
+Penumpang hanya menutup sebagian biaya perjalanan yang sudah berjalan, sehingga
+tarif lebih hemat daripada carter penuh searah.
+
+**Fakta yang wajib dipatuhi saat menulis:**
+
+- **Koridor:** Medan, Pekanbaru, Jambi, Palembang, Bandar Lampung, Jabodetabek,
+  Bandung, dua arah. Titik jemput/antar boleh di kota atau kabupaten mana pun
+  sepanjang jalur dilintasi unit, tidak harus ujung ke ujung.
+- **Tiga kategori layanan:** per kursi (nebeng), carter satu unit private
+  drop-off searah, dan titip paket kilat/dokumen.
+- **Tarif:** tidak ada angka yang dipatok di halaman. Tarif per permintaan,
+  dikonfirmasi admin setelah unit pada koridor tersebut ditemukan. Jangan
+  mengarang nominal tarif ride sharing di halaman, artikel, atau llms.
+- **Jadwal dan lead time pemesanan:** tanggal keberangkatan paling cepat H+1
+  (besok). Form memakai atribut `min` tanggal besok dan memvalidasi ulang saat
+  submit, jadi pemesanan untuk hari yang sama tidak bisa dikirim. Jam berangkat
+  masih bisa bergeser beberapa jam mengikuti pergerakan unit, dan pergeseran
+  itu dikabari admin. Tidak ada pilihan tanggal fleksibel di form.
+  Aturan komunikasi: setiap artikel nebeng wajib menyebut aturan minimal
+  sehari sebelum keberangkatan ini secara eksplisit di badan artikel, bukan
+  hanya di form. Alasan yang ditulis ke pembaca: unit dan tarif perlu
+  dicocokkan admin lebih dulu. Jangan menyebut alasan teknis internal.
+- **Armada:** unit kiriman yang aktif melintas, umumnya MPV 6-7 penumpang,
+  kondisi prima karena dipakai perjalanan jarak jauh. Untuk rombongan lebih
+  dari 7 orang, admin mencarikan unit besar (Hiace) pada koridor sama.
+- **Jarak dan jam tempuh per rute (data pemilik 13 Desember 2026):** Palembang
+  ke Bekasi 545 km sekitar 9 jam, Bandung 671 km sekitar 10 jam 36 menit,
+  Pekanbaru 729 km sekitar 19 jam 40 menit, Medan 1.384 km sekitar 34 jam,
+  Dumai 1.007 km sekitar 24 jam, Deli Serdang 1.575 km sekitar 35 jam. Angka
+  ini perkiraan perjalanan unit kiriman, sudah mencakup istirahat dan
+  pergantian pengemudi, dan belum menghitung antrean feri di Bakauheni. Wajib
+  ditulis sebagai perkiraan, bukan jaminan jam tiba. Rute di luar daftar ini
+  belum punya angka resmi, jadi tanya pemilik sebelum menuliskannya.
+- **Bagasi:** barang pribadi muat bagasi. Titip paket maksimal setara satu
+  bangku penumpang. Di atas itu dihitung carter unit atau kargo terpisah.
+  Prinsip harga paket di bagian 4b tetap berlaku (tidak ada tarif per koli,
+  per kg, atau rumus volumetrik).
+
+**Aturan teknis khusus layanan ini (WAJIB):**
+
+- Rute lintas pulau (Jakarta, Bandung, Medan, Pekanbaru, Dumai, Deli Serdang)
+  belum terdaftar di `src/content/rute/` dan tidak punya landing page
+  `/[from]/[to]`. Karena itu:
+  1. Jangan menulis anchor rute otomatis "travel palembang jakarta" di body
+     artikel. Autolink `src/utils/internalLinks.ts` hanya mengenali rute dari
+     koleksi `rute`, sehingga frasa itu akan jatuh ke halaman `/palembang/jakarta`
+     yang tidak ada dan diblokir `cek_tautan.py`.
+  2. Gunakan tautan eksplisit ke form, mis.
+     `[halaman travel searah](/ride-sharing?asal=Palembang&tujuan=Jakarta%20Selatan)`.
+     `cek_tautan.py` mengabaikan query string sehingga URL ini lolos audit.
+  3. Artikel rute searah memakai frontmatter `rideSearah: true` plus `from`/`to`.
+     Flag ini memunculkan tombol `NebengButton` (label "Cari Unit Searah") di bawah pengantar artikel.
+     Jangan menyalakan flag di artikel rute reguler Sumsel.
+- Satu rute satu artikel pilar. Rute searah tidak boleh punya artikel kedua
+  untuk keyword yang sama.
+- Jangan menautkan artikel nebeng ke artikel nebeng lain yang masih berstatus
+  draft. Saat satu artikel terbit lebih dulu, tautan ke yang masih draft
+  menjadi 404 dan memblokir `cek_tautan.py` serta `ship.py`. Sebut judulnya
+  sebagai teks biasa, atau tunggu keduanya sama-sama terbit baru diberi
+  tautan.
+- Setiap artikel wajib menautkan balik ke `/ride-sharing` minimal satu kali
+  dengan URL yang sudah terisi `asal` dan `tujuan`.
+- Query `tujuan`/`asal` dicocokkan persis ke daftar wilayah. Bila nilainya
+  masih umum (mis. `Jakarta` padahal daftar berisi `Jakarta Selatan`,
+  `Jakarta Barat`, dst.), teksnya tetap tampil sebagai kata kunci dan
+  dropdown pilihan langsung dibuka, jadi pengguna tinggal memilih wilayah.
+  Jangan mengubah ini menjadi pemilihan otomatis ke kecocokan pertama,
+  karena bisa menaruh penumpang di wilayah yang salah.
+
+---
+
 ## 4. Rute Populer & Harga (Wajib Dicantumkan Jujur)
 
 Gunakan data ini sebagai social proof dalam artikel:
@@ -205,7 +283,6 @@ tags: ["travel", "palembang", "nama-kota-tujuan"]
 ---
 
 ## 8. Aturan Proyek (Obligatory)
-
 Langggar larangan ini akan menghancurkan konten SEO:
 
 - **No emoji** di dalam artikel (judul/poin bulleted).

@@ -3,7 +3,7 @@ title: "Transportasi Pekerja Tambang Sumsel"
 judul_seo: "Panduan Transportasi Pekerja Tambang di Sumatera Selatan"
 slug: "panduan-transportasi-pekerja-tambang-sumsel"
 description: "Panduan transportasi pekerja tambang di Sumsel: pola rotasi shift, pilihan travel, carter rombongan, dan hal yang perlu disepakati sebelum berangkat."
-pubDate: "2026-12-19"
+pubDate: "2026-12-27"
 draft: true
 author: "Tim Konten Lincah Travel"
 image_url: "/img/panduan-transportasi-pekerja-tambang-sumsel.webp"

@@ -3,7 +3,7 @@ title: "Yang Menentukan Tarif Travel"
 judul_seo: "Apa Saja yang Menentukan Tarif Travel dari Palembang"
 slug: "yang-menentukan-tarif-travel-dari-palembang"
 description: "Penjelasan apa saja yang menentukan tarif travel dari Palembang, dari jarak dan jalur, tarif tol, sampai pengaruh door-to-door dan jam berangkat."
-pubDate: "2026-12-15"
+pubDate: "2026-12-23"
 draft: true
 author: "Tim Konten Lincah Travel"
 image_url: "/img/yang-menentukan-tarif-travel-dari-palembang.webp"

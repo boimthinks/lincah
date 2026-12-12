@@ -1,17 +1,32 @@
 ---
 import { MessageSquare, Phone } from 'lucide-react';
+
+interface Props {
+  /** Mode tombol utama. `booking` (bawaan) mengarah ke /booking,
+   *  `nebeng` mengarah ke form travel searah. */
+  mode?: 'booking' | 'nebeng';
+  /** Tujuan tombol saat mode `nebeng`. Bila kosong, bilah menggulir ke form di
+   *  halaman yang sedang dibuka (dipakai halaman /ride-sharing). Di artikel
+   *  nebeng, nilainya diisi URL /ride-sharing lengkap dengan rute. */
+  href?: string;
+}
+
+const { mode = 'booking', href } = Astro.props;
 const ADMIN_WA = '6281369231893';
+const labelTombol = mode === 'nebeng' ? 'Cari Unit Searah' : 'Booking Sekarang';
 ---
 
 <div class="block md:hidden fixed bottom-0 left-0 right-0 bg-blue-900 border-t border-blue-800 text-white z-[9999] shadow-2xl py-3 px-4">
   <div class="flex items-center justify-between gap-4 max-w-md mx-auto">
-    {/* Button Booking Sekarang */}
+    {/* Tombol utama, labelnya mengikuti halaman tempat bilah ini dipasang */}
     <button
       id="mobile-bottom-booking-btn"
+      data-mode={mode}
+      data-href={href}
       class="flex-1 bg-yellow-400 hover:bg-yellow-300 text-blue-950 font-black uppercase tracking-wider text-xs py-3.5 px-4 text-center cursor-pointer transition-all flex items-center justify-center gap-1.5 rounded-lg"
     >
       <MessageSquare class="w-4 h-4 text-blue-950" />
-      <span>Booking Sekarang</span>
+      <span>{labelTombol}</span>
     </button>
 
     {/* Button WhatsApp */}
@@ -30,8 +45,24 @@ const ADMIN_WA = '6281369231893';
 </div>
 
 <script>
-  // Event listener untuk tombol booking di mobile footer
-  document.getElementById('mobile-bottom-booking-btn')?.addEventListener('click', () => {
+  // Event listener untuk tombol utama di bilah bawah mobile.
+  // Mode `nebeng` menggulir ke form travel searah di halaman itu sendiri;
+  // mode `booking` (bawaan) membuka halaman booking.
+  document.getElementById('mobile-bottom-booking-btn')?.addEventListener('click', (e) => {
+    const tombol = e.currentTarget as HTMLElement | null;
+    const mode = tombol?.dataset.mode;
+    if (mode === 'nebeng') {
+      const tujuan = tombol?.dataset.href;
+      if (tujuan) {
+        window.location.href = tujuan;
+        return;
+      }
+      document.getElementById('form-ride-sharing')?.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start',
+      });
+      return;
+    }
     window.location.href = '/booking';
   });
 </script>

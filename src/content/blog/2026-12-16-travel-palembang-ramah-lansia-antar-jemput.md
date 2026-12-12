@@ -3,7 +3,7 @@ title: "Travel untuk Lansia dengan Antar Jemput Door to Door"
 judul_seo: "Travel Ramah Lansia Palembang Antar Jemput sampai Rumah"
 slug: "travel-palembang-ramah-lansia-antar-jemput"
 description: "Panduan naik travel untuk lansia dari Palembang: penjemputan sampai rumah, pilihan armada, waktu tempuh rute, dan persiapan agar badan tidak pegal."
-pubDate: "2026-12-16"
+pubDate: "2026-12-24"
 draft: true
 author: "Tim Konten Lincah Travel"
 image_url: "/img/travel-palembang-ramah-lansia-antar-jemput.webp"

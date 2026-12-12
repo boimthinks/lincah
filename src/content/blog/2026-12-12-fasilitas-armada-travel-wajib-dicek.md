@@ -3,7 +3,7 @@ title: "Fasilitas Armada yang Wajib Dicek"
 judul_seo: "Fasilitas Armada Travel yang Wajib Dicek Sebelum Berangkat"
 slug: "fasilitas-armada-travel-wajib-dicek"
 description: "Fasilitas armada travel yang wajib dicek sebelum berangkat, dari sabuk pengaman, AC, kondisi ban, sampai port pengisian daya dan lampu kabin."
-pubDate: "2026-12-12"
+pubDate: "2026-12-20"
 draft: true
 author: "Tim Konten Lincah Travel"
 image_url: "/img/fasilitas-armada-travel-wajib-dicek.webp"

@@ -3,7 +3,7 @@ title: "Urutan Antre Travel Berbasis Rute"
 judul_seo: "Mengapa Urutan Antrean Travel Ditentukan oleh Rute Tujuan"
 slug: "urutan-antre-travel-berbasis-rute"
 description: "Alasan antrean travel disusun per rute tujuan, bukan sesuai kedatangan penumpang, dan bagaimana hal ini memengaruhi jam berangkat Anda."
-pubDate: "2026-12-13"
+pubDate: "2026-12-21"
 draft: true
 author: "Tim Konten Lincah Travel"
 image_url: "/img/urutan-antre-travel-berbasis-rute.webp"

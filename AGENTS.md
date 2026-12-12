@@ -170,6 +170,7 @@ Aturan: jangan pernah mengedit `price:` di berkas rute secara manual. Ubah
 - **URL Structure**: 
   - `/travel` (Harga & Rute)
   - `/rental` (Rental Mobil)
+  - `/ride-sharing` (Travel Searah / Ride Sharing lintas Sumatera - Jawa)
   - `/blog` (Index)
   - `/blog/[slug]` (Detail Single Blog)
 - **Blog Layout**: Single blog pages (`/blog/[slug]`) utilize an `8/4 grid layout` with the main content taking `col-span-8` and the sidebar taking `col-span-4`. The sidebar includes `SidebarCTA` and `BlogTOC`. Article content (`<article>`) uses transparent background to blend with the page. Featured image from `image_url` is displayed below breadcrumbs, followed by `title` as H2 heading. The hero section uses `judul_seo` as H1.
@@ -186,9 +187,10 @@ Aturan: jangan pernah mengedit `price:` di berkas rute secara manual. Ubah
 
 ## Content Collections (src/content/)
 Semua data dinamis disimpan dalam Markdown, didefinisikan di `src/content.config.ts`:
-
 1. **`rute`**: `from`, `to` (lowercase), `judul` (opsional, judul tampilan khusus H1/meta title per rute), `price`, `duration`, `departureTimes`, `type` (`utama`|`semua`), `distance`, `description`, `img`.
 2. **`blog`**: `title`, `judul_seo`, `slug`, `description`, `pubDate`, `updatedDate?`, `draft`, `author`, `image_url`, `kategori` (`rute`|`armada`|`tips`|`lokal`), `pengantar`, `kesimpulan`, `tags`, `faq`. Simpan artikel langsung di `src/content/blog/` (tanpa subfolder), nama file `YYYY-MM-DD-slug.md`.
+   - Field opsional `from`/`to` menautkan artikel ke rute di koleksi `rute`.
+   - Field opsional `rideSearah: true` menandai artikel rute lintas pulau (Jakarta, Bandung, Medan, dll.) yang memakai layanan `/ride-sharing`. Flag ini memunculkan tombol `NebengButton` (label "Cari Unit Searah") di bawah pengantar artikel. Jangan dipakai untuk rute reguler Sumsel.
 3. **`city_images`**: Pemetaan gambar kota (prioritas: mapping → route `img` → Unsplash).
 4. **`hotels`**: `city`, `items: [{ name, image, address, phone }]`.
 5. **`public_transport`**: bandara → `flight`, stasiun → `train`, terminal → `directions_bus`, pelabuhan → `directions_boat`.
@@ -214,6 +216,18 @@ Semua data dinamis disimpan dalam Markdown, didefinisikan di `src/content.config
 - `HotelsList.astro`, `PublicTransportList.astro`, `DistrictList.astro`: data per kota.
 - `OtherRoutes.astro` / `OtherPosts.astro`: navigasi sidebar rute / artikel.
 - `BlogTOC.astro`: daftar isi (h2 headings) sidebar.
+- `RideSharingForm.tsx`: Form permintaan travel searah (autocomplete kota koridor
+  Sumatera-Jawa, query params `?asal=&tujuan=&layanan=`, rangkai pesan WhatsApp).
+- `NebengButton.astro`: Kartu CTA bergaya `SidebarCTA` (label "Cari Unit
+  Searah" + tautan "Tanya admin via WhatsApp") di bawah pengantar artikel
+  rute lintas pulau. Tautannya membawa `?asal=&tujuan=#form-ride-sharing`
+  supaya halaman tujuan langsung menggulir ke form. Muncul otomatis bila
+  frontmatter artikel memakai `rideSearah: true`. Di artikel bertanda itu,
+  `SidebarCTA` booking sengaja tidak dirender.
+- `MobileBottomNav.astro`: bilah tombol bawah mobile. Prop `mode`
+  (`booking` bawaan, `nebeng`) menentukan label dan aksi; `Layout`
+  meneruskannya lewat prop `bottomNavMode`. Halaman `/ride-sharing` memakai
+  `nebeng` sehingga tombolnya menggulir ke `#form-ride-sharing`.
 - `SidebarCTA.astro`: CTA sticky reusable.
 - `FloatingWhatsApp.astro`: tombol WA melayang (z-index 9999).
 - `RelatedPosts.astro`: kartu artikel terkait horizontal.

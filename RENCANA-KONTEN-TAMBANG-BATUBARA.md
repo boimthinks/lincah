@@ -233,7 +233,8 @@ Dikerjakan hanya setelah pemilik mengonfirmasi mitra dan titik antar.
 
 ### 7d. Gelombang 4: Empat Artikel Baru (Antrean Final)
 
-Antrean mulai 2026-12-16, tepat setelah draf terakhir 2026-12-15. Slot 1 adalah
+Antrean mulai 2026-12-26, setelah gelombang artikel nebeng 14-19 Desember
+dan draf 30 hari sampai 2026-12-23. Slot 1 adalah
 pilar rute Muratara karena rutenya sudah live tetapi belum punya artikel,
 sehingga autolink rute saat ini jatuh ke landing page. Tiga slot berikutnya
 adalah artikel non-rute yang tidak menargetkan kata kunci rute penumpang.
@@ -243,10 +244,10 @@ bersyarat, lihat catatan di bawah tabel.
 
 | Slot | Tanggal rencana | Jenis | Judul SEO (50-60 karakter) | Slug | Kata kunci utama |
 |---|---|---|---|---|---|
-| 1 | 2026-12-16 | Pilar rute | Travel Palembang Muratara Rawas Ilir dan Nibung Door to Door | `travel-palembang-muratara-rawas-ilir-nibung` | travel palembang muratara |
-| 2 | 2026-12-17 | Non-rute, tips | Panduan Transportasi Pekerja Tambang di Sumatera Selatan | `panduan-transportasi-pekerja-tambang-sumsel` | transportasi pekerja tambang sumsel |
-| 3 | 2026-12-18 | Non-rute, tips | Sewa Mobil ke Site Tambang Sumsel untuk Rombongan Kerja | `sewa-mobil-ke-site-tambang-sumsel` | sewa mobil ke site tambang |
-| 4 | 2026-12-19 | Non-rute, lokal | Jalan Khusus Batubara Sumsel dan Dampaknya ke Travel | `jalan-khusus-batubara-sumsel` | jalan khusus batubara sumsel |
+| 1 | 2026-12-26 | Pilar rute | Travel Palembang Muratara Rawas Ilir dan Nibung Door to Door | `travel-palembang-muratara-rawas-ilir-nibung` | travel palembang muratara |
+| 2 | 2026-12-27 | Non-rute, tips | Panduan Transportasi Pekerja Tambang di Sumatera Selatan | `panduan-transportasi-pekerja-tambang-sumsel` | transportasi pekerja tambang sumsel |
+| 3 | 2026-12-28 | Non-rute, tips | Sewa Mobil ke Site Tambang Sumsel untuk Rombongan Kerja | `sewa-mobil-ke-site-tambang-sumsel` | sewa mobil ke site tambang |
+| 4 | 2026-12-29 | Non-rute, lokal | Jalan Khusus Batubara Sumsel dan Dampaknya ke Travel | `jalan-khusus-batubara-sumsel` | jalan khusus batubara sumsel |
 
 Pembagian kata kunci di atas sengaja dibuat saling lepas. Slot 2 memegang niat
 informasional pekerja dan rotasi shift, slot 3 memegang niat komersial carter
@@ -449,9 +450,9 @@ Urutan yang disarankan:
 
 1. Perbaikan schema dan `areaServed`, karena harga, durasi, dan jadwal sudah
    disamakan.
-2. Tulis pilar Muratara pada slot 2026-12-16. Rute sudah live, artikelnya belum
+2. Tulis pilar Muratara pada slot 2026-12-26. Rute sudah live, artikelnya belum
    ada, jadi ini yang paling mendesak.
-3. Tulis tiga artikel non-rute pada slot 2026-12-17 sampai 2026-12-19 sesuai
+3. Tulis tiga artikel non-rute pada slot 2026-12-27 sampai 2026-12-29 sesuai
    urutan di bagian 7d. Slot 4 hanya jalan bila verifikasi berita selesai.
 4. Enrich pilar Tanjung Enim, Muara Enim, dan Lahat. Tidak ada URL baru dan
    tidak memakai slot antrean.

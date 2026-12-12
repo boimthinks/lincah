@@ -3,7 +3,7 @@ title: "Persiapan Mudik Lebaran Naik Travel dari Palembang"
 judul_seo: "Waktu Booking Ideal Mudik Lebaran Naik Travel Palembang"
 slug: "mudik-lebaran-naik-travel-dari-palembang"
 description: "Panduan mudik Lebaran naik travel dari Palembang: waktu booking ideal, rute yang cepat penuh, barang bawaan, dan cara menghindari jadwal mepet."
-pubDate: "2026-12-17"
+pubDate: "2026-12-25"
 draft: true
 author: "Tim Konten Lincah Travel"
 image_url: "/img/mudik-lebaran-naik-travel-dari-palembang.webp"

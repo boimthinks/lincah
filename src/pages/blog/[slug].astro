@@ -12,6 +12,7 @@ import RouteCard from '../../components/RouteCard.astro';
 import { getCollection, getEntries, render, getEntry } from 'astro:content';
 import { getPublishedPosts } from '../../lib/blog';
 import BlogContent from '../../components/BlogContent.astro';
+import NebengButton from '../../components/NebengButton.astro';
 import GoogleSourcePreferences from '../../components/GoogleSourcePreferences.astro';
 
 export async function getStaticPaths() {
@@ -78,9 +79,25 @@ if (post.data.from && post.data.to) {
 
 const cityImagesEntry = await getEntry('city_images', 'city-images').catch(() => null);
 const cityImages = cityImagesEntry?.data.cities || {};
+
+// Bilah tombol bawah mobile menyesuaikan jenis artikel. Artikel nebeng
+// (rideSearah) tidak relevan menawarkan "Booking Sekarang", jadi tombolnya
+// diarahkan ke form travel searah dengan rute sudah terisi.
+const nebengHref =
+  post.data.rideSearah && post.data.from && post.data.to
+    ? `/ride-sharing?${new URLSearchParams({
+        asal: post.data.from.replace(/\b\w/g, (c) => c.toUpperCase()),
+        tujuan: post.data.to.replace(/\b\w/g, (c) => c.toUpperCase()),
+      }).toString()}#form-ride-sharing`
+    : undefined;
 ---
 
-<Layout title={pageTitle} description={post.data.description}>
+<Layout
+  title={pageTitle}
+  description={post.data.description}
+  bottomNavMode={post.data.rideSearah ? 'nebeng' : 'booking'}
+  bottomNavHref={nebengHref}
+>
   <meta property="og:title" content={pageTitle} />
   <meta property="og:description" content={post.data.description} />
   <meta property="og:type" content="article" />
@@ -218,9 +235,19 @@ const cityImages = cityImagesEntry?.data.cities || {};
               </div>
             )}
 
-            <h2 class="text-2xl sm:text-3xl font-black text-blue-900 uppercase tracking-tight leading-tight mb-8">
+            <h2 class="text-2xl sm:text-3xl font-black text-blue-900 uppercase tracking-tight leading-tight mb-6">
               {post.data.title}
             </h2>
+
+            {/* Tombol CTA nebeng: khusus artikel rute lintas pulau yang ditandai
+                `rideSearah` di frontmatter. Ditaruh di atas (setelah pengantar),
+                bukan di akhir artikel, supaya pembaca bisa langsung cek unit. */}
+            {post.data.rideSearah && post.data.from && post.data.to && (
+              <NebengButton
+                asal={post.data.from.replace(/\b\w/g, (c) => c.toUpperCase())}
+                tujuan={post.data.to.replace(/\b\w/g, (c) => c.toUpperCase())}
+              />
+            )}
 
             {/* Route Card if 'to' field exists */}
             {routeData && (
@@ -290,11 +317,16 @@ const cityImages = cityImagesEntry?.data.cities || {};
         {/* Sidebar */}
         <div class="lg:col-span-4 space-y-6 lg:sticky lg:top-28 h-fit">
           <BlogTOC headings={headings} />
-          <SidebarCTA
-            title="Butuh Booking Travel?"
-            description="Hubungi admin Lincah Travel sekarang untuk reservasi kursi, tanya tarif promo, atau rute lainnya."
-            buttonText="Booking Sekarang"
-          />
+          {/* CTA booking tidak ditampilkan di artikel rute nebeng (rideSearah):
+              alurnya bukan reservasi kursi, melainkan pencarian unit kiriman.
+              Kartu CTA nebeng sudah ada di alur konten, di bawah pengantar. */}
+          {!post.data.rideSearah && (
+            <SidebarCTA
+              title="Butuh Booking Travel?"
+              description="Hubungi admin Lincah Travel sekarang untuk reservasi kursi, tanya tarif promo, atau rute lainnya."
+              buttonText="Booking Sekarang"
+            />
+          )}
           <SidebarLatestPosts />
           <SidebarSimilarPosts currentPostId={post.id} />
           <SidebarPopularTags />
