@@ -7,10 +7,15 @@
     "dev": "astro dev",
     "start": "astro dev",
     "build": "astro build",
+    "prebuild": "node scripts/tarif.mjs --cek",
     "preview": "astro preview",
     "astro": "astro",
     "clean": "rm -rf dist server.js",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "tarif": "node scripts/tarif.mjs",
+    "tarif:terapkan": "node scripts/tarif.mjs",
+    "tarif:lapor": "node scripts/tarif.mjs --lapor",
+    "tarif:bangun": "node scripts/bangun-tarif.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.9",

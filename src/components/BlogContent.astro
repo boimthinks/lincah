@@ -1,12 +1,14 @@
 ---
 import { getCollection } from 'astro:content';
 import { generateRouteKeywords, injectInternalLinks } from '../utils/internalLinks';
+import { sisipkanTarifTabel } from '../lib/tarifTabel';
 
 const routes = await getCollection('rute');
 const keywords = generateRouteKeywords(routes.map(r => ({ from: r.data.from, to: r.data.to })));
 
 const rawHtml = await Astro.slots.render('default');
-const processedHtml = injectInternalLinks(rawHtml, keywords, 6);
+const withTarif = sisipkanTarifTabel(rawHtml);
+const processedHtml = injectInternalLinks(withTarif, keywords, 6);
 ---
 
 <div class="blog-content" set:html={processedHtml} />

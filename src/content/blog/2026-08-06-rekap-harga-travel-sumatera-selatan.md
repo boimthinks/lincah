@@ -20,17 +20,7 @@ Artikel ini merangkum tarif resmi Lincah Travel untuk rute dari Palembang ke 9 k
 
 Berikut 9 rute yang paling sering kami layani, diurutkan dari yang termurah.
 
-| Tujuan | Harga | Durasi |
-|---|---|---|
-| Prabumulih | Rp 120.000 | 2 jam |
-| Sekayu | Rp 160.000 | 3 jam |
-| Baturaja | Rp 160.000 | 4-5 jam |
-| Muara Enim | Rp 160.000 | 4-5 jam |
-| Lahat | Rp 200.000 | 5-6 jam |
-| Pagaralam | Rp 250.000 | 7-8 jam |
-| Jambi | Rp 250.000 | 6-7 jam |
-| Lubuklinggau | Rp 200.000 | 7-8 jam |
-| Lampung | Rp 300.000 | 4-5 jam via tol |
+<!--tarif hanya="prabumulih,sekayu,baturaja,muara-enim,lahat,pagaralam,jambi,lubuklinggau,lampung"-->
 
 Harga di atas sudah termasuk penjemputan dari alamat Anda di Palembang dan pengantaran sampai tujuan. Untuk rute yang melewati jalan bebas hambatan, biaya gerbangnya sudah dihitung di dalam tarif. Bagasi dan pemberhentian istirahat juga tidak ditagih terpisah, jadi tidak ada biaya kejutan di tengah jalan.
 
@@ -70,22 +60,7 @@ Lampung adalah yang paling mahal di daftar utama, Rp 300.000 untuk 4-5 jam via T
 
 Selain 10 rute di atas, masih ada tujuan lain yang tarifnya perlu Anda tahu. Ringkasannya begini.
 
-| Tujuan | Harga | Durasi |
-|---|---|---|
-| Sungai Lilin | Rp 180.000 | 3 jam |
-| Betung | Rp 120.000 | 3-4 jam |
-| Belitang | Rp 150.000 | 5-6 jam |
-| Martapura | Rp 200.000 | 5 jam |
-| Batu Marta | Rp 200.000 | 5-6 jam |
-| Muara Dua | Rp 220.000 | 7-8 jam |
-| Tugumulyo | Rp 180.000 | 7-8 jam |
-| Bayung Lencir | Rp 200.000 | 4-5 jam |
-| Danau Ranau | Rp 250.000 | 8-9 jam |
-| Kikim | Rp 250.000 | 7-8 jam |
-| Tebing Tinggi | Rp 210.000 | 8-9 jam |
-| Talang Padang | Rp 400.000 | 10-12 jam |
-| Muara Bulian | Rp 400.000 | 7 jam |
-| Kuala Tungkal | Rp 400.000 | 10-11 jam |
+<!--tarif hanya="sungai-lilin,betung,belitang,martapura,batu-marta,muara-dua,tugumulyo,bayung-lencir,danau-ranau,kikim,tebing-tinggi,talang-padang,muara-bulian,kuala-tungkal"-->
 
 Kalau kota tujuan Anda tidak ada di dua tabel di atas, kemungkinan besar kami tetap bisa mengaturnya. Sebutkan saja ke admin, karena sebagian rute berangkat menyesuaikan permintaan.
 

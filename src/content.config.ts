@@ -29,6 +29,9 @@ const blogCollection = defineCollection({
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
     draft: z.boolean().default(false),
+    /** Artikel riwayat harga: memuat nominal lama sebagai fakta sejarah,
+     *  sehingga dikecualikan dari penyelarasan otomatis `scripts/tarif.mjs`. */
+    riwayatHarga: z.boolean().default(false),
     author: z.string().default('Tim Konten Lincah Travel'),
     image_url: z.string().optional(),
     kategori: z.enum(['rute', 'armada', 'tips', 'lokal']),

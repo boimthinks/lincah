@@ -82,8 +82,88 @@
 
 ## Key Commands
 - `npm run dev`: Start Astro dev server
-- `npm run build`: Build static site to `dist/`
+- `npm run build`: Build static site to `dist/` (dijalankan setelah gerbang `tarif:cek`)
 - `npm run lint`: Run TypeScript type checking
+- `npm run tarif:terapkan`: Selaraskan seluruh harga dari `src/data/tarif.json` (lihat bagian Tarif)
+- `npm run tarif:lapor`: Daftar nominal yang tidak bisa diputuskan otomatis
+- `npm run tarif:bangun`: Bangun ulang `src/data/tarif.json` dari berkas rute + llms
+
+## Tarif: Sumber Tunggal `src/data/tarif.json` (WAJIB)
+
+Harga rute **tidak lagi diubah manual satu per satu**. Jika pemilik meminta
+perubahan harga (mis. "naikkan harga Sekayu jadi 175 ribu"), ikuti prosedur
+berikut persis, jangan mengedit artikel atau berkas rute secara manual.
+
+### Prosedur wajib saat diminta mengubah harga
+
+1. **Temukan slug koridor.** Baca `src/data/tarif.json`, cocokkan `nama` atau
+   `label` dengan kota yang diminta. Slug adalah kunci `koridor.<slug>`
+   (mis. `sekayu`, `batu-marta`, `pelabuhan-tanjung-api-api`). Bila kota tidak
+   ada, laporkan bahwa rute itu belum terdaftar; jangan mengarang.
+2. **Ubah satu nilai.** Ubah hanya `koridor.<slug>.harga` menjadi angka baru
+   (tanpa titik, tanpa "Rp", mis. `175000`). Satu entri mewakili **dua arah**
+   (pergi dan balik), jadi jangan mengubahnya dua kali.
+3. **Jalankan `npm run tarif:terapkan`.** Skrip menyelaraskan:
+   - `price:` dan seluruh nominal di `src/content/rute/*.md` (kedua arah)
+   - prosa dan baris tabel di `src/content/blog/*.md`
+   - blok katalog di `public/llms.txt` dan `public/llms-full.txt`
+   - tabel harga di `SUMBER-PENGETAHUAN.md`
+   - `priceRange` di `tentang-kami.astro` dan tarif di `kontak.astro`
+4. **Jalankan `npm run tarif:lapor`.** Bila ada nominal yang tidak bisa
+   diputuskan otomatis, periksa daftarnya. Perbaiki manual hanya baris yang
+   memang tarif rute tersebut; jangan menyentuh nominal non-rute.
+5. **Jalankan `npm run build` dan `python3 ../_workflow/cek_tautan.py --id 9`.**
+   `prebuild` menjalankan `tarif.mjs --cek`, sehingga build (dan otomatis
+   `ship.py`) **gagal** bila JSON diubah tetapi belum diterapkan. Tidak perlu
+   mengubah `_workflow/ship.py`.
+6. **Laporkan** slug, harga lama, harga baru, jumlah berkas yang berubah, dan
+   sisa nominal manual. **Jangan commit, push, atau deploy** kecuali diminta
+   terpisah.
+
+### Aturan teknis yang perlu dipahami agent
+
+- **Jangan pernah mengedit `price:` di `src/content/rute/*.md` manual.** Nilai
+  itu cermin dari JSON dan akan ditimpa/diblokir oleh gerbang `tarif:cek`.
+- **Harga jemputan Bandara SMB II** = harga rute + `bandaraTambahan`
+  (saat ini 50000). Ubah `bandaraTambahan` di JSON bila kebijakan berubah;
+  skrip menyesuaikan angka bandara di artikel dan llms-full.
+- **Kunci penggantian** adalah harga yang sedang tertulis di berkas rute
+  (bukan `git HEAD`). Efeknya, mengubah `tarif.json` dua kali tanpa commit
+  tetap benar; tidak ada angka lama yang tertinggal.
+- Sebuah nominal hanya disentuh bila nilainya sama dengan harga rute itu dan
+  baris/tabelnya menyebut koridor tersebut, atau artikel itu memang artikel
+  rute tersebut (dari `from`/`to` frontmatter, atau slug artikel). Nominal lain
+  (tarif tol, BBM, kereta, hotel, paket kilat, carter) tidak tersentuh.
+- Untuk rute baru: tambahkan berkas di `src/content/rute/`, lalu jalankan
+  `npm run tarif:bangun` untuk memperbarui `tarif.json` (idempoten), kemudian
+  `npm run tarif:terapkan`.
+- **Artikel riwayat harga** (pengumuman perubahan tarif) memuat nominal lama
+  sebagai fakta sejarah, mis. "dari Rp 180.000 menjadi Rp 160.000". Beri
+  `riwayatHarga: true` di frontmatter agar `tarif.mjs` melewatinya. Tanpa flag
+  itu, skrip akan menimpa nominal lama dan merusak makna artikel. Contoh:
+  `src/content/blog/2026-12-20-penyesuaian-tarif-11-rute-travel-palembang.md`.
+
+**Layanan import** di `src/lib/tarif.ts`:
+- `koridor`, `koridorPalembang` — data rute dari JSON
+- `rupiah(nilai)`, `angka(nilai)` — format "Rp 160.000" / "160.000"
+- `cariKoridor('sekayu')`, `hargaBandara(nilai)`, `rentangHarga()`
+
+**Tabel harga otomatis di artikel.** Jangan menulis tabel harga rute manual.
+Tulis penanda di markdown dan tabel dirender saat build dari `tarif.json`:
+
+```
+<!--tarif tabel-->                                  seluruh rute, urut harga
+<!--tarif grup="sumsel-selatan"-->                  satu grup
+<!--tarif hanya="sekayu,baturaja" kolom="lengkap"--> rute tertentu + kolom jadwal
+<!--tarif urut="nama"-->                            urut nama
+```
+
+Penanda diproses `src/lib/tarifTabel.ts` lewat `BlogContent.astro`. Tabel
+campuran (yang memuat kolom jarak, armada, atau perbandingan kereta) tetap
+ditulis manual; angkanya diselaraskan otomatis oleh `tarif:terapkan`.
+
+Aturan: jangan pernah mengedit `price:` di berkas rute secara manual. Ubah
+`tarif.json` lalu jalankan `npm run tarif:terapkan`.
 
 ## Project Conventions
 - **Dynamic Routing**: Routes are generated from `src/content/rute/*.md` using `[from]/[to].astro`.

@@ -1,0 +1,805 @@
+{
+  "$skema": 1,
+  "$keterangan": "Sumber tunggal tarif. Ubah harga di sini lalu jalankan: npm run tarif:terapkan",
+  "bandaraTambahan": 50000,
+  "grup": {
+    "sumsel-barat-tengah": "Koridor Barat & Tengah (Sumatera Selatan)",
+    "sumsel-selatan": "Koridor Selatan & OKU Raya",
+    "wisata": "Koridor Barat Daya (Wisata Alam)",
+    "muba": "Koridor Utara & Musi Banyuasin (Lintas Timur)",
+    "pali": "Koridor Penukal Abab Lematang Ilir (PALI)",
+    "pesisir": "Koridor Tenggara & Pesisir",
+    "antarprovinsi": "Koridor Antar-Provinsi (Jambi & Lampung)",
+    "lintas": "Rute Lintas Kota (Tanpa Palembang)"
+  },
+  "koridor": {
+    "babat-supat": {
+      "nama": "Babat Supat",
+      "label": "Babat Supat",
+      "labelFull": "Babat Supat",
+      "harga": 160000,
+      "durasi": "3 Jam 15 Menit",
+      "jadwal": [
+        "08:00 WIB",
+        "14:00 WIB",
+        "18:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 14.00, 18.00 WIB",
+      "jadwalFull": "08.00, 14.00, 18.00 WIB",
+      "grup": "muba",
+      "berkas": {
+        "balik": "babat-supat-palembang.md",
+        "maju": "palembang-babat-supat.md"
+      }
+    },
+    "babat-toman": {
+      "nama": "Babat Toman",
+      "label": "Babat Toman",
+      "labelFull": "Babat Toman",
+      "harga": 180000,
+      "durasi": "4 Jam 20 Menit",
+      "jadwal": [
+        "08:00 WIB",
+        "14:00 WIB",
+        "17:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 14.00, 17.00, 20.00 WIB",
+      "jadwalFull": "08.00, 14.00, 17.00, 20.00 WIB",
+      "grup": "muba",
+      "berkas": {
+        "maju": "palembang-babat-toman.md"
+      }
+    },
+    "bangko": {
+      "nama": "Bangko",
+      "label": "Bangko",
+      "labelFull": "Bangko (Merangin)",
+      "harga": 450000,
+      "durasi": "8 - 9 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "19:00 WIB"
+      ],
+      "jadwalTampil": "Merangin Jambi",
+      "jadwalFull": "08.00, 19.00 WIB",
+      "grup": "antarprovinsi",
+      "berkas": {
+        "balik": "bangko-palembang.md",
+        "maju": "palembang-bangko.md"
+      }
+    },
+    "batu-marta": {
+      "nama": "Batu Marta",
+      "label": "Batu Marta Unit 2",
+      "labelFull": "Batu Marta Unit 2",
+      "harga": 200000,
+      "durasi": "5 - 6 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "15:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 15.00, 20.00 WIB (Drop Maksimal Unit 2)",
+      "jadwalFull": "08.00, 15.00, 20.00 WIB (Batas antar maksimal sampai Unit 2 karena jalan unit dalam rusak)",
+      "grup": "sumsel-selatan",
+      "berkas": {
+        "balik": "batu-marta-palembang.md",
+        "maju": "palembang-batu-marta.md"
+      }
+    },
+    "baturaja": {
+      "nama": "Baturaja",
+      "label": "Baturaja",
+      "labelFull": "Baturaja",
+      "harga": 160000,
+      "durasi": "4 - 5 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "14:00 WIB",
+        "17:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 14.00, 17.00, 20.00 WIB",
+      "jadwalFull": "08.00, 14.00, 17.00, 20.00 WIB via Prabumulih",
+      "grup": "sumsel-selatan",
+      "berkas": {
+        "balik": "baturaja-palembang.md",
+        "maju": "palembang-baturaja.md"
+      }
+    },
+    "bayung-lencir": {
+      "nama": "Bayung Lencir",
+      "label": "Bayung Lencir",
+      "labelFull": "Bayung Lencir",
+      "harga": 200000,
+      "durasi": "4 - 5 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "14:00 WIB",
+        "19:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 14.00, 19.00 WIB",
+      "jadwalFull": "08.00, 14.00, 19.00 WIB",
+      "grup": "muba",
+      "berkas": {
+        "balik": "bayung-lencir-palembang.md",
+        "maju": "palembang-bayung-lencir.md"
+      }
+    },
+    "belitang": {
+      "nama": "Belitang",
+      "label": "Belitang",
+      "labelFull": "Belitang",
+      "harga": 150000,
+      "durasi": "5 - 6 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "15:00 WIB",
+        "19:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 15.00, 19.00 WIB",
+      "jadwalFull": "08.00, 15.00, 19.00 WIB",
+      "grup": "sumsel-selatan",
+      "berkas": {
+        "balik": "belitang-palembang.md",
+        "maju": "palembang-belitang.md"
+      }
+    },
+    "betung": {
+      "nama": "Betung",
+      "label": "Betung",
+      "labelFull": "Betung",
+      "harga": 120000,
+      "durasi": "3 - 4 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "14:00 WIB",
+        "17:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 14.00, 17.00, 20.00 WIB",
+      "jadwalFull": "08.00, 14.00, 17.00, 20.00 WIB",
+      "grup": "muba",
+      "berkas": {
+        "balik": "betung-palembang.md",
+        "maju": "palembang-betung.md"
+      }
+    },
+    "danau-ranau": {
+      "nama": "Danau Ranau",
+      "label": "Danau Ranau",
+      "labelFull": "Danau Ranau",
+      "harga": 250000,
+      "durasi": "8 - 9 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "14:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 14.00, 20.00 WIB",
+      "jadwalFull": "08.00, 14.00, 20.00 WIB",
+      "grup": "sumsel-selatan",
+      "berkas": {
+        "balik": "danau-ranau-palembang.md",
+        "maju": "palembang-danau-ranau.md"
+      }
+    },
+    "empat-lawang": {
+      "nama": "Empat Lawang",
+      "label": "Empat Lawang",
+      "labelFull": "Empat Lawang",
+      "harga": 200000,
+      "durasi": "8 - 9 Jam",
+      "jadwal": [
+        "10:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "10.00, 20.00 WIB (Door-to-door sampai desa)",
+      "jadwalFull": "10.00, 20.00 WIB (Door-to-door sampai desa di Tebing Tinggi, Pendopo, Muara Pinang, dan Lintang Kanan)",
+      "grup": "sumsel-barat-tengah",
+      "berkas": {
+        "balik": "empat-lawang-palembang.md",
+        "maju": "palembang-empat-lawang.md"
+      }
+    },
+    "indralaya": {
+      "nama": "Indralaya",
+      "label": "Indralaya (UNSRI)",
+      "labelFull": "Indralaya (UNSRI)",
+      "harga": 80000,
+      "durasi": "45 Menit",
+      "jadwal": [
+        "Setiap Jam (06:00 - 20:00)"
+      ],
+      "jadwalTampil": "Keberangkatan setiap jam (06.00 - 20.00 WIB) via Tol Palindra",
+      "jadwalFull": "setiap jam (06.00 - 20.00 WIB) via Tol Palindra",
+      "grup": "sumsel-barat-tengah",
+      "berkas": {
+        "balik": "indralaya-palembang.md",
+        "maju": "palembang-indralaya.md"
+      }
+    },
+    "jambi": {
+      "nama": "Jambi",
+      "label": "Jambi",
+      "labelFull": "Jambi",
+      "harga": 250000,
+      "durasi": "6 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "13:00 WIB",
+        "16:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 13.00, 16.00, 20.00 WIB",
+      "jadwalFull": "08.00, 13.00, 16.00, 20.00 WIB via Lintas Timur",
+      "grup": "antarprovinsi",
+      "berkas": {
+        "balik": "jambi-palembang.md",
+        "maju": "palembang-jambi.md"
+      }
+    },
+    "jambi-bangko": {
+      "nama": "Bangko",
+      "label": "Bangko",
+      "labelFull": "Bangko",
+      "harga": 200000,
+      "durasi": "2 - 3 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "14:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 14.00, 20.00 WIB",
+      "jadwalFull": "08.00, 14.00, 20.00 WIB",
+      "grup": "lintas",
+      "berkas": {
+        "lintas": "jambi-bangko.md"
+      }
+    },
+    "kikim": {
+      "nama": "Kikim",
+      "label": "Kikim",
+      "labelFull": "Kikim",
+      "harga": 200000,
+      "durasi": "7 - 8 Jam",
+      "jadwal": [
+        "10:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "10.00, 20.00 WIB",
+      "jadwalFull": "08.00, 14.00, 20.00 WIB",
+      "grup": "sumsel-barat-tengah",
+      "berkas": {
+        "balik": "kikim-palembang.md",
+        "maju": "palembang-kikim.md"
+      }
+    },
+    "kuala-tungkal": {
+      "nama": "Kuala Tungkal",
+      "label": "Kuala Tungkal",
+      "labelFull": "Kuala Tungkal",
+      "harga": 400000,
+      "durasi": "10 - 11 Jam",
+      "jadwal": [
+        "07:00 WIB",
+        "19:00 WIB"
+      ],
+      "jadwalTampil": "Transit pelabuhan ke Batam/Kepri",
+      "jadwalFull": "07.00, 19.00 WIB (Pintu feri ke Kepulauan Riau / Batam)",
+      "grup": "antarprovinsi",
+      "berkas": {
+        "balik": "kuala-tungkal-palembang.md",
+        "maju": "palembang-kuala-tungkal.md"
+      }
+    },
+    "lahat": {
+      "nama": "Lahat",
+      "label": "Lahat",
+      "labelFull": "Lahat",
+      "harga": 200000,
+      "durasi": "5 - 6 Jam",
+      "jadwal": [
+        "10:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "10.00, 20.00 WIB",
+      "jadwalFull": "10.00, 20.00 WIB via Koridor Merapi",
+      "grup": "sumsel-barat-tengah",
+      "berkas": {
+        "balik": "lahat-palembang.md",
+        "maju": "palembang-lahat.md"
+      }
+    },
+    "lampung": {
+      "nama": "Lampung",
+      "label": "Lampung",
+      "labelFull": "Lampung",
+      "harga": 300000,
+      "durasi": "4 - 5 Jam (Via Tol)",
+      "jadwal": [
+        "09:00 WIB",
+        "15:00 WIB",
+        "21:00 WIB"
+      ],
+      "jadwalTampil": "09.00, 15.00, 21.00 WIB",
+      "jadwalFull": "09.00, 15.00, 21.00 WIB",
+      "grup": "antarprovinsi",
+      "berkas": {
+        "balik": "lampung-palembang.md",
+        "maju": "palembang-lampung.md"
+      }
+    },
+    "lintang-kanan": {
+      "nama": "Lintang Kanan",
+      "label": "Lintang Kanan",
+      "labelFull": "Lintang Kanan",
+      "harga": 260000,
+      "durasi": "9 - 10 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "15:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 15.00, 20.00 WIB",
+      "jadwalFull": "08.00, 15.00, 20.00 WIB",
+      "grup": "sumsel-barat-tengah",
+      "berkas": {
+        "balik": "lintang-kanan-palembang.md",
+        "maju": "palembang-lintang-kanan.md"
+      }
+    },
+    "lubuklinggau": {
+      "nama": "Lubuklinggau",
+      "label": "Lubuklinggau",
+      "labelFull": "Lubuklinggau",
+      "harga": 200000,
+      "durasi": "7 - 8 Jam",
+      "jadwal": [
+        "09:00 WIB",
+        "16:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "09.00, 16.00, 20.00 WIB",
+      "jadwalFull": "09.00, 16.00, 20.00 WIB",
+      "grup": "sumsel-barat-tengah",
+      "berkas": {
+        "balik": "lubuklinggau-palembang.md",
+        "maju": "palembang-lubuklinggau.md"
+      }
+    },
+    "martapura": {
+      "nama": "Martapura",
+      "label": "Martapura",
+      "labelFull": "Martapura (OKU Timur)",
+      "harga": 200000,
+      "durasi": "5 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "14:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 14.00, 20.00 WIB",
+      "jadwalFull": "08.00, 14.00, 20.00 WIB",
+      "grup": "sumsel-selatan",
+      "berkas": {
+        "balik": "martapura-palembang.md",
+        "maju": "palembang-martapura.md"
+      }
+    },
+    "muara-beliti": {
+      "nama": "Muara Beliti",
+      "label": "Muara Beliti",
+      "labelFull": "Muara Beliti",
+      "harga": 250000,
+      "durasi": "6 Jam 40 Menit",
+      "jadwal": [
+        "08:00 WIB",
+        "14:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 14.00, 20.00 WIB",
+      "jadwalFull": "08.00, 14.00, 20.00 WIB",
+      "grup": "sumsel-barat-tengah",
+      "berkas": {
+        "maju": "palembang-muara-beliti.md"
+      }
+    },
+    "muara-bulian": {
+      "nama": "Muara Bulian",
+      "label": "Muara Bulian",
+      "labelFull": "Muara Bulian",
+      "harga": 400000,
+      "durasi": "7 Jam",
+      "jadwal": [
+        "09:00 WIB",
+        "16:00 WIB",
+        "21:00 WIB"
+      ],
+      "jadwalTampil": "Dinas Batanghari",
+      "jadwalFull": "09.00, 16.00, 21.00 WIB",
+      "grup": "antarprovinsi",
+      "berkas": {
+        "maju": "palembang-muara-bulian.md"
+      }
+    },
+    "muara-bulian-jambi": {
+      "nama": "Muara Bulian Jambi",
+      "label": "Muara Bulian Jambi",
+      "labelFull": "Muara Bulian Jambi",
+      "harga": 400000,
+      "durasi": "7 Jam",
+      "jadwal": [
+        "09:00 WIB",
+        "16:00 WIB",
+        "21:00 WIB"
+      ],
+      "jadwalTampil": "09.00, 16.00, 21.00 WIB",
+      "jadwalFull": "09.00, 16.00, 21.00 WIB",
+      "grup": "lintas",
+      "berkas": {
+        "balik": "muara-bulian-jambi-palembang.md"
+      }
+    },
+    "muara-dua": {
+      "nama": "Muara Dua",
+      "label": "Muara Dua",
+      "labelFull": "Muara Dua (OKU Selatan)",
+      "harga": 220000,
+      "durasi": "7 - 8 Jam",
+      "jadwal": [
+        "09:00 WIB",
+        "15:00 WIB",
+        "21:00 WIB"
+      ],
+      "jadwalTampil": "09.00, 15.00, 21.00 WIB",
+      "jadwalFull": "09.00, 15.00, 21.00 WIB",
+      "grup": "sumsel-selatan",
+      "berkas": {
+        "balik": "muara-dua-palembang.md",
+        "maju": "palembang-muara-dua.md"
+      }
+    },
+    "muara-enim": {
+      "nama": "Muara Enim",
+      "label": "Muara Enim",
+      "labelFull": "Muara Enim",
+      "harga": 160000,
+      "durasi": "4 - 5 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "14:00 WIB",
+        "17:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 14.00, 17.00, 20.00 WIB",
+      "jadwalFull": "08.00, 14.00, 17.00, 20.00 WIB via Tol Indraprabu & Lintas Tengah",
+      "grup": "sumsel-barat-tengah",
+      "berkas": {
+        "balik": "muara-enim-palembang.md",
+        "maju": "palembang-muara-enim.md"
+      }
+    },
+    "muara-lakitan": {
+      "nama": "Muara Lakitan",
+      "label": "Muara Lakitan",
+      "labelFull": "Muara Lakitan",
+      "harga": 200000,
+      "durasi": "5 - 6 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "10:00 WIB",
+        "14:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 10.00, 14.00, 20.00 WIB",
+      "jadwalFull": "08.00, 10.00, 14.00, 20.00 WIB",
+      "grup": "sumsel-barat-tengah",
+      "berkas": {
+        "balik": "muara-lakitan-palembang.md",
+        "maju": "palembang-muara-lakitan.md"
+      }
+    },
+    "muratara": {
+      "nama": "Muratara",
+      "label": "Muratara (Muara Rupit)",
+      "labelFull": "Muratara (Muara Rupit)",
+      "harga": 280000,
+      "durasi": "8 Jam 49 Menit",
+      "jadwal": [
+        "08:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 20.00 WIB (Rawas Ilir, Rawas Ulu, Nibung)",
+      "jadwalFull": "08.00, 20.00 WIB. Door-to-door ke Rawas Ilir, Rawas Ulu, dan Nibung",
+      "grup": "sumsel-barat-tengah",
+      "berkas": {
+        "balik": "muratara-palembang.md",
+        "maju": "palembang-muratara.md"
+      }
+    },
+    "pagaralam": {
+      "nama": "Pagaralam",
+      "label": "Pagaralam",
+      "labelFull": "Pagaralam",
+      "harga": 250000,
+      "durasi": "7 - 8 Jam",
+      "jadwal": [
+        "10:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "10.00, 20.00 WIB",
+      "jadwalFull": "10.00, 20.00 WIB (Kawasan Wisata Kebun Teh Gunung Dempo)",
+      "grup": "wisata",
+      "berkas": {
+        "balik": "pagaralam-palembang.md",
+        "maju": "palembang-pagaralam.md"
+      }
+    },
+    "pali": {
+      "nama": "Pali",
+      "label": "Pali",
+      "labelFull": "PALI (Talang Ubi / Pendopo)",
+      "harga": 160000,
+      "durasi": "3,5 - 4 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "13:00 WIB",
+        "17:00 WIB",
+        "21:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 13.00, 17.00, 21.00 WIB",
+      "jadwalFull": "08.00, 13.00, 17.00, 21.00 WIB",
+      "grup": "pali",
+      "berkas": {
+        "maju": "palembang-pali.md",
+        "balik": "pali-palembang.md"
+      }
+    },
+    "pelabuhan-tanjung-api-api": {
+      "nama": "Pelabuhan Tanjung Api-Api",
+      "label": "Pelabuhan Tanjung Api-api",
+      "labelFull": "Pelabuhan Tanjung Api-api (TAA)",
+      "harga": 150000,
+      "durasi": "1 Jam 55 Menit",
+      "jadwal": [
+        "06:00 WIB",
+        "09:00 WIB",
+        "13:00 WIB",
+        "16:00 WIB"
+      ],
+      "jadwalTampil": "06.00, 09.00, 13.00, 16.00 WIB (Sambungan feri Bangka)",
+      "jadwalFull": "06.00, 09.00, 13.00, 16.00 WIB (Sambungan tiket kapal feri ke Pulau Bangka / Muntok)",
+      "grup": "pesisir",
+      "berkas": {
+        "maju": "palembang-pelabuhan-tanjung-api-api.md"
+      }
+    },
+    "pendopo-lintang": {
+      "nama": "Pendopo Lintang",
+      "label": "Pendopo Lintang",
+      "labelFull": "Pendopo Lintang",
+      "harga": 230000,
+      "durasi": "8 - 9 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "15:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 15.00, 20.00 WIB",
+      "jadwalFull": "08.00, 15.00, 20.00 WIB",
+      "grup": "sumsel-barat-tengah",
+      "berkas": {
+        "maju": "palembang-pendopo-lintang.md",
+        "balik": "pendopo-lintang-palembang.md"
+      }
+    },
+    "prabumulih": {
+      "nama": "Prabumulih",
+      "label": "Prabumulih",
+      "labelFull": "Prabumulih",
+      "harga": 120000,
+      "durasi": "2 Jam",
+      "jadwal": [
+        "Setiap Jam (07:00 - 21:00)"
+      ],
+      "jadwalTampil": "Setiap jam (07.00 - 21.00 WIB) via Tol Indraprabu",
+      "jadwalFull": "setiap jam (07.00 - 21.00 WIB) via Tol Indraprabu",
+      "grup": "sumsel-barat-tengah",
+      "berkas": {
+        "maju": "palembang-prabumulih.md",
+        "balik": "prabumulih-palembang.md"
+      }
+    },
+    "sekayu": {
+      "nama": "Sekayu",
+      "label": "Sekayu",
+      "labelFull": "Sekayu",
+      "harga": 160000,
+      "durasi": "3 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "13:00 WIB",
+        "16:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 13.00, 16.00 WIB",
+      "jadwalFull": "08.00, 13.00, 16.00 WIB via Simpang Betung - Lais",
+      "grup": "muba",
+      "berkas": {
+        "maju": "palembang-sekayu.md",
+        "balik": "sekayu-palembang.md"
+      }
+    },
+    "sekernan": {
+      "nama": "Sekernan",
+      "label": "Sekernan",
+      "labelFull": "Sekernan",
+      "harga": 230000,
+      "durasi": "7 - 8 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "14:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "Pusat perkantoran Muaro Jambi",
+      "jadwalFull": "08.00, 14.00, 20.00 WIB",
+      "grup": "antarprovinsi",
+      "berkas": {
+        "maju": "palembang-sekernan.md",
+        "balik": "sekernan-palembang.md"
+      }
+    },
+    "simpang-belimbing": {
+      "nama": "Simpang Belimbing",
+      "label": "Simpang Belimbing",
+      "labelFull": "Simpang Belimbing",
+      "harga": 130000,
+      "durasi": "3 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "13:00 WIB",
+        "17:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 13.00, 17.00 WIB",
+      "jadwalFull": "08.00, 13.00, 17.00 WIB",
+      "grup": "sumsel-barat-tengah",
+      "berkas": {
+        "maju": "palembang-simpang-belimbing.md",
+        "balik": "simpang-belimbing-palembang.md"
+      }
+    },
+    "sungai-lilin": {
+      "nama": "Sungai Lilin",
+      "label": "Sungai Lilin",
+      "labelFull": "Sungai Lilin",
+      "harga": 180000,
+      "durasi": "3 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "14:00 WIB",
+        "18:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 14.00, 18.00 WIB",
+      "jadwalFull": "08.00, 14.00, 18.00 WIB",
+      "grup": "muba",
+      "berkas": {
+        "maju": "palembang-sungai-lilin.md",
+        "balik": "sungai-lilin-palembang.md"
+      }
+    },
+    "sungai-penuh": {
+      "nama": "Sungai Penuh",
+      "label": "Sungai Penuh",
+      "labelFull": "Sungai Penuh (Kerinci)",
+      "harga": 500000,
+      "durasi": "11 - 12 Jam",
+      "jadwal": [
+        "07:00 WIB",
+        "18:00 WIB"
+      ],
+      "jadwalTampil": "Kerinci",
+      "jadwalFull": "07.00, 18.00 WIB",
+      "grup": "antarprovinsi",
+      "berkas": {
+        "maju": "palembang-sungai-penuh.md",
+        "balik": "sungai-penuh-palembang.md"
+      }
+    },
+    "talang-padang": {
+      "nama": "Talang Padang",
+      "label": "Talang Padang",
+      "labelFull": "Talang Padang (Lampung Barat)",
+      "harga": 400000,
+      "durasi": "10 - 12 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "14:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "Lintas Tanggamus / Lampung Barat",
+      "jadwalFull": "08.00, 14.00, 20.00 WIB",
+      "grup": "antarprovinsi",
+      "berkas": {
+        "maju": "palembang-talang-padang.md",
+        "balik": "talang-padang-palembang.md"
+      }
+    },
+    "tanjung-enim": {
+      "nama": "Tanjung Enim",
+      "label": "Tanjung Enim",
+      "labelFull": "Tanjung Enim",
+      "harga": 170000,
+      "durasi": "4 - 5 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "14:00 WIB",
+        "17:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 14.00, 17.00, 20.00 WIB (Akses Tambang PTBA)",
+      "jadwalFull": "08.00, 14.00, 17.00, 20.00 WIB (Akses Tambang PTBA)",
+      "grup": "sumsel-barat-tengah",
+      "berkas": {
+        "maju": "palembang-tanjung-enim.md",
+        "balik": "tanjung-enim-palembang.md"
+      }
+    },
+    "tebing-tinggi": {
+      "nama": "Tebing Tinggi",
+      "label": "Tebing Tinggi Empat Lawang",
+      "labelFull": "Tebing Tinggi (Empat Lawang)",
+      "harga": 210000,
+      "durasi": "8 - 9 Jam",
+      "jadwal": [
+        "10:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "10.00, 20.00 WIB",
+      "jadwalFull": "10.00, 20.00 WIB",
+      "grup": "sumsel-barat-tengah",
+      "berkas": {
+        "maju": "palembang-tebing.md",
+        "balik": "tebing-tinggi-palembang.md"
+      }
+    },
+    "tugumulyo": {
+      "nama": "Tugumulyo",
+      "label": "Tugumulyo",
+      "labelFull": "Tugumulyo",
+      "harga": 180000,
+      "durasi": "7 - 8 Jam",
+      "jadwal": [
+        "09:00 WIB",
+        "16:00 WIB",
+        "20:00 WIB"
+      ],
+      "jadwalTampil": "09.00, 16.00, 20.00 WIB",
+      "jadwalFull": "09.00, 16.00, 20.00 WIB",
+      "grup": "sumsel-selatan",
+      "berkas": {
+        "maju": "palembang-tugumulyo.md",
+        "balik": "tugumulyo-palembang.md"
+      }
+    },
+    "ujan-mas": {
+      "nama": "Ujan Mas",
+      "label": "Ujan Mas",
+      "labelFull": "Ujan Mas",
+      "harga": 140000,
+      "durasi": "3,5 - 4 Jam",
+      "jadwal": [
+        "08:00 WIB",
+        "13:00 WIB",
+        "17:00 WIB"
+      ],
+      "jadwalTampil": "08.00, 13.00, 17.00 WIB",
+      "jadwalFull": "08.00, 13.00, 17.00 WIB",
+      "grup": "sumsel-barat-tengah",
+      "berkas": {
+        "maju": "palembang-ujan-mas.md",
+        "balik": "ujan-mas-palembang.md"
+      }
+    }
+  }
+}

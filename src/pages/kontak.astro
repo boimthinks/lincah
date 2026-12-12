@@ -3,8 +3,10 @@ import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/NavbarInner.tsx';
 import Footer from '../components/Footer.astro';
 import { Phone, Mail, MapPin, MessageCircle, Clock, Globe, Shield, Users, Car, CheckCircle2 } from 'lucide-react';
+import { cariKoridor, rupiah } from '../lib/tarif';
 
 const ADMIN_WA = '6281369231893';
+const tarifLubukLinggau = rupiah(cariKoridor('lubuklinggau')!.harga);
 const title = "Hubungi Kami - Reservasi Lincah Travel 24 Jam";
 const description = "Hubungi admin Lincah Travel untuk tiket travel, rental mobil & carter. Layanan WhatsApp 24 jam respon cepat di Sumsel 0813-6923-1893.";
 ---
@@ -216,7 +218,7 @@ const description = "Hubungi admin Lincah Travel untuk tiket travel, rental mobi
               <span>Berapa tarif travel Palembang ke Lubuk Linggau?</span>
               <span class="text-blue-700 text-xl group-open:rotate-45 transition-transform">+</span>
             </summary>
-            <p class="text-slate-600 text-sm leading-relaxed mt-4">Tarif travel Palembang – Lubuk Linggau adalah Rp 200.000 per orang untuk layanan shuttle door-to-door. Harga sudah termasuk penjemputan di alamat dalam kota Palembang dan pengantaran hingga tujuan di Lubuk Linggau serta sekitarnya.</p>
+            <p class="text-slate-600 text-sm leading-relaxed mt-4">Tarif travel Palembang – Lubuk Linggau adalah {tarifLubukLinggau} per orang untuk layanan shuttle door-to-door. Harga sudah termasuk penjemputan di alamat dalam kota Palembang dan pengantaran hingga tujuan di Lubuk Linggau serta sekitarnya.</p>
           </details>
 
           <details class="bg-white border border-slate-200 p-6 group">

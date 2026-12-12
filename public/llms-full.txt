@@ -227,6 +227,7 @@ Berikut adalah daftar artikel panduan perjalanan, komparasi rute, dan jadwal yan
 47. `travel-bandara-smb-ii-palembang-ke-lubuklinggau`: Koneksi penumpang pesawat tujuan Lubuklinggau.
 48. `travel-bandara-smb-ii-palembang-ke-prabumulih`: Jemputan bandara ke Prabumulih dua jam, tarif Rp120.000.
 49. `travel-bandara-smb-ii-palembang-ke-tanjung-enim`: Jemputan bandara ke Tanjung Enim dan Lawang Kidul untuk dinas tambang, tarif Rp220.000.
+50. `penyesuaian-tarif-11-rute-travel-palembang`: Pengumuman penyesuaian tarif 11 rute dari Palembang beserta arah baliknya, tabel harga lama dan harga baru.
 
 ---
 

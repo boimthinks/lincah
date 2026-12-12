@@ -3,8 +3,10 @@ import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/NavbarInner.tsx';
 import Footer from '../components/Footer.astro';
 import { MapPin, Clock, MessageCircle, Mail, ShieldCheck, Route, Car, Headphones, FileText, ArrowRight, CheckCircle2, Linkedin, Youtube, Facebook, Pin } from 'lucide-react';
+import { rentangHarga } from '../lib/tarif';
 
 const ADMIN_WA = '6281369231893';
+const tarif = rentangHarga();
 const title = "Tentang Lincah Travel, Agensi Travel Door to Door Palembang";
 const description = "Lincah Travel adalah agensi perjalanan Palembang yang menghubungkan penumpang dengan mitra sopir dan pool travel di 37 kota Sumatera. CS 24 jam.";
 
@@ -113,7 +115,7 @@ const aboutSchema = {
       "slogan": "Cepat, Aman, Nyaman",
       "telephone": "+6281369231893",
       "email": "info@lincahtravel.web.id",
-      "priceRange": "Rp80.000 - Rp500.000",
+      "priceRange": `Rp${tarif.min.toLocaleString('id-ID')} - Rp${tarif.max.toLocaleString('id-ID')}`,
       "foundingDate": "2021",
       "address": {
         "@type": "PostalAddress",
