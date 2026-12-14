@@ -4,7 +4,7 @@ judul_seo: "Travel Searah Palembang Bekasi Hemat via Tol Cikampek"
 slug: "travel-searah-palembang-bekasi-murah"
 description: "Travel searah Palembang Bekasi memakai bangku kosong unit kiriman. Jalur tol Trans Sumatera sampai Cikampek, turun langsung di kawasan industri."
 pubDate: "2026-12-14"
-draft: true
+draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/travel-searah-palembang-bekasi-murah.webp"
 kategori: "rute"
