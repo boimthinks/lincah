@@ -3,8 +3,8 @@ title: "Travel Searah Palembang Bandung"
 judul_seo: "Travel Searah Palembang Bandung Lewat Cipularang Hemat"
 slug: "travel-searah-palembang-bandung-cipularang"
 description: "Travel searah Palembang Bandung lewat tol Trans Jawa dan Cipularang. Jarak 671 kilometer, sekitar 10 jam 36 menit, turun langsung di Bandung."
-pubDate: "2026-12-15"
-draft: true
+pubDate: "2026-12-16"
+draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/travel-searah-palembang-bandung-cipularang.webp"
 kategori: "rute"
