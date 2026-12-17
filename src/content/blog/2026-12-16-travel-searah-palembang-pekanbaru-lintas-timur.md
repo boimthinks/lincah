@@ -3,8 +3,8 @@ title: "Travel Searah Palembang Pekanbaru"
 judul_seo: "Travel Searah Palembang Pekanbaru Jalur Lintas Timur"
 slug: "travel-searah-palembang-pekanbaru-lintas-timur"
 description: "Travel searah Palembang Pekanbaru lewat lintas timur Sumatera. Jarak 729 kilometer, sekitar 19 jam 40 menit, dengan istirahat dan pergantian pengemudi."
-pubDate: "2026-12-16"
-draft: true
+pubDate: "2026-12-17"
+draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/travel-searah-palembang-pekanbaru-lintas-timur.webp"
 kategori: "rute"
