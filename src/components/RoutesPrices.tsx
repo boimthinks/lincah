@@ -109,11 +109,11 @@ export default function RoutesPrices({ routes, cityImages, showMainRoutes = true
                   <div className="absolute bottom-4 left-4 right-4 z-10 flex items-center justify-between text-left">
                     <div>
                       <span className="block text-[9px] uppercase font-bold text-slate-400 tracking-wider mb-0.5">Dari</span>
-                      <h4 className="text-lg font-extrabold text-blue-900 uppercase leading-none">{route.from}</h4>
+                      <h3 className="text-lg font-extrabold text-blue-900 uppercase leading-none">{route.from}</h3>
                     </div>
                     <div className="text-right">
                       <span className="block text-[9px] uppercase font-bold text-slate-400 tracking-wider mb-0.5">Tujuan</span>
-                      <h4 className="text-lg font-extrabold text-blue-900 uppercase leading-none">{route.to}</h4>
+                      <h3 className="text-lg font-extrabold text-blue-900 uppercase leading-none">{route.to}</h3>
                     </div>
                   </div>
                 </a>
@@ -208,6 +208,8 @@ export default function RoutesPrices({ routes, cityImages, showMainRoutes = true
             </div>
             <input
               type="text"
+              name="cariKota"
+              aria-label={activeTab === 'dari' ? 'Cari kota tujuan' : 'Cari kota asal'}
               placeholder={activeTab === 'dari' ? 'Ketik kota tujuan Anda (cth: Lahat, Sekayu)...' : 'Ketik kota asal Anda (cth: Lahat, Sekayu)...'}
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}

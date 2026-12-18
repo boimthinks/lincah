@@ -111,16 +111,6 @@ const jsonLdService = {
   },
 };
 
-const jsonLdFaq = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: faq.map((item) => ({
-    '@type': 'Question',
-    name: item.q,
-    acceptedAnswer: { '@type': 'Answer', text: item.a },
-  })),
-};
-
 const jsonLdBreadcrumb = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -149,7 +139,6 @@ const jsonLdBreadcrumb = {
   <meta property="og:type" content="website" />
 
   <script type="application/ld+json" set:html={JSON.stringify(jsonLdService)} />
-  <script type="application/ld+json" set:html={JSON.stringify(jsonLdFaq)} />
   <script type="application/ld+json" set:html={JSON.stringify(jsonLdBreadcrumb)} />
 
   <Navbar client:load />

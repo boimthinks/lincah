@@ -101,14 +101,6 @@ const imgAlt = `travel ${from} ${to} murah`;
     "name": judulRute,
     "description": metaDescription,
     "image": resolvedImg,
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.8",
-      "bestRating": "5",
-      "worstRating": "1",
-      "ratingCount": 142,
-      "reviewCount": 142
-    },
     "offers": {
       "@type": "Offer",
       "url": `https://lincahtravel.web.id/${fromCitySlug}/${toCitySlug}`,
@@ -128,19 +120,7 @@ const imgAlt = `travel ${from} ${to} murah`;
         "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
         "merchantReturnDays": 30
       },
-      "seller": {
-        "@type": "LocalBusiness",
-        "name": "Lincah Travel",
-        "telephone": "+6281369231893",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Lorong Tj. Burung Utama, Bukit Lama, Kec. Ilir Bar. I",
-          "addressLocality": "Kota Palembang",
-          "addressRegion": "Sumatera Selatan",
-          "postalCode": "30139",
-          "addressCountry": "ID"
-        }
-      }
+      "seller": { "@id": "https://lincahtravel.web.id/#organization" }
     }
   })} />
 

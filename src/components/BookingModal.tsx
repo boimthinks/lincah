@@ -494,7 +494,12 @@ Terima kasih!`;
       </div>
 
       {/* Isi Form */}
-      <form onSubmit={step === 1 ? handleStep1Submit : handleFormSubmit} className="p-6 space-y-4 text-left max-h-[80vh] overflow-y-auto">
+      <form
+        onSubmit={step === 1 ? handleStep1Submit : handleFormSubmit}
+        toolname="pesanTiketTravelLincah"
+        tooldescription="Pesan tiket travel door-to-door Lincah Travel: isi nama, nomor WhatsApp, asal, tujuan, tanggal, jam, jumlah penumpang, dan alamat penjemputan. Data dikirim ke admin melalui WhatsApp."
+        className="p-6 space-y-4 text-left max-h-[80vh] overflow-y-auto"
+      >
         {errorMessage && (
           <div className="p-3 bg-red-50 border-l-4 border-red-500 text-red-700 text-xs font-bold">
             {errorMessage}
@@ -506,7 +511,7 @@ Terima kasih!`;
           <>
             {/* Nama Penumpang */}
             <div>
-              <label className="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1">
+              <label htmlFor="bk-nama" className="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1">
                 Nama Lengkap / Panggilan <span className="text-red-500">*</span>
               </label>
               <div className="relative">
@@ -514,8 +519,11 @@ Terima kasih!`;
                   <User className="w-4 h-4" />
                 </span>
                 <input
+                  id="bk-nama"
+                  name="nama"
                   type="text"
                   required
+                  autoComplete="name"
                   placeholder="Contoh: Rian Hidayat"
                   value={nama}
                   onChange={(e) => setNama(e.target.value)}
@@ -526,7 +534,7 @@ Terima kasih!`;
 
             {/* Nomor WhatsApp */}
             <div>
-              <label className="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1">
+              <label htmlFor="bk-whatsapp" className="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1">
                 Nomor WhatsApp <span className="text-red-500">*</span>
               </label>
               <div className="flex">
@@ -534,8 +542,12 @@ Terima kasih!`;
                   +62
                 </span>
                 <input
+                  id="bk-whatsapp"
+                  name="whatsapp"
                   type="tel"
                   required
+                  autoComplete="tel"
+                  inputMode="tel"
                   placeholder="81234567890"
                   value={whatsapp}
                   onChange={(e) => setWhatsapp(e.target.value.replace(/^0+/, '').replace(/\D/g, ''))}
@@ -547,10 +559,12 @@ Terima kasih!`;
             {/* Dari & Tujuan */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1">
+                <label htmlFor="bk-asal" className="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1">
                   Asal
                 </label>
                 <select
+                  id="bk-asal"
+                  name="asal"
                   value={asal}
                   onChange={(e) => {
                     setAsal(e.target.value);
@@ -567,10 +581,12 @@ Terima kasih!`;
               </div>
 
               <div>
-                <label className="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1">
+                <label htmlFor="bk-tujuan" className="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1">
                   Tujuan <span className="text-red-500">*</span>
                 </label>
                 <select
+                  id="bk-tujuan"
+                  name="tujuan"
                   value={tujuan}
                   onChange={(e) => setTujuan(e.target.value)}
                   required
@@ -591,14 +607,17 @@ Terima kasih!`;
             {/* Tanggal & Jam */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1">
+                <label htmlFor="bk-tanggal" className="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1">
                   Tanggal Berangkat <span className="text-red-500">*</span>
                 </label>
                 <div className="relative">
                   <input
+                    id="bk-tanggal"
+                    name="tanggal"
                     type="text"
                     inputMode="numeric"
                     required
+                    autoComplete="off"
                     placeholder="DD/MM/YYYY"
                     value={tanggalDisplay}
                     onChange={handleTanggalChange}
@@ -608,10 +627,11 @@ Terima kasih!`;
                   {/* Overlay kalender native: klik area kanan untuk memilih dari popup kalender */}
                   <input
                     type="date"
+                    name="tanggalKalender"
+                    aria-label="Pilih tanggal dari kalender"
                     value={tanggal}
                     min={new Date().toISOString().split('T')[0]}
                     tabIndex={-1}
-                    aria-label="Pilih tanggal dari kalender"
                     onChange={(e) => {
                       const iso = e.target.value;
                       if (iso) {
@@ -625,10 +645,12 @@ Terima kasih!`;
               </div>
 
               <div>
-                <label className="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1">
+                <label htmlFor="bk-jam" className="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1">
                   Jadwal Jam <span className="text-red-500">*</span>
                 </label>
                 <select
+                  id="bk-jam"
+                  name="jam"
                   value={jam}
                   onChange={(e) => setJam(e.target.value)}
                   className="w-full bg-slate-50 border border-slate-300 px-3 py-2.5 text-sm font-bold text-slate-900 focus:bg-white focus:outline-none focus:border-blue-700"
@@ -643,10 +665,12 @@ Terima kasih!`;
 
             {/* Jumlah Penumpang */}
             <div>
-              <label className="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1">
+              <label htmlFor="bk-jumlah" className="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1">
                 Jumlah Penumpang
               </label>
               <select
+                id="bk-jumlah"
+                name="jumlahPenumpang"
                 value={jumlahPenumpang}
                 onChange={(e) => setJumlahPenumpang(parseInt(e.target.value) || 1)}
                 className="w-full bg-slate-50 border border-slate-300 px-3 py-2.5 text-sm font-bold text-slate-900 focus:bg-white focus:outline-none focus:border-blue-700"
@@ -677,7 +701,7 @@ Terima kasih!`;
           <>
             <div>
               <div className="flex items-center justify-between mb-2">
-                <label className="block text-xs font-extrabold uppercase tracking-wider text-slate-700">
+                <label htmlFor="bk-cari-lokasi" className="block text-xs font-extrabold uppercase tracking-wider text-slate-700">
                   Peta Titik Jemput <span className="text-red-500">*</span>
                 </label>
                 <button
@@ -693,7 +717,10 @@ Terima kasih!`;
 
               <div className="flex gap-1.5 mb-2">
                 <input
+                  id="bk-cari-lokasi"
+                  name="cariLokasi"
                   type="text"
+                  aria-label={`Cari lokasi atau jalan di ${asal}`}
                   placeholder={`Cari lokasi/jalan di ${asal}...`}
                   value={searchMapText}
                   onChange={(e) => setSearchMapText(e.target.value)}
@@ -728,8 +755,11 @@ Terima kasih!`;
               ></div>
 
               <textarea
+                id="bk-alamat"
+                name="alamatJemput"
                 required
                 rows={3}
+                aria-label="Detail alamat penjemputan"
                 placeholder="Detail alamat penjemputan (cth: Nomor rumah, patokan)..."
                 value={alamatJemput}
                 onChange={(e) => setAlamatJemput(e.target.value)}

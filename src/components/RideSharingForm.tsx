@@ -203,6 +203,7 @@ function KotaAutocomplete({
       <div className="relative">
         <input
           id={id}
+          name={id}
           ref={inputRef}
           type="text"
           role="combobox"
@@ -454,7 +455,12 @@ Mohon info ketersediaan unit, tarif, dan titik jemput yang memungkinkan. Terima 
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 border border-slate-200 shadow-xl bg-white">
-          <form onSubmit={handleSubmit} className="p-6 sm:p-9 lg:col-span-8 space-y-6">
+          <form
+            onSubmit={handleSubmit}
+            toolname="mintaNebengTravelLincah"
+            tooldescription="Minta nebeng atau sewa unit Lincah Travel: isi asal, tujuan, jumlah penumpang, tanggal, nama, dan nomor WhatsApp agar admin mengonfirmasi unit dan tarif via WhatsApp."
+            className="p-6 sm:p-9 lg:col-span-8 space-y-6"
+          >
             {pesanError && (
               <div className="bg-red-50 border-l-4 border-red-500 p-3.5 text-xs font-bold text-red-700">
                 {pesanError}
@@ -552,6 +558,7 @@ Mohon info ketersediaan unit, tarif, dan titik jemput yang memungkinkan. Terima 
                   </label>
                   <select
                     id="pax"
+                    name="jumlahPenumpang"
                     value={pax}
                     onChange={(e) => setPax(parseInt(e.target.value, 10) || 1)}
                     className="w-full bg-slate-50 border border-slate-300 px-3 py-3 text-sm font-bold text-slate-900 focus:bg-white focus:outline-none focus:border-blue-700"
@@ -581,6 +588,7 @@ Mohon info ketersediaan unit, tarif, dan titik jemput yang memungkinkan. Terima 
                 </label>
                 <input
                   id="tanggal"
+                  name="tanggal"
                   type="date"
                   min={tanggalMin}
                   value={tanggal}
@@ -606,7 +614,9 @@ Mohon info ketersediaan unit, tarif, dan titik jemput yang memungkinkan. Terima 
                 </label>
                 <input
                   id="nama"
+                  name="nama"
                   type="text"
+                  autoComplete="name"
                   value={nama}
                   onChange={(e) => setNama(e.target.value)}
                   placeholder="Contoh: Rian Hidayat"
@@ -623,7 +633,9 @@ Mohon info ketersediaan unit, tarif, dan titik jemput yang memungkinkan. Terima 
                 </label>
                 <input
                   id="whatsapp"
+                  name="whatsapp"
                   type="tel"
+                  autoComplete="tel"
                   inputMode="tel"
                   value={whatsapp}
                   onChange={(e) => setWhatsapp(e.target.value)}

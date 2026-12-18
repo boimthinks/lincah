@@ -62,49 +62,6 @@ const description = "Travel Palembang door-to-door ke Lampung, Jambi, Baturaja &
     }
   })} />
 
-  <script type="application/ld+json" set:html={JSON.stringify({
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": faqsData.map(f => ({
-      "@type": "Question",
-      "name": f.question,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": f.answer
-      }
-    }))
-  })} />
-
-  <script type="application/ld+json" set:html={JSON.stringify({
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Lincah Travel",
-    "url": "https://lincahtravel.web.id/",
-    "logo": "https://lincahtravel.web.id/favicon.svg",
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "telephone": "+6281369231893",
-      "contactType": "customer service",
-      "availableLanguage": ["Indonesian"]
-    },
-    "sameAs": [
-      "https://www.tiktok.com/@lincahtravelpalembang",
-      "https://www.youtube.com/@lincahtravel",
-      "https://www.linkedin.com/company/lincah-travel/",
-      "https://web.facebook.com/profile.php?id=61591225023421",
-      "https://id.pinterest.com/lincahtravel/",
-      "https://maps.google.com/?cid=15329926894755066633"
-    ],
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Lorong Tj. Burung Utama, Bukit Lama, Kec. Ilir Bar. I",
-      "addressLocality": "Kota Palembang",
-      "addressRegion": "Sumatera Selatan",
-      "postalCode": "30139",
-      "addressCountry": "ID"
-    }
-  })} />
-
   <Navbar client:load />
   <main>
     <Hero routes={routesData} client:load />

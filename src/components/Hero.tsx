@@ -120,7 +120,12 @@ export default function Hero({ routes }: HeroProps) {
                 </p>
               </div>
 
-              <form onSubmit={handleSearchSubmit} className="space-y-4">
+              <form
+                onSubmit={handleSearchSubmit}
+                toolname="cariRuteTravelLincah"
+                tooldescription="Cari rute travel Lincah dan hitung tarif dari Palembang ke kota tujuan di Sumsel/Sumatera, lalu lanjut ke pemesanan via WhatsApp admin."
+                className="space-y-4"
+              >
                 <div className="space-y-1">
                   <label htmlFor="from-city" className="block text-[10px] uppercase font-bold tracking-wider text-blue-300">
                     Asal Keberangkatan
@@ -128,8 +133,10 @@ export default function Hero({ routes }: HeroProps) {
                   <div className="relative">
                     <input
                       id="from-city"
+                      name="kotaAsal"
                       type="text"
                       readOnly
+                      toolparamdescription="Kota asal keberangkatan, saat ini selalu Palembang (kota, bandara, atau stasiun)."
                       value="Palembang (Kota / Bandara / Stasiun)"
                       className="w-full bg-white/10 text-white border border-white/20 p-3.5 pr-10 rounded-none text-sm font-semibold focus:outline-none focus:bg-white focus:text-slate-900"
                     />
@@ -146,6 +153,8 @@ export default function Hero({ routes }: HeroProps) {
                   <div className="relative">
                     <select
                       id="to-city"
+                      name="kotaTujuan"
+                      toolparamdescription="Kota tujuan yang dipilih dari daftar rute tersedia untuk menghitung tarif."
                       value={selectedRouteId}
                       onChange={(e) => setSelectedRouteId(e.target.value)}
                       className="w-full bg-white/10 text-white border border-white/20 p-3.5 pr-10 rounded-none text-sm font-semibold focus:outline-none focus:bg-white focus:text-slate-950"

@@ -157,6 +157,19 @@ html {
 
 .blog-content img {
   width: 100%;
+  height: auto;
+  /* Atribut width/height tidak ikut dari konten markdown; aspect-ratio
+     menahan ruang sebelum gambar termuat supaya tata letak tidak bergeser. */
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  margin: 1.5rem 0;
+}
+
+.blog-content iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
   border: 1px solid #e2e8f0;
   border-radius: 0.75rem;
   margin: 1.5rem 0;
