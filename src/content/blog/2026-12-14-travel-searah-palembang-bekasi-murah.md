@@ -4,6 +4,7 @@ judul_seo: "Travel Searah Palembang Bekasi Hemat via Tol Cikampek"
 slug: "travel-searah-palembang-bekasi-murah"
 description: "Travel searah Palembang Bekasi memakai bangku kosong unit kiriman. Jalur tol Trans Sumatera sampai Cikampek, turun langsung di kawasan industri."
 pubDate: "2026-12-14"
+updatedDate: "2026-12-20"
 draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/travel-searah-palembang-bekasi-murah.webp"
@@ -36,6 +37,14 @@ Perjalanan Palembang ke Bekasi menempuh jarak sekitar 545 kilometer. Rutenya mem
 Pilihan transportasinya tidak banyak. Bus AKAP berhenti di terminal dan Anda masih harus mencari angkutan lanjutan. Travel reguler umumnya berhenti di Jakarta. Carter mobil memberi kenyamanan penuh, tetapi seluruh biaya perjalanan ditanggung sendiri walaupun kursi belakang kosong.
 
 Ada satu pilihan lain yang jarang ditawarkan secara terbuka. Unit mobil kiriman yang memang sedang mengangkut barang ke arah Cikarang sering punya bangku kosong. Anda bisa ikut menumpang di dalamnya, membayar sebagian biaya perjalanan, dan turun langsung di depan gerbang pabrik.
+
+| Aspek | Travel searah | Bus AKAP | Carter satu unit |
+|---|---|---|---|
+| Titik turun | Langsung ke alamat atau gerbang kawasan industri di Bekasi | Terminal, masih perlu angkutan lanjutan | Sepenuhnya sesuai alamat pemesan |
+| Biaya | Membagi biaya bangku kosong unit kiriman | Tiket bus antarkota | Seluruh biaya perjalanan ditanggung pemesan |
+| Kepastian jadwal | Mengikuti jadwal unit kiriman, tanggal dan jam dikonfirmasi admin | Terjadwal tetap | Sepenuhnya milik pemesan |
+| Waktu pemesanan | Paling cepat sehari sebelumnya, disarankan 3-7 hari lebih awal | Bisa mendadak | Sesuai kesepakatan |
+| Bagasi | Barang pribadi dan alat tangan ringan, muatan di atas satu bangku dihitung carter | Terbatas sesuai aturan bus | Lebih luas untuk keluarga besar |
 
 ## Kenapa banyak unit kiriman melintas ke arah Bekasi
 

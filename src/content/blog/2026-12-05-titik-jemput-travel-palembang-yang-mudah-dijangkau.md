@@ -4,6 +4,7 @@ judul_seo: "Titik Jemput Travel Palembang yang Bisa Dijangkau Cepat"
 slug: "titik-jemput-travel-palembang-yang-mudah-dijangkau"
 description: "Daftar titik jemput travel Palembang yang mudah dijangkau, dari Simpang Patal sampai Talang Kelapa, plus cara menyebutkan alamat agar mobil tidak memutar."
 pubDate: "2026-12-05"
+updatedDate: "2026-12-20"
 draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/titik-jemput-travel-palembang-yang-mudah-dijangkau.webp"
@@ -51,6 +52,14 @@ Kawasan Ilir Barat dan Bukit Besar sering dipakai penumpang yang lanjut ke Lahat
 Talang Kelapa, Sako, dan Jakabaring menjadi titik jemput bagi penumpang yang tinggal di pinggiran dan tidak mau masuk ke pusat kota. Untuk Talang Kelapa, pengemudi biasanya memilih titik temu di jalan utama kompleks agar tidak terjebak gang sempit.
 
 Kawasan sekitar kampus Indralaya juga cukup sering, terutama untuk penumpang yang pulang ke kampung saat libur kuliah.
+
+| Kawasan penjemputan | Cocok untuk penumpang menuju | Catatan pengemudi |
+|---|---|---|
+| Simpang Patal, Pasar Kuto, Jalan Sudirman | Kawasan pusat kota dan perkantoran | Ramai, pengemudi perlu waktu lebih lama untuk menepi |
+| Ilir Barat dan Bukit Besar | Lahat dan Pagaralam | Jalur keluar ke arah barat lebih cepat dari sisi ini |
+| Talang Kelapa, Sako, Jakabaring | Pinggiran kota yang tidak mau masuk pusat kota | Pengemudi biasanya memilih titik temu di jalan utama kompleks |
+| Sekitar kampus Indralaya | Mahasiswa pulang kampung saat libur kuliah | Sering dipakai pada musim libur semester |
+| Bandara SMB II | Penumpang yang baru mendarat | Titik temu area kedatangan, pantau nomor penerbangan |
 
 ## Cara menyebutkan alamat agar tidak salah
 

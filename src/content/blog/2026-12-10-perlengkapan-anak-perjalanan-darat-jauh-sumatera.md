@@ -4,6 +4,7 @@ judul_seo: "Perlengkapan Anak untuk Perjalanan Darat Jauh Sumatera"
 slug: "perlengkapan-anak-perjalanan-darat-jauh-sumatera"
 description: "Perlengkapan anak untuk perjalanan darat jauh di Sumatera, dari camilan, pakaian ganti, obat ringan, sampai cara mengatur waktu tidur di mobil."
 pubDate: "2026-12-09"
+updatedDate: "2026-12-20"
 draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/perlengkapan-anak-perjalanan-darat-jauh-sumatera.webp"
@@ -59,6 +60,13 @@ Menatap layar dalam waktu lama di kendaraan yang bergerak membuat mata fokus dek
 Sebagai gantinya, siapkan mainan kecil, buku bergambar, atau aktivitas sederhana seperti menghitung kendaraan dari jendela. Aktivitas yang melibatkan pandangan ke luar kendaraan jauh lebih aman.
 
 Kalau tetap ingin memberi layar, batasi waktunya dan selingi dengan melihat keluar jendela. Untuk rute berkelok, layar sebaiknya dihindari sama sekali.
+
+| Kategori perlengkapan | Contoh barang | Alasan dan cara pakai |
+|---|---|---|
+| Camilan dan minum | Biskuit, keripik tipis, roti kering, air putih dalam botol bertutup | Camilan kering tidak berkuah dan tidak berbau tajam lebih jarang memicu mual, diberikan sedikit-sedikit |
+| Pakaian dan suhu | Jaket tipis, selimut kecil, satu set pakaian ganti berbahan katun longgar | Kabin ber-AC lebih dingin bagi anak, dan pakaian basah akibat tumpahan membuat anak rewel |
+| Hiburan | Mainan kecil, buku bergambar, aktivitas menghitung kendaraan dari jendela | Mengalihkan perhatian tanpa menatap layar lama yang memicu mual di jalan berkelok |
+| Obat dan kebutuhan darurat | Obat demam sesuai anjuran dokter, plester luka, tisu basah, kantong sampah, kantong cadangan | Dosis obat anak berbeda dari orang dewasa, jadi jangan beri obat anti mabuk tanpa konsultasi |
 
 ## Mengatur waktu dan posisi duduk
 

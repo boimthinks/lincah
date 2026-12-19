@@ -4,11 +4,25 @@ judul_seo: "Panduan Oleh-Oleh Khas Prabumulih Nanas Queen Kuliner Lokal"
 slug: "oleh-oleh-khas-prabumulih"
 description: "Mau bawa pulang oleh-oleh Prabumulih? Daftar nanas Queen, Monas, sambal nanas, pempek, lokasi toko, plus rute travel Palembang Prabumulih."
 pubDate: "2026-08-27"
+updatedDate: "2026-12-20"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZOzpjtbjK-OhUtype_qdIx21JV7LyK2KXczr0HAa0qOM84LnysGQecw0yaXj5FVArAdX83KzKIeLtOko_qQo_UX0Us-TXVpUCTk3otZ87pg5iltEy4CGOSs4t3y5LPa8OuR4v6js7iHAMWL5lgC5VckOAiigtZY33WAMbSgj4K0AxVvx_8MeizYMzGypq/s600/lincah-travel-nanas-prabumulih.webp"
 kategori: "lokal"
 pengantar: "Pulang dari Prabumulih rasanya kurang lengkap kalau tas masih kosong. Kota ini punya julukan Kota Nanas bukan sekadar pepatah, karena varietas Nanas Queen-nya sudah tembus pasar ekspor. Panduan ini merangkum apa yang harus dibeli, di toko mana, dan bagaimana praktisnya menuju lokasi tersebut dari Palembang."
 kesimpulan: "Oleh-oleh Prabumulih bukan cuma makanan, tapi potongan bisnis warga lokal yang terus berinovasi dari buah nanas. Kalau Anda butuh jemputan langsung ke alamat dan titip belanjaan aman di bagasi, hubungi admin Lincah Travel lewat WhatsApp untuk pesan travel Palembang Prabumulih hari ini."
+faq:
+  - q: "Oleh-oleh khas Prabumulih apa saja yang paling dicari?"
+    a: "Nanas segar varietas Queen, Monas atau moci nanas, bolu gulung nanas, sambal nanas, dodol nanas, sirup nanas, keripik nanas, selai nanas, dan wajik nanas."
+  - q: "Di mana beli oleh-oleh nanas Prabumulih?"
+    a: "Kampung Nanas Karang Jaya untuk nanas segar langsung kebun petani, Pasar Tradisional Modern di pusat kota untuk Monas dan bolu gulung, serta sentra petani Cambai dan Prabumulih Timur untuk harga grosir."
+  - q: "Berapa lama perjalanan Palembang Prabumulih dan berapa tarif tolnya?"
+    a: "Perjalanan lewat Tol Indralaya-Prabumulih sekitar 1,5-2 jam. Tarif tol golongan I Rp85.000, golongan II dan III Rp127.500, serta golongan IV dan V Rp170.000 dengan pembayaran non-tunai."
+  - q: "Oleh-oleh apa yang bisa dibeli di jalur lintas menuju Palembang?"
+    a: "Di Kecamatan Gelumbang ada Kue Semprong Ibu Linda dan Keripik Singkong Ibu Rini di Gang Serai No. 56, Desa Karang Endah."
+  - q: "Bagaimana tips membawa sambal nanas agar tidak bocor di bagasi?"
+    a: "Pilih kemasan kaleng atau plastik vakum tersegel rapat, dan datang saat musim panen nanas untuk buah terbaik dengan harga lebih miring."
+  - q: "Apakah Lincah Travel melayani rute Palembang Prabumulih?"
+    a: "Ya, layanan door-to-door menjemput langsung ke alamat di Palembang dan mengantar sampai alamat tujuan di Prabumulih."
 tags: ["travel", "palembang", "prabumulih", "oleh-oleh", "kuliner"]
 ---
 
@@ -31,6 +45,14 @@ Warga lokal menyulap buah kebanggaan ini menjadi aneka produk kreatif. Daftar di
 - Keripik Nanas: diiris tipis dan renyah, rasa asli buah tetap terasa.
 - Selai Nanas: olesan roti atau isian kue kering rumahan.
 - Wajik Nanas: ketan manis berpadu parutan nanas segar, tekstur dan rasa kaya.
+
+| Produk | Bentuk | Cocok untuk | Tempat beli |
+|---|---|---|---|
+| Nanas segar Queen | Buah utuh | Dibawa pulang atau dikonsumsi di rumah | Kampung Nanas Karang Jaya atau sentra petani Cambai dan Prabumulih Timur |
+| Monas (Moci Nanas) | Camilan kenyal berisi selai nanas | Oleh-oleh ringan | Pasar Tradisional Modern dan toko oleh-oleh pusat kota |
+| Bolu gulung nanas | Kue moist dengan selai nanas | Keluarga dan kerabat | Pasar Tradisional Modern |
+| Sambal nanas | Kemasan botol atau kaleng | Teman makan pindang atau nasi hangat | Pasar Tradisional Modern dan toko oleh-oleh |
+| Dodol, wajik, keripik, sirup, dan selai nanas | Camilan atau produk olahan | Dibawa pulang jarak jauh | Toko oleh-oleh di pusat kota dan deretan Toko Stasiun |
 
 ## Kuliner Khas Prabumulih Sepanjang Perjalanan
 

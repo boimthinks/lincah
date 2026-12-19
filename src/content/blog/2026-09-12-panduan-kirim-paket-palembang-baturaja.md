@@ -4,6 +4,7 @@ judul_seo: "Kirim Paket Palembang Baturaja Layanan Same Day Tarif Ongkir"
 slug: "panduan-kirim-paket-palembang-baturaja"
 description: "Kirim paket Palembang Baturaja sampai hari yang sama via travel door-to-door. Cek tarif hemat, jadwal harian, dan pesan via WhatsApp."
 pubDate: "2026-09-12"
+updatedDate: "2026-12-20"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixoZsrNT8DIW0uD4W2zUSfeuOuQWogdk0dZG1-z1mRYdyLBiHCM3AXMJ1lBndeHQcm5e-JgGvonUmtXw-b1j9ShTuveaa8tpBJbGk0jYV1NgFafk7ZHQ3KvFtQ-XGE6PsAnbVUq8IDKAWvmp67RrW3romiyrxOMYsbejs8EHbHBQqDG4-vmKdIYd-kNrJ1/s600/kirim-paket-palembang-baturaja_poco.webp"
 kategori: "tips"
@@ -28,6 +29,13 @@ faq:
 ---
 
 Logistik antara Palembang dan Baturaja hidup setiap hari. Ada pempek vakum yang harus sampai segar, berkas lelang yang tidak boleh terlambat, suku cadang mesin pabrik yang perlu segera dipasang. Rute sejauh 200 kilometer ini bukan hanya tentang orang bepergian, tapi juga tentang barang yang harus bergerak tepat waktu.
+
+| Aspek | Titipan travel same-day | Ekspedisi kargo reguler |
+|---|---|---|
+| Waktu tiba | 4-6 jam di hari yang sama | 1-2 hari kerja |
+| Dasar tarif | Sama dengan tarif penumpang, selama muat bagasi dan tidak melebihi satu bangku | Berdasarkan timbangan berat atau volume |
+| Kendaraan | Ikut armada travel penumpang yang berangkat rutin | Truk box atau blind van dengan hub transit |
+| Cocok untuk | Dokumen, makanan beku, suku cadang darurat, elektronik kecil | Muatan partai besar atau barang tidak mendesak |
 
 ## Dua Pilihan Utama Kirim Paket Palembang Baturaja
 

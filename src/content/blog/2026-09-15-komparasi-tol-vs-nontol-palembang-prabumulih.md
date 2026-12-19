@@ -4,6 +4,7 @@ judul_seo: "Tol vs Non Tol Palembang Prabumulih Waktu Tempuh Biaya"
 slug: "komparasi-tol-vs-nontol-palembang-prabumulih"
 description: "Analisis tol vs non-tol Palembang Prabumulih: waktu tempuh 45 menit vs 2 jam. Simak rekomendasi perjalanan travel door-to-door terbaik."
 pubDate: "2026-09-15"
+updatedDate: "2026-12-20"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1MfpM1br5JDntlte4Zd2jsOpoPd4Z0FPvOMj7fw48uThXHhm7cQH7zvCymilMC0N7CXpoNIcT_x1hG5OmDJt0uC-x0C-xs1x6cfD_oXaDEpuwkx1NwsE9jK4yj1MS1Bfv_xDllKBox1W2EcxWAnSUyakUySSGWt6-mAnZ8FQsMyGN_3dunfQmFPwKJQY_/s600/Panduan-Tol-Non-Tol-Palembang-Prabumulih_poco.webp"
 kategori: "rute"
@@ -44,6 +45,16 @@ Andi Pratama, kontraktor yang sering menggunakan layanan kami untuk keperluan pr
 Jalur non tol melintasi Indralaya, Gelumbang, dan Lembak dengan total jarak sekitar 90-95 km. Di kondisi ideal, perjalanan via jalur ini membutuhkan waktu 2 jam. Namun di jam sibuk, waktu tempuh bisa membengkak hingga 3,5 jam.
 
 Titik rawan macet yang sering kami jumpai meliputi Pasar Tumpah Gelumbang saat pagi hari, perlintasan rel kereta api batubara di sepanjang jalur, dan iring-iringan truk angkutan berat dari perkebunan kelapa sawit.
+
+| Aspek | Via tol Trans Sumatera | Via jalur arteri non-tol |
+|---|---|---|
+| Jalur | Palindra dan Indra-Prabu, keluar di Gerbang Tol Karangan | Indralaya, Gelumbang, dan Lembak |
+| Jarak | 80-85 km | 90-95 km |
+| Waktu tempuh | 45-60 menit | 2 jam, bisa 3,5 jam saat jam sibuk |
+| Tarif tol Golongan I | Sekitar Rp30.000 sekali jalan | Rp0 |
+| Konsumsi BBM | 15-20 persen lebih irit karena putaran mesin stabil | Lebih boros karena stop-and-go |
+| Titik rawan | Tidak ada simpang sebidang atau lampu merah | Pasar tumpah Gelumbang, perlintasan kereta batubara, truk sawit |
+| Daya tarik | Perjalanan terprediksi, rest area lengkap | Kuliner pindang pegagan dan oleh-oleh nanas madu |
 
 ## Rincian Biaya: Tarif Tol vs Efisiensi Bahan Bakar
 

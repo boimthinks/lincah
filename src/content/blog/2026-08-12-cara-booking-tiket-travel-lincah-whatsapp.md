@@ -4,11 +4,25 @@ judul_seo: "Cara Booking Tiket Travel Lincah via WhatsApp 24 Jam"
 slug: "cara-booking-tiket-travel-lincah-whatsapp"
 description: "Panduan cara booking tiket travel Lincah via WhatsApp 24 jam. Format pesan lengkap, konfirmasi cepat, dan penjemputan door-to-door anti ribet."
 pubDate: "2026-08-12"
+updatedDate: "2026-12-20"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWlUIcfd9wWQtLB43c26PDfkTMdlmBc81ZTq6ObgO-zi9krSWPgFEmcz84edWBveuAx1S4jpHK6cc8i14tYVA9OmDn-X83DrG9GvLpg38qskfa04S7-8xU74zlE7nweiJsPN31VhSP59mAgeE2M1MOa3rQW-P4iM39IIm_9UiKAzRhs_Gf8Auag7vDZPq_/s600/cara-booking-tiket-travel-lincah-whatsapp.webp"
 kategori: "tips"
 pengantar: "Memesan transportasi antarkota tidak harus rumit dengan unduh banyak aplikasi atau antre di loket terminal. Layanan customer service Lincah Travel siaga 24 jam via WhatsApp untuk melayani reservasi tiket door-to-door Anda ke berbagai kota di Sumatera Selatan, Lampung, dan Jambi."
 kesimpulan: "Booking tiket travel kini selesai dalam hitungan menit lewat obrolan WhatsApp. Hubungi admin Lincah Travel di 0813-6923-1893 kapan saja untuk mengamankan kursi perjalanan Anda."
+faq:
+  - q: "Bagaimana cara booking tiket Lincah Travel via WhatsApp?"
+    a: "Kirim pesan ke nomor admin resmi 0813-6923-1893 berisi nama penumpang, nomor HP, rute, tanggal dan jam keberangkatan, jumlah kursi, alamat jemput, alamat tujuan, pilihan armada, dan catatan barang bawaan."
+  - q: "Apakah customer service Lincah Travel siaga 24 jam?"
+    a: "Ya, admin customer service melayani konsultasi dan reservasi via WhatsApp 24 jam, termasuk kebutuhan keberangkatan malam atau subuh."
+  - q: "Apa saja informasi yang perlu disiapkan sebelum menghubungi admin?"
+    a: "Rute asal dan tujuan, tanggal dan pilihan jam berangkat, alamat penjemputan lengkap dengan patokan, jumlah kursi, serta perkiraan barang bawaan bila membawa koper besar."
+  - q: "Bagaimana prosedur pembayaran tiket travel?"
+    a: "Setelah jadwal dan kursi disepakati, admin mengirim rekap pemesanan beserta nomor rekening resmi perusahaan. Pembayaran bisa transfer bank, dompet digital, atau tunai kepada driver saat penjemputan untuk rute tertentu sesuai kesepakatan."
+  - q: "Kapan driver menghubungi penumpang di hari keberangkatan?"
+    a: "Sekitar satu jam sebelum jadwal jalan, driver menghubungi nomor WhatsApp penumpang untuk mengonfirmasi posisi rumah dan urutan penjemputan."
+  - q: "Apakah tiket akan menerima konfirmasi resmi?"
+    a: "Ya, setelah bukti transfer dikirim, admin menerbitkan konfirmasi booking resmi berisi nomor lambung armada dan kontak sopir yang bertugas."
 tags: ["travel", "whatsapp", "booking", "palembang"]
 ---
 
@@ -59,10 +73,10 @@ Lincah Travel mengoperasikan tiga varian armada utama dengan kondisi terawat dan
 
 | Rute Perjalanan | Estimasi Durasi | Jalur Utama | Tarif per Kursi | Armada Favorit |
 |---|---|---|---|---|
-| Palembang ke Lampung | 4,5 Jam | Tol Trans-Sumatera | Rp 150.000 | Toyota Hiace Premio |
-| Palembang ke Jambi | 5 Jam | Lintas Timur | Rp 250.000 | Toyota Innova Reborn |
-| Palembang ke Baturaja | 3 Jam | Jalur Tengah | Rp 160.000 | Toyota Avanza / Veloz |
-| Palembang ke Lubuklinggau | 4 Jam | Jalinteng | Rp 150.000 | Toyota Innova Reborn |
+| Palembang ke Lampung | 4 - 5 Jam | Tol Trans-Sumatera | Rp 300.000 | Toyota Hiace Premio |
+| Palembang ke Jambi | 6 Jam | Lintas Timur | Rp 250.000 | Toyota Innova Reborn |
+| Palembang ke Baturaja | 4 - 5 Jam | Jalur Tengah | Rp 160.000 | Toyota Avanza / Veloz |
+| Palembang ke Lubuklinggau | 7 - 8 Jam | Jalinteng | Rp 200.000 | Toyota Innova Reborn |
 | Palembang ke Prabumulih | 2 Jam | Tol & Jalur Utama | Rp 120.000 | Toyota Avanza / Veloz |
 
 Harga di atas sudah termasuk biaya penjemputan langsung di alamat rumah dalam area jangkauan kota dan pengantaran sampai tujuan akhir tanpa biaya terselubung.

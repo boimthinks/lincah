@@ -4,6 +4,7 @@ judul_seo: "Travel Searah Palembang Jakarta Hemat Naik Unit Baru"
 slug: "travel-searah-palembang-jakarta-nebeng-unit-baru"
 description: "Travel searah Palembang Jakarta memakai bangku kosong unit kiriman. Jalur tol Trans Sumatera sampai feri Merak, tarif lebih hemat dari carter penuh."
 pubDate: "2026-12-13"
+updatedDate: "2026-12-20"
 draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/travel-searah-palembang-jakarta-nebeng-unit-baru.webp"
@@ -32,6 +33,15 @@ faq:
 Perjalanan darat dari Palembang ke Jakarta menempuh dua pulau sekaligus. Anda akan melintasi ruas tol Trans Sumatera, menyeberang Selat Sunda, lalu masuk lagi ke jalan tol di sisi Jawa. Totalnya berkisar 580 sampai 620 kilometer, tergantung titik jemput dan titik turun.
 
 Justru karena jaraknya panjang, selisih tarif antar pilihan layanan terasa besar. Di sinilah travel searah masuk sebagai pilihan yang layak dipertimbangkan, terutama bagi Anda yang tidak membawa banyak orang.
+
+**Penumpang khas:**
+
+| Aspek | Travel reguler | Travel searah | Carter satu unit |
+|---|---|---|---|
+| Alasan berangkat | Menunggu kursi terisi cukup | Mengikuti unit kiriman yang memang melintas | Disewa penuh atas permintaan pemesan |
+| Tarif | Dijual per kursi | Membagi biaya untuk bangku kosong, di antara tarif reguler dan carter | Seluruh biaya ditanggung satu pemesan |
+| Kepastian jadwal | Terjadwal tetap | Mengikuti jadwal pengiriman, tanggal dan jam tidak sepenuhnya ditentukan penumpang | Sepenuhnya milik pemesan |
+| Waktu pemesanan | Bisa mendadak | Paling cepat sehari sebelum keberangkatan, disarankan 3-7 hari lebih awal | Sesuai kesepakatan |
 
 ## Apa yang membedakan travel searah dari travel reguler
 

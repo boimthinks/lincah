@@ -4,6 +4,7 @@ judul_seo: "Cara Kirim Pempek Palembang ke Luar Kota via Travel Segar"
 slug: "cara-kirim-pempek-palembang-ke-luar-kota-via-travel"
 description: "Cara kirim pempek Palembang ke luar kota via travel agar tetap segar. Panduan pengemasan, daya tahan cuka, dan penempatan di kabin. WA 0813-6923-1893."
 pubDate: "2026-11-30"
+updatedDate: "2026-12-20"
 draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/cara-kirim-pempek-palembang-ke-luar-kota-via-travel.webp"
@@ -45,6 +46,15 @@ Kalau Anda memakai jasa travel Palembang untuk mengirim, sampaikan sejak awal ba
 Cara yang benar sederhana: masukkan pempek ke freezer minimal 6 sampai 8 jam sebelum dikirim. Kalau tidak ada freezer, letakkan di chiller semalaman. Pempek yang sudah dingin dan padat jauh lebih tahan guncangan.
 
 Setelah beku, keluarkan sebentar dan lap permukaannya kalau ada embun. Pempek yang masih berembun akan membuat plastik bagian dalam berair, dan itu mempercepat kerusakan.
+
+| Tahap pengiriman | Tindakan | Tujuan |
+|---|---|---|
+| Sebelum dikirim | Bekukan pempek minimal 6-8 jam, atau chiller semalaman | Pempek padat dan tahan guncangan |
+| Pengemasan dalam | Bungkus per jenis dengan plastik food grade, jangan campur ukuran berbeda | Mencegah pempek saling menekan |
+| Pengemasan luar | Lapisi bubble wrap, masukkan kotak karton atau wadah plastik keras, tambah ice gel bila perjalanan di atas 8 jam | Menahan guncangan dan menjaga suhu |
+| Cuka pempek | Botol tertutup rapat, tutup dilakban, simpan di kantong terpisah | Mencegah tumpah dan bau menyengat di bagasi |
+| Penempatan | Pempek beku di bagasi berventilasi, cuka di kabin penumpang | Menghindari panas berlebih dan kerusakan akibat dingin |
+| Waktu berangkat | Pilih trip pagi sekitar pukul 08.00 | Paket tiba saat penerima masih bisa langsung menyimpannya di freezer |
 
 ## Urutan Pengemasan yang Benar
 

@@ -4,6 +4,7 @@ judul_seo: "Rekap Harga Travel Palembang ke 9 Kota Sumatera Selatan 2026"
 slug: "rekap-harga-travel-sumatera-selatan-2026"
 description: "Rekap tarif travel Palembang ke 9 kota 2026, mulai Rp80.000. Cek harga & durasi Baturaja, Jambi, Lampung. Pesan via WhatsApp 0813-6923-1893."
 pubDate: "2026-08-06"
+updatedDate: "2026-12-20"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitKodktyiYJD5W9W930oqgQv7aMI3aSFgkBCNP5RNb8-R2DPUZiwH4L4-JUmOXyAT29fTE2NyfAkxvNufgJccJ40-iermwHVSwjSeoTZtSToKwqbLNNUj6Tokf_5D4sSHQLcFEFgaleTo2_7-hS-CE0l-g5Qi8QbbxGOO9FVqjR-OO4j5DdbHwDToHzaQ8/s600/travel-palembang-seumsel.webp"
 kategori: "rute"
@@ -25,6 +26,19 @@ Berikut 9 rute yang paling sering kami layani, diurutkan dari yang termurah.
 Harga di atas sudah termasuk penjemputan dari alamat Anda di Palembang dan pengantaran sampai tujuan. Untuk rute yang melewati jalan bebas hambatan, biaya gerbangnya sudah dihitung di dalam tarif. Bagasi dan pemberhentian istirahat juga tidak ditagih terpisah, jadi tidak ada biaya kejutan di tengah jalan.
 
 Catatan kecil untuk tabel di atas: ini semua tarif door-to-door. Kalau Anda hanya mau berangkat dari terminal atau pool, angkanya bisa berbeda karena layanannya memang tidak sama.
+
+| Rute | Durasi | Karakter jalur dan catatan |
+|---|---|---|
+| Indralaya | 45 menit | Jalur pendek, armada Avanza atau Innova |
+| Prabumulih | 2 jam | Ringan, jadwal setiap jam pukul 07.00-21.00 WIB |
+| Sekayu | 3 jam | Via lintas tengah ke arah Musi Banyuasin |
+| Baturaja | 4-5 jam | Via Prabumulih, empat jadwal keberangkatan |
+| Muara Enim | 4-5 jam | Persinggahan penting menuju Lahat dan Lubuklinggau |
+| Lahat | 5-6 jam | Jalur mulai naik melewati perbukitan |
+| Lubuklinggau | 7-8 jam | Pintu masuk ke arah Bengkulu |
+| Pagaralam | 7-8 jam | Jalan berkelok di kaki Gunung Dempo |
+| Jambi | 6-7 jam | Lintas Timur, banyak perjalanan dinas |
+| Lampung | 4-5 jam via tol | Via Tol Trans Sumatera, door-to-door sampai alamat |
 
 ## Rute dekat, tarif paling ringan
 

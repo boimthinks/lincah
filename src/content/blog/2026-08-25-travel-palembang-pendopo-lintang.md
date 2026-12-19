@@ -4,6 +4,7 @@ judul_seo: "Travel Palembang Pendopo Lintang Door to Door Tarif Hemat"
 slug: "travel-palembang-pendopo-lintang"
 description: "Layanan travel Palembang Pendopo Lintang door to door setiap hari. Perjalanan aman via Lintas Sumatera dengan armada Hiace, booking WhatsApp 081369231893."
 pubDate: "2026-08-25"
+updatedDate: "2026-12-20"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhFQx7qBymFAmEJPRQsK5hf3BP2Mm00uTB6rx2agSLVtIKFIMYiy5FEm31Zfm5uqLvd3KDjGUaTCCxKAJxLNkD02A7ufmXO62VtmqLI7S7W9dxt4CmWhP8lzjEZdfiDKSUzLJXBo3Tgm8U8qAuVbI28miCB1jZNY62C9n88cKkwctq5i7-P6tU54m2sEJj/s600/travel-palembang-pendopo-lintang.webp"
 from: "palembang"
@@ -12,6 +13,19 @@ kategori: "rute"
 pengantar: "Melintasi jalur pegunungan menuju Pendopo Lintang di Empat Lawang memerlukan fisik dan kendaraan yang prima. Lincah Travel mempermudah perjalanan Anda dengan layanan jemput dan antar alamat langsung tanpa perlu repot singgah di terminal umum."
 kesimpulan: "Perjalanan jauh ke daerah perkebunan kopi Pendopo Lintang kini terasa lebih santai dan aman. Segera amankan kursi Anda dengan menghubungi layanan pelanggan Lincah Travel melalui WhatsApp di nomor 0813-6923-1893."
 tags: ["travel", "palembang", "pendopo-lintang", "empat-lawang", "rute"]
+faq:
+  - q: "Berapa lama perjalanan Palembang ke Pendopo Lintang?"
+    a: "Sekitar 8 hingga 9 jam untuk jarak kurang lebih 330 kilometer melalui jalur lintas yang melewati perbukitan dan tikungan tajam."
+  - q: "Berapa tarif travel Palembang Pendopo Lintang?"
+    a: "Rp230.000 per orang untuk keberangkatan berangkat maupun pulang, sudah mencakup penjemputan dan pengantaran dalam kota."
+  - q: "Apa saja jadwal keberangkatan rute Pendopo Lintang?"
+    a: "Tersedia pukul 08.00 WIB, 15.00 WIB, dan 20.00 WIB setiap hari untuk arah Palembang ke Pendopo Lintang maupun sebaliknya."
+  - q: "Armada apa yang dipakai menuju Pendopo Lintang?"
+    a: "Toyota Hiace Premio berkapasitas 11 kursi dengan AC double blower dan USB charger, tersedia juga Innova Reborn untuk privasi, serta Avanza dan Veloz untuk pilihan ekonomis."
+  - q: "Bagaimana cara booking tiket ke Pendopo Lintang?"
+    a: "Hubungi WhatsApp 0813-6923-1893 dengan data rute, tanggal pergi, jumlah kursi, alamat penjemputan, dan alamat pengantaran. Driver akan menghubungi beberapa jam sebelum keberangkatan."
+  - q: "Kapan sebaiknya memesan tiket rute Pendopo Lintang?"
+    a: "Disarankan beberapa hari sebelum keberangkatan, terutama saat musim libur panjang atau akhir pekan."
 ---
 
 Perjalanan darat dari Kota Palembang menuju Pendopo Lintang di Kabupaten Empat Lawang menempuh jarak kurang lebih 330 kilometer. Jalur lintas ini membutuhkan waktu tempuh sekitar 8 hingga 9 jam perjalanan karena karakter medannya yang melewati perbukitan dan tikungan tajam. Rute ini sering dilewati oleh para pedagang komoditas kopi, staf instansi pemerintahan, mahasiswa, hingga keluarga yang mudik.

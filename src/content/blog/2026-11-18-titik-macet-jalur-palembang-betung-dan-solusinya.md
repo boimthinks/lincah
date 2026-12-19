@@ -4,6 +4,7 @@ judul_seo: "Titik Macet Jalur Palembang Betung dan Waktu Terbaik 2026"
 slug: "titik-macet-jalur-palembang-betung-dan-solusinya"
 description: "Peta titik macet Lintas Timur Palembang Betung, jam rawan truk CPO, pasar tumpah, dan tips waktu keberangkatan. Pesan travel door to door via WhatsApp."
 pubDate: "2026-11-18"
+updatedDate: "2026-12-20"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgUXSFDHo-eho3NcaK52KRBi-7Pg2bPDuyRa2JpeZ0peCebvS0pXqQE04dIBgVKZ7wZdVEAwDq62TVQjBb9Gn6TwOIfGaRW5hyphenhyphenOsR5O1Y05kBafuyiy3C6bWN8QHYCp29ayNAS7EP6LVSpyqVxIA5yb3K06y-_iHtEHfHz_PNUedYUHGz6ROq9o4W2oVm0/s600/titik-macet-jalur-palembang-betung-dan-solusinya_poco.webp"
 kategori: "tips"
@@ -12,6 +13,19 @@ kesimpulan: "Kemacetan Jalur Palembang Betung bukan hal yang bisa dihilangkan pe
 tags: ["jalur palembang betung", "macet lintas timur sumatera", "simpang betung banyuasin", "travel palembang jambi", "tol palembang betung"]
 from: palembang
 to: betung
+faq:
+  - q: "Kapan waktu terbaik melintas jalur Palembang Betung?"
+    a: "Paling legang berangkat pukul 20.00 atau lebih karena pasar sudah sepi. Pilihan aman kedua berangkat pukul 05.30-06.00 agar lolos Sembawa sebelum pasar tumpah penuh."
+  - q: "Kapan jam paling berisiko macet di Simpang Betung?"
+    a: "Paling berisiko berangkat siang dan tiba di kawasan Betung antara pukul 15.00 sampai 19.00. Pasar tumpah Betung dan Pangkalan Balai puncak ramai pukul 06.00-09.00."
+  - q: "Apa penyebab utama macet di Simpang Betung?"
+    a: "Geometri simpang tiga yang mempertemukan arus Palembang-Sekayu dan Palembang-Jambi, jalan hanya dua lajur, pasar tumpah di pinggir jalan nasional, serta perilaku saling menyerobot kendaraan."
+  - q: "Apakah Tol Palembang Betung sudah bisa dipakai?"
+    a: "Ruas 69 km itu mulai dibuka fungsional 13 Maret 2026, tetapi statusnya masih fungsional dan pembukaannya situasional, misalnya saat arus dialihkan dari Jalintim yang macet."
+  - q: "Bagaimana memantau kondisi jalan sebelum berangkat?"
+    a: "Cek CCTV lalu lintas Banyuasin di cctv.banyuasinkab.go.id yang mencakup Jalintim dari gerbang KM 12 sampai Simpang Y, atau tanyakan kondisi jalur ke admin Lincah Travel."
+  - q: "Bagaimana cara memesan travel ke arah Betung, Jambi, atau Sekayu?"
+    a: "Hubungi WhatsApp Lincah Travel di 0813-6923-1893, sebutkan alamat jemput, tujuan, dan jam berangkat agar tim menyesuaikan dengan kondisi jalur hari itu."
 ---
 
 Simpang Betung di Kabupaten Banyuasin adalah pertemuan dua jalur penting sekaligus. Jalur lurus membawa kendaraan ke Sungai Lilin dan Jambi, sedangkan belokan di simpang ini menuntun arus ke Lais dan Sekayu, ibukota Musi Banyuasin. Karena kedua arus itu harus melewati satu titik persimpangan dengan jalan yang sempit, macet di sini sudah jadi pemandangan harian sejak bertahun-tahun.
@@ -40,6 +54,15 @@ Titik-titik yang paling sering mengular menurut pemantauan lapangan kami dan cat
 - KM 17 di Sukomoro, Talang Kelapa, titik perbaikan jalan nasional dengan sistem buka tutup lajur
 - Air Batu, perlambatan rutin saat truk dan minibus ramai
 - Simpang Y Betung, gerbang masuk persimpangan utama
+
+| Titik macet | Penyebab utama | Jam rawan |
+|---|---|---|
+| Simpang Talang Kelapa (Sembawa) | Pertemuan arus pabrik dan kawasan industri | Pagi dan sore hari |
+| Simpang Semuntul dan Simpang Sungai Rengit | Geometri persimpangan dan volume kendaraan besar | Pagi 06.00-09.00, sore 15.00-19.00 |
+| Simpang Talang Betutu atau Simpang Y | Arus menuju Bandara SMB II | Pagi dan sore hari |
+| KM 17 Sukomoro, Talang Kelapa | Perbaikan jalan nasional dengan buka tutup lajur | Sepanjang hari hingga gelap malam |
+| Air Batu | Perlambatan rutin saat truk dan minibus ramai | Jam sibuk pagi dan sore |
+| Simpang Y Betung | Gerbang masuk persimpangan utama | Pagi 06.00-09.00, sore 15.00-19.00 |
 
 KM 17 patut diwaspadai khusus. Sejak pertengahan 2026 ruas ini mengalami pengecoran badan dan bahu jalan, sehingga kendaraan dua arah harus bergantian lewat. ANTARA mencatat rekayasa buka tutup lajur masih diberlakukan di titik ini, dan antrean panjangnya sering terlihat sampai gelap malam.
 

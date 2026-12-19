@@ -4,6 +4,7 @@ judul_seo: "Kirim Paket Kilat Palembang Jambi 1 Hari Lewat Travel"
 slug: "kirim-paket-kilat-palembang-jambi"
 description: "Kirim paket kilat Palembang Jambi 1 hari sampai via travel door-to-door. Tarif murah, aman sampai alamat, konsultasi via WA 0813-6923-1893."
 pubDate: "2026-08-21"
+updatedDate: "2026-12-20"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVKrO3OSvkRBOEqVgWsfC3qYzZu0SElZEHN71OD0duueWz4RK0i54Xjkh5i_B5Npe7lmyO9xTaMqy_tCPX5Y_sY9g4pFqmXDedGcR7oepJ-6_N7pRGucZS7pM4AgsOf_zBp-dDF6bIQeBfk51YCmu1NU0MeWmKfO0xT9O-hQzYalDWJyZX0lxyJX47RS_w/s600/kirim-paket-kilat-palembang-jambi.webp"
 kategori: "tips"
@@ -37,6 +38,11 @@ Perkiraan waktunya begini:
 
 - Berangkat pukul 08.00 WIB, tiba di Jambi sekitar pukul 14.00 sampai 15.00 WIB.
 - Berangkat pukul 15.00 WIB, tiba di Jambi sekitar pukul 21.00 sampai 22.00 WIB.
+
+| Jadwal keberangkatan | Jam berangkat | Estimasi tiba di Jambi |
+|---|---|---|
+| Pagi | 08.00 WIB | Sekitar 14.00-15.00 WIB |
+| Sore | 15.00 WIB | Sekitar 21.00-22.00 WIB |
 
 Dua jadwal ini rutin dijalankan setiap hari tanpa hari libur. Jadi Anda tinggal menyesuaikan seberapa cepat barang harus sampai. Kalau dititipkan pada keberangkatan pagi, dokumen yang dibutuhkan untuk rapat sore di Jambi bisa ikut dibawa.
 

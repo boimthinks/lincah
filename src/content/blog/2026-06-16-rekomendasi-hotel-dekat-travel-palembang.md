@@ -4,6 +4,7 @@ judul_seo: "Rekomendasi Hotel Dekat Titik Penjemputan Travel Palembang"
 slug: "rekomendasi-hotel-dekat-titik-penjemputan-travel-palembang"
 description: "Rekomendasi hotel terbaik di Palembang dekat titik jemput travel. Akses strategis, nyaman, dan ideal untuk perjalanan dinas maupun liburan."
 pubDate: "2026-06-16"
+updatedDate: "2026-12-20"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWoEPDHYibYE_TftyoW-RsGDljI8DRaCQT1PrNvocGkIseh8P9K3sbzgQ8flN9CSpfisVkHljgRHKuTHqI0A-GpA9fs_vmO8FDhotoznJgtAFSG0M436lAOwZskXRJ4JOpV0CYHuvSREWkF5OhMQrga9Dr401KyIEOztQ7fRbAVVOjJMrlxGrXJze8g3YW/s600/Hotel%20Santika%20Radial%20Palembang.webp"
 kategori: "lokal"
@@ -41,6 +42,13 @@ Bagi Anda yang tiba melalui jalur udara, memilih hotel dekat bandara bisa jadi p
 ### Wyndham Opi Hotel Palembang
 
 Hotel ini berada di Komplek OPI Mall, Jl. Gubernur H.A. Bastari, Jakabaring. Lokasinya yang cukup dekat dengan bandara menjadikan pilihan yang baik bagi traveler yang ingin menginap semalam sebelum melanjutkan perjalanan ke kota tujuan.
+
+| Hotel | Alamat | Cocok untuk |
+|---|---|---|
+| The Zuri Palembang | Jl. Radial No.1371, 24 Ilir, Kec. Bukit Kecil | Akses mudah ke titik penjemputan pusat kota dan fasilitas lengkap |
+| Hotel Santika Radial Palembang | Jl. Brigjen HM. Dhani No.168, 24 Ilir | Praktis memulai perjalanan karena dekat beberapa titik penjemputan |
+| Novotel Palembang Hotel & Residence | Jl. R. Sukamto No.8A, 8 Ilir | Pebisnis yang melanjutkan perjalanan ke kota lain di Sumatera Selatan |
+| Wyndham Opi Hotel Palembang | Komplek OPI Mall, Jl. Gubernur H.A. Bastari, Jakabaring | Menginap semalam sebelum berangkat dari bandara atau Jakabaring |
 
 ## Tips Memilih Hotel untuk Traveler
 

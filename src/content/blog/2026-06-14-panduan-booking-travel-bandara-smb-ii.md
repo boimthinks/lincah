@@ -4,6 +4,7 @@ judul_seo: "Booking Travel Door to Door dari Bandara SMB II Palembang"
 slug: "panduan-booking-travel-bandara-smb-ii-palembang"
 description: "Panduan langkah demi langkah booking travel dari Bandara SMB II Palembang ke berbagai kota tujuan. Tips koordinasi dengan admin dan persiapan perjalanan."
 pubDate: "2026-06-14"
+updatedDate: "2026-12-20"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7TEbXhv6S7nF5xl-EePdOWN0vQnGGXpZtaGrOXpqKy0AmT8M39ExHlnXniPY9EWSRlpXGYNnGBE3aPOR564oA1vNIvmVAyKOMgEbw8P_xusl8sBjbQxDkAkp-mc6Umn6690OBXe5k9lu-cFApze-2mL8jq6CSuHrjsR6WUIkmwR4wEQ8-0O8HHXkNzAKv/s600/panduan-booking-travel-bandara-smb-ii-palembang.webp"
 kategori: "tips"
@@ -59,6 +60,13 @@ Sebelum mendarat, cobalah untuk mencari informasi tentang titik penjemputan di B
 Bandara Sultan Mahmud Badaruddin II menjadi gerbang masuk utama bagi wisatawan dan pekerja yang menuju Palembang. Dari bandara ini, banyak rute populer yang dilayani oleh travel door-to-door.
 
 Beberapa rute favorit termasuk perjalanan ke Baturaja yang memakan waktu 4-5 jam, perjalanan ke Lampung via tol sekitar 4,5 jam, serta perjalanan ke Jambi yang membutuhkan waktu 6-7 jam. Setiap rute memiliki jadwal keberangkatan yang berbeda, jadi pastikan Anda memilih jadwal yang paling sesuai dengan rencana perjalanan.
+
+| Rute populer dari Bandara SMB II | Estimasi durasi | Catatan |
+|---|---|---|
+| Dalam kota Palembang | 30-60 menit | Diantar langsung ke hotel, kantor, atau rumah |
+| Baturaja | 4-5 jam | Rute favorit pekerja dan keluarga |
+| Lampung | 4,5 jam via tol | Via Tol Trans Sumatera |
+| Jambi | 6-7 jam | Lintas Timur, jadwal menyesuaikan rencana penerbangan |
 
 ## Pertanyaan yang Sering Ditanyakan
 

@@ -4,6 +4,7 @@ judul_seo: "Panduan Naik Travel Malam di Sumatera Selatan Agar Aman"
 slug: "panduan-naik-travel-malam-sumatera-selatan"
 description: "Panduan naik travel malam di Sumatera Selatan, mulai dari persiapan barang, jam istirahat, penerangan kabin, sampai posisi duduk yang nyaman."
 pubDate: "2026-12-06"
+updatedDate: "2026-12-20"
 draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/panduan-naik-travel-malam-sumatera-selatan.webp"
@@ -37,6 +38,15 @@ Pada siang hari, kemacetan lebih sering terjadi di pasar tumpah dan persimpangan
 Di ruas tol, perjalanan malam terasa lebih mulus. Di jalan lintas tanpa penerangan, pengemudi harus lebih waspada terhadap jalan berlubang dan kendaraan yang berhenti di bahu jalan.
 
 Bagi penumpang, perbedaan paling terasa adalah suhu kabin. AC yang terasa pas di siang hari akan terasa jauh lebih dingin setelah pukul sepuluh malam.
+
+| Barang | Simpan di mana | Alasan |
+|---|---|---|
+| Jaket tipis atau sweater | Tas kabin | Suhu kabin terasa jauh lebih dingin setelah pukul 22.00 |
+| Air minum botol bertutup, tisu, obat pribadi | Tas kabin | Kebutuhan mendesak tanpa harus membuka bagasi |
+| Bantal leher | Tas kabin | Mencegah pegal saat tidur di kursi yang tidak sepenuhnya rebah |
+| Powerbank penuh dan kabel charger | Tas kabin | Port USB armada arusnya kadang pelan dan tidak semua kabel cocok |
+| Dompet, ponsel, dokumen penting | Saku dalam atau pangkuan | Jangan diletakkan di bagasi bersama koper |
+| Koper dan tas besar | Bagasi | Menjaga ruang kaki tetap lega |
 
 ## Menyiapkan barang di tas kabin
 

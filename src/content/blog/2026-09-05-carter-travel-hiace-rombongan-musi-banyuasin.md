@@ -4,6 +4,7 @@ judul_seo: "Carter Travel HiAce Rombongan Musi Banyuasin Harga Pesan"
 slug: "carter-travel-hiace-rombongan-musi-banyuasin"
 description: "Carter travel HiAce 11 penumpang ke Musi Banyuasin (Bayung Lencir, Betung, Sekayu). Harga transparan, jadwal fleksibel. Booking WhatsApp 0813-6923-1893."
 pubDate: "2026-09-05"
+updatedDate: "2026-12-20"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwgmEZsLIPIVD5zuF1G-KvVaI5O2WImpq4JhoxunWr-Ye_z8vu4KCQqDyI1YmE2gpVVTcsgw1wypPHIpTwT_0w7i0EGoePo0a0Jtrg6wqIWuozbXFVWPzCWGoJ5eFe3A8VTvCSuR9Q4p6WqcijNVztup1_oyut8NitoJNe0xAz7ANxbs_TgDR9dgo_2ubD/s600/carter-hiace-musi-banyuasin_poco.webp"
 kategori: "tips"
@@ -12,6 +13,19 @@ kesimpulan: "Carter travel HiAce ke Musi Banyuasin memberikan kebebasan jadwal d
 tags: ["carter travel", "hiace", "musi banyuasin", "rombongan", "bayung lencir"]
 from: palembang
 to: musi-banyuasin
+faq:
+  - q: "Berapa kapasitas carter HiAce untuk rombongan ke Musi Banyuasin?"
+    a: "Toyota Hiace Premio memuat hingga 11 penumpang dengan kursi reclining, AC double blower, USB charger di setiap baris, dan bagasi luas untuk peralatan proyek atau barang bawaan."
+  - q: "Berapa estimasi harga carter HiAce ke Musi Banyuasin?"
+    a: "Untuk rombongan 8 sampai 11 penumpang, Bayung Lencir Rp2.000.000-Rp2.500.000, Betung Rp1.800.000-Rp2.200.000, Sekayu Rp1.800.000-Rp2.200.000, dan Pangkalan Balai Rp1.500.000-Rp1.800.000."
+  - q: "Berapa lama perjalanan dari Palembang ke wilayah Musi Banyuasin?"
+    a: "Bayung Lencir sekitar 4-5 jam, Betung dan Sekayu 3-4 jam, sedangkan Pangkalan Balai dan dalam kota Banyuasin sekitar 2-3 jam."
+  - q: "Apakah carter HiAce lebih hemat dibanding travel reguler?"
+    a: "Untuk rombongan 8-11 orang biaya per orang menjadi lebih efisien dan jadwal sepenuhnya bisa diatur sendiri. Untuk 10 penumpang, biaya per orang turun menjadi sekitar Rp200.000-Rp250.000."
+  - q: "Bagaimana cara memesan carter HiAce?"
+    a: "Hubungi WhatsApp 0813-6923-1893, sampaikan jumlah penumpang, tanggal dan jam berangkat, alamat penjemputan, serta tujuan pasti. Admin akan menghitung estimasi harga dan mengonfirmasi ketersediaan armada."
+  - q: "Apakah bisa menjemput di beberapa titik di Musi Banyuasin?"
+    a: "Bisa, rute lengkap bisa dikomunikasikan sejak pemesanan agar kami merencanakan waktu dan biaya secara akurat."
 ---
 
 Pernah mengalami repotnya mengkoordinasikan beberapa kendaraan untuk membawa tim sekaligus? Terutama saat deadline ketat dan tidak ada waktu untuk tunggu-tunggu jadwal travel reguler yang terikat. Untuk rombongan yang menuju Musi Banyuasin, carter travel HiAce mengatasi masalah itu dengan satu keputusan: semua berangkat bersamaan, dari satu titik, menuju satu tujuan.

@@ -4,6 +4,7 @@ judul_seo: "Cara Mencegah Mabuk Perjalanan di Travel Lintas Tengah"
 slug: "cegah-mabuk-perjalanan-travel-lintas-tengah"
 description: "Cara mencegah mabuk perjalanan di travel lintas tengah Sumsel, dari posisi duduk, waktu makan, sampai pilihan rute yang lebih landai."
 pubDate: "2026-12-04"
+updatedDate: "2026-12-20"
 draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/cegah-mabuk-perjalanan-travel-lintas-tengah.webp"
@@ -39,6 +40,13 @@ Jalur tol dengan permukaan rata relatif ringan, meskipun kecepatannya tinggi. Ya
 Jalur lintas tengah ke Pagaralam dan Lahat berbeda. Setelah Muara Enim, jalan mulai menanjak dan berkelok. Setelah Lahat menuju Pagaralam, tikungannya lebih rapat karena mengikuti kontur perbukitan.
 
 Untuk rute yang lebih jauh seperti Empat Lawang dan Lintang Kanan, tikungan berlangsung lebih lama. Penumpang yang baru merasakan gejala di jam ketiga akan bertahan dengan dua jam lagi.
+
+| Jenis jalur | Karakter gerakan | Tingkat beban mabuk | Anjuran |
+|---|---|---|---|
+| Jalan tol | Permukaan rata, kecepatan tinggi | Ringan | Waspadai gerakan mengerem dan menyalip mendadak |
+| Lintas tengah Muara Enim ke Lahat | Mulai menanjak dan berkelok | Sedang hingga berat | Duduk di baris tengah menghadap depan, pandangan ke cakrawala |
+| Lahat menuju Pagaralam | Tikungan rapat mengikuti kontur perbukitan | Berat | Pilih perjalanan pagi, siapkan jeda istirahat |
+| Empat Lawang dan Lintang Kanan | Tikungan berlangsung lebih lama | Paling berat | Makan ringan sebelum berangkat dan konsultasikan obat mabuk sejak awal |
 
 ## Posisi duduk yang membantu
 

@@ -4,6 +4,7 @@ judul_seo: "Kirim Paket Kilat Palembang Sungai Lilin Biaya Estimasi"
 slug: "kirim-paket-kilat-palembang-sungai-lilin"
 description: "Kirim paket kilat Palembang ke Sungai Lilin 3 jam sampai via travel door-to-door. Murah, aman langsung ke alamat. WA 0813-6923-1893."
 pubDate: "2026-08-31"
+updatedDate: "2026-12-20"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfcytjpiPvCvlV4LNtODaDyT0qA0IQVSWaNTe8T1ua49C57EQxnUm4dA93-7USMNT4MijvOmIyL07fkpyXjPCy-J6eLLiZ1CvRPfHyE6gZVUjsmfipikdxeCHV-OFPQUnXYuCyi1lUiiG2TlVOZcKpT9jnLKj3eDKb7wG_eilbtEs23CvxfT-upr_SHaJy/s600/paket-kilat-palembang-sungai-lilin_poco.webp"
 kategori: "tips"
@@ -38,6 +39,12 @@ Berikut estimasi waktu pengiriman berdasarkan jadwal keberangkatan harian:
 - Berangkat pukul 08.00 WIB, paket tiba di Sungai Lilin sekitar pukul 11.00 WIB.
 - Berangkat pukul 14.00 WIB, paket tiba sekitar pukul 17.00 WIB.
 - Berangkat pukul 18.00 WIB, paket tiba sekitar pukul 21.00 WIB.
+
+| Jadwal keberangkatan | Jam berangkat | Estimasi tiba di Sungai Lilin |
+|---|---|---|
+| Pagi | 08.00 WIB | Sekitar 11.00 WIB |
+| Siang | 14.00 WIB | Sekitar 17.00 WIB |
+| Sore | 18.00 WIB | Sekitar 21.00 WIB |
 
 Tiga jadwal ini beroperasi setiap hari tanpa libur. Anda tinggal menyesuaikan seberapa cepat barang harus sampai. Kalau dokumen dititipkan pada keberangkatan pagi, surat yang dibutuhkan untuk rapat siang di Sungai Lilin bisa ikut dibawa.
 

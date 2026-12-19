@@ -4,6 +4,7 @@ judul_seo: "Travel Palembang Gelumbang dan Kecamatan Lain Muara Enim"
 slug: "travel-palembang-gelumbang-muara-enim"
 description: "Travel Palembang Gelumbang & Muara Enim: estimasi harga, jadwal harian, rute via tol, armada ber-AC, nomor WA resmi 0813-6923-1893."
 pubDate: "2026-09-28"
+updatedDate: "2026-12-20"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIJUfpk7QsojxGOhyphenhyphenBzOaL5vd2vJFG1JxOSuU8SRvclNNouRX09VENvqpceR2GMDKCxMr0E-BZh6n25Ana_wQ9sztxsLsAjtMKvGylLqaG9r6MPRwlI5d7pZpLdmHXIh64cMtupQQAbNQqf-05gCvOjeTXAhwAixSZxNbDDM0eyBSJ1X8Cb_KkZOy7bDaP/s600/travel-palembang-gelumbang.webp"
 kategori: "rute"
@@ -12,6 +13,19 @@ kesimpulan: "Perjalanan Palembang ke Gelumbang dan seluruh kecamatan Muara Enim 
 tags: ["travel palembang gelumbang", "travel palembang muara enim", "travel door-to-door", "muara enim", "lintas sumatera"]
 from: palembang
 to: gelumbang
+faq:
+  - q: "Berapa tarif travel Palembang Gelumbang?"
+    a: "Estimasi tarif reguler per kursi Rp70.000-Rp90.000 untuk jarak sekitar 65 km dengan waktu tempuh 1 jam 30 menit. Konfirmasi harga pasti melalui WhatsApp admin."
+  - q: "Apakah melayani pengantaran ke seluruh kecamatan Muara Enim?"
+    a: "Ya, layanan door-to-door menjangkau 21 kecamatan di Kabupaten Muara Enim, dari Gelumbang, Lembak, Kelekar, hingga Semende Darat dan Tanjung Agung."
+  - q: "Apa jadwal keberangkatan rutin rute Palembang Muara Enim?"
+    a: "Ada empat sesi keberangkatan: pagi 08.00 WIB, siang 14.00 WIB, sore 17.00 WIB, dan malam 20.00 WIB."
+  - q: "Kenapa perjalanan via Jalinsum bisa lebih lama?"
+    a: "Ada titik hambatan seperti Pasar Tumpah Gelumbang, perlintasan kereta api babaranjang, dan antrean truk angkutan berat. Dispatcher dapat menyusun rute via Tol Palindra dan Indraprabu bila memungkinkan."
+  - q: "Berapa tarif ke pusat Kota Muara Enim?"
+    a: "Untuk pusat Kota Muara Enim dan kecamatan zona barat atau selatan yang lebih jauh berlaku tarif flat Rp160.000 dengan durasi 4-5 jam."
+  - q: "Bagaimana cara memesan dan membayarnya?"
+    a: "Kirim format nama, titik jemput, alamat tujuan, jadwal, dan jumlah kursi ke WhatsApp 0813-6923-1893. Pembayaran tunai kepada sopir setelah sampai tujuan atau transfer ke rekening resmi agen atau PT Lincah Travel."
 ---
 
 Lincah Travel sudah melayani rute harian Palembang–Muara Enim dengan sistem antar jemput alamat (door-to-door). Banyak penumpang kami ternyata tidak hanya tujuannya ke pusat Kota Muara Enim, tapi ke kecamatan-kecamatan di sekitarnya — mulai dari Gelumbang yang dekat Palembang, hingga Lawang Kidul, Tanjung Agung, dan kawasan Semende Darat di selatan.

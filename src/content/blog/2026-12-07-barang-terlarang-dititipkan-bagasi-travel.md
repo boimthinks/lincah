@@ -4,6 +4,7 @@ judul_seo: "Barang yang Tidak Boleh Dititipkan di Bagasi Travel"
 slug: "barang-terlarang-dititipkan-bagasi-travel"
 description: "Daftar barang yang tidak boleh dititipkan di bagasi travel antarkota, plus cara mengemas barang pecah dan cairan agar tidak merusak barang penumpang lain."
 pubDate: "2026-12-07"
+updatedDate: "2026-12-20"
 draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/barang-terlarang-dititipkan-bagasi-travel.webp"
@@ -69,6 +70,16 @@ Makanan berbau tajam seperti durian, terasi, petai, dan ikan asin akan membuat s
 Untuk oleh-oleh khas daerah, pilih yang dikemas rapat atau vakum. Pempek beku, misalnya, lebih aman dibawa dalam kemasan vakum dan kantong tertutup dibandingkan dalam keadaan terbuka.
 
 Kalau Anda membawa makanan dalam jumlah banyak untuk keluarga, tanyakan dulu ke admin. Sebagian besar layanan mengizinkan selama tidak mengganggu penumpang lain, tetapi penempatannya perlu diatur.
+
+| Kategori barang | Boleh di bagasi? | Cara penanganan |
+|---|---|---|
+| Botol dan cairan seperti shampoo, minyak goreng, kecap, saus | Boleh dengan pengemasan rapat | Masukkan kantong plastik terpisah, ikat rapat, letakkan tegak di dalam koper |
+| Barang pecah belah dan oleh-oleh kaca | Boleh, tidak di dasar bagasi | Bungkus bubble wrap atau kain tebal, masukkan kotak kaku, isi rongga dengan kertas |
+| Laptop, kamera, perhiasan, dokumen penting, uang tunai | Sebaiknya tidak | Bawa di tas kabin yang tetap bersama penumpang |
+| Durian, terasi, petai, ikan asin | Sebaiknya tidak | Bau menyebar ke kabin, konsultasikan dulu dengan admin bila terpaksa membawa |
+| Bensin, gas kaleng, cairan bertekanan | Tidak | Berisiko terbakar dan memicu panas di kendaraan |
+| Alat potong besar, mesin, benda logam panjang | Perlu konsultasi | Memerlukan penempatan khusus, tanyakan ke admin |
+| Hewan peliharaan | Tergantung kebijakan layanan | Tidak boleh mengganggu penumpang lain yang mungkin alergi |
 
 ## Barang yang tidak boleh masuk bagasi sama sekali
 

@@ -4,6 +4,7 @@ judul_seo: "Travel Palembang Baturaja Selain Kereta 2002 dan BHW"
 slug: "travel-palembang-baturaja-2002-bhw-lincah"
 description: "Kenali travel Palembang Baturaja 2002, BHW, dan kereta murah. Lincah arahkan sopir jadwal pas plus info armada. WA 0813-6923-1893."
 pubDate: "2026-09-24"
+updatedDate: "2026-12-20"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt4sM4hZYlIVzU0a5hc1zdpLFtkhauhD1wdQ7Mdxo84B7ydWasilGq8HAdv1wZga6Ykpl9duQyC5J9l97P0FnHpHRRUvgCw_CyTAs-sV52kyvP45KaQ7HM5DhEqJJl2OYafxXSPbQdU0HhKqTCLjyiXxpA5jIKt4saCbTLkKuAav5VCWp1R8cofyvGfu0a/s600/Palembang%20Baturaja%20Selain%20Kereta%202002%20dan%20BHW_poco.webp"
 kategori: "rute"
@@ -41,6 +42,12 @@ Meski sudah terpercaya, tidak semua penumpang bisa menyesuaikan diri dengan jadw
 Misalnya, rapat di Baturaja baru selesai jam 3 sore, tapi travel terdekat baru berangkat jam 8 malam. Atau sebaliknya, Anda harus berangkat pagi-pagi, tetapi kereta hanya tersedia sore hari. Penumpang akhirnya terjebak memilih antara menunggu lama atau membatalkan rencana.
 
 Kondisi ini makin terasa saat akhir pekan dan musim libur. Armada langganan penuh, sementara kereta sudah habis dipesan berminggu-minggu sebelumnya. Di sinilah celah jadwal mulai terasa mengganggu.
+
+| Pilihan transportasi | Titik jemput | Kelebihan | Keterbatasan |
+|---|---|---|---|
+| Kereta api | Stasiun Kertapati dan Stasiun Baturaja | Tiket ekonomi murah, terhindar macet | Jadwal terbatas 1-2 keberangkatan per hari, tiket cepat habis |
+| Travel 2002 dan BHW | Loket di Jl. Sayangan No.398 dan Jl. T. P. Rustam Effendi No.18, 17 Ilir | Sudah puluhan tahun melayani rute | Penumpang umumnya harus datang ke loket, jadwal tetap |
+| Lincah Travel | Seluruh area Palembang, termasuk Bandara SMB II | Penjemputan door-to-door, jadwal armada dikabari sebelum berangkat | Perlu konfirmasi ketersediaan armada, disarankan H-1 |
 
 ## Kekurangan Travel 2002 dan BHW: Penumpang Harus ke Loket
 
