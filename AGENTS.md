@@ -16,7 +16,7 @@
     1. Tunjukkan nomor urut dan judul artikel yang seharusnya dikerjakan sesuai antrean di `RENCANA-KONTEN-AI-30-HARI.md`.
     2. Ingatkan tujuan optimasi AI Generatif Google dan pencegahan kanibalisasi kata kunci yang sudah dirancang di plan tersebut.
     3. Minta konfirmasi eksplisit pengguna: apakah ingin melanjutkan antrean artikel sesuai plan (rekomendasi), atau memang ada keputusan bisnis untuk merevisi/menggeser isi file `RENCANA-KONTEN-AI-30-HARI.md`.
-  - Setiap artikel yang selesai dikerjakan wajib dipastikan kualitasnya (FAQ 6 butir di frontmatter, skema FAQPage, 2 internal link wajib, lolos 2 tahap `pakar-entity-seo` -> `penulis-ahli`).
+  - Setiap artikel yang selesai dikerjakan wajib dipastikan kualitasnya (field `faq` di frontmatter tanpa JSON-LD `FAQPage`, 2 internal link wajib, lolos 2 tahap `pakar-entity-seo` -> `penulis-ahli`).
 - **Aturan Wajib Anti-Duplikasi Artikel**: Sebelum memberi saran judul, ide topik, atau menulis artikel blog baru, Agent **WAJIB membaca/memindai daftar file nyata di `src/content/blog/`** secara langsung (bukan hanya mengandalkan catatan di markdown).
 - **Peringatan Proaktif & Pencegahan Kanibalisasi Kata Kunci (Keyword Cannibalization)**:
   - Agent **WAJIB secara tegas dan proaktif mengingatkan pengguna** jika ide, outline, atau permintaan artikel baru berisiko memicu kanibalisasi kata kunci dengan artikel yang sudah ada.
@@ -31,16 +31,16 @@
     - **Aturan Harga Kirim Paket (WAJIB)**: harga kirim paket **SAMA** dengan ongkos travel passenger reguler untuk rute yang sama. Syaratnya paket muat di bagasi dan **tidak melebihi satu bangku penumpang**. Tidak ada tarif per koli, per kilogram, atau per ukuran barang, tidak ada minimum charge, dan tidak ada biaya tambahan untuk pickup luar radius kota, antar ke pelosok, atau layanan malam. Artikel paket **DILARANG** menulis tabel tarif per koli/per kilogram/per kategori ukuran, **DILARANG** menyebut rumus volumetrik (P x L x T / 4.000 atau / 6.000) sebagai dasar tarif, dan **DILARANG** menulis ongkir paket yang berbeda dari tarif travel rute tersebut. Muatan yang melebihi satu bangku penumpang harus ditulis sebagai kondisi khusus yang dikonsultasikan ke admin (carter armada privat atau ekspedisi kargo dengan tarif terpisah). Lihat detail aturan di `SUMBER-PENGETAHUAN.md` bagian 4b.
   - **Aturan Penulisan Artikel Komparasi Multi-Rute / Round-Up (Misal: "Berapa Jam Tempuhnya")**:
     - Dilarang membuat heading H2 atau H3 yang menargetkan keyword komersial rute yang sudah punya artikel pilar.
-    - Dilarang menduplikasi pertanyaan FAQ rute lain di dalam artikel komparasi agar skema FAQPage tidak saling memakan di SERP Google.
+    - Dilarang menduplikasi pertanyaan FAQ rute lain di dalam artikel komparasi agar FAQ tidak saling memakan di SERP Google.
     - Pembahasan rute yang sudah memiliki artikel pilar cukup ditulis ringkas (1-2 paragraf) sebagai rujukan pengantar dan wajib memberikan tautan internal (*anchor text*) ke artikel pilar rute bersangkutan.
 - Saat diminta menulis, mengedit, atau memberi saran judul artikel blog, baca `src/content/blog/` and `SUMBER-PENGETAHUAN.md` (di root project) untuk data brand, rute, harga, armada, testimoni, frontmatter schema. Untuk detail geografi/koridor rute (daerah yang dilewati, junction, karakteristik jalur), baca juga `PENGETAHUAN-KORIDOR-RUTE.md` di root project.
 - **Alur Kerja Wajib Penulisan Artikel (Dua Tahap Berjenjang)**:
   1. **Tahap 1 (Riset Keyword & Entity Mapping)**: Agent **WAJIB** menjalankan skill **`pakar-entity-seo`** terlebih dahulu untuk mengekstraksi target keyword (LSI/long-tail), memetakan entitas semantik (Knowledge Graph/Schema.org), serta merancang outline berbasis E-E-A-T dan konteks lokal.
   2. **Tahap 2 (Eksekusi Penulisan)**: Hasil dari Tahap 1 kemudian diteruskan ke skill **`penulis-ahli`** untuk mengeksekusi penulisan artikel (menggabungkan humanizer, SEO/GEO 2026, dan konten non-komoditas dalam satu pass tanpa ciri khas teks AI).
 - **Aturan Penyisipan Keyword**: Saat menulis artikel blog baru, wajib menyelipkan kata kunci rute (seperti "travel [asal] [tujuan]" atau "travel [asal] ke [tujuan]") secara natural di dalam body tulisan (bukan di dalam heading atau properti frontmatter seperti pengantar/kesimpulan), agar dapat diproses oleh mekanisme internal link otomatis.
-- **Kewajiban FAQ per Artikel (Penting untuk Featured Snippet & E-E-A-T)**: **Setiap artikel blog baru WAJIB menyertakan bagian FAQ** (Pertanyaan Umum) yang di-render terlihat di halaman DAN disertai `FAQPage` JSON-LD agar Google berpeluang menampilkan *featured snippet*. Aturan teknis & format:
+- **Kewajiban FAQ per Artikel (Penting untuk E-E-A-T)**: **Setiap artikel blog baru WAJIB menyertakan FAQ** yang di-render terlihat di halaman. `FAQPage` JSON-LD DILARANG ditambahkan. Aturan teknis & format:
   1. FAQ ditulis sebagai array `faq` di frontmatter artikel dengan skema: `faq: [{ q: "...", a: "..." }, ...]` (sudah didukung di `src/content.config.ts` dan dirender otomatis oleh `src/pages/blog/[slug].astro` — tidak perlu menyisipkan HTML manual).
-  2. Minimal **5–6 pasang pertanyaan & jawaban** yang relevan dengan *search intent* artikel (tarif/ongkos, jadwal, durasi, titik jemput/turun, perbedaan layanan, cara pesan, dll).
+  2. Minimal **3 pasang pertanyaan & jawaban** (disarankan 4-6) yang relevan dengan *search intent* artikel (tarif/ongkos, jadwal, durasi, titik jemput/turun, perbedaan layanan, cara pesan, dll).
   3. Pertanyaan harus natural (gaya bahasa pencari) dan jawaban informatif, bukan duplikat kalimat dari body. Hindari *thin content*.
   4. Jangan menulis blok FAQ manual di body markdown (mis. pakai heading `###` lalu `**Q:**`), cukup isi field `faq` di frontmatter — komponen halaman akan menampilkannya beserta schema.
   5. Untuk artikel lama yang di-revamp, tambahkan `faq` ke frontmatter bila belum ada guna memperkuat otoritas halaman.
@@ -267,3 +267,33 @@ Semua data dinamis disimpan dalam Markdown, didefinisikan di `src/content.config
 - **Platform:** Netlify (CI/CD via GitHub)
 - **Target Path:** `https://github.com/boimthinks/lincah.git`
 - **Catatan & Metode:** Deploy via git commit & push origin main. JANGAN gunakan skill cpanel-domainesia!
+
+---
+
+## Standar Wajib Artikel dan Draft (rujukan AGENTS.md induk)
+
+Berlaku untuk semua artikel dan draft di project ini. Rujukan lengkap:
+`AGENTS.md` induk bagian `Standar Wajib Artikel dan Draft`.
+
+- Draft baru wajib `draft: true`; jangan ubah manual, terbitkan lewat
+  `python3 _workflow/terbit.py terbit --site lincahtravel.web.id`.
+- Judul SEO 50-60 karakter, description/meta 110-160 karakter, tanpa em dash,
+  en dash, emoji, atau pola AI. Semua fakta dari `SUMBER-PENGETAHUAN.md` dam
+  `src/data/tarif.json` (sumber tunggal tarif).
+- Gambar lokal `.webp` dengan nama file = slug artikel; `imgPrompt` bahasa
+  Inggris satu paragraf.
+- Artikel pilar (>=600 kata, intent komersial) wajib punya minimal satu tabel
+  komparasi markdown (3-4 kolom, baris `|---|`) dan blok FAQ minimal 3
+  pertanyaan (disarankan 4-6) sejak tahap draft, bukan menunggu terbit.
+- FAQ project ini: frontmatter `faq` array `{ q, a }` minimal 3 butir
+  (disarankan 4-6), dirender otomatis di halaman blog. Jangan menulis FAQ
+  manual di body bila frontmatter sudah tersedia. `FAQPage` JSON-LD DILARANG
+  ditambahkan.
+- Audit wajib sebelum draft dianggap selesai (dari folder induk):
+  `python3 _workflow/audit_pilar.py --draft --site lincahtravel.web.id --rinci`,
+  `python3 _workflow/audit_teknis.py --site lincahtravel.web.id --rinci`,
+  `python3 _workflow/cek_tautan.py --site lincahtravel.web.id`,
+  `python3 _workflow/status.py --stok`. Wajib 0 kurang tabel/FAQ, 0 judul
+  kembar, 0 judul/description di luar rentang, 0 tautan internal rusak.
+  Gambar yang belum ada dicatat menunggu Fase B.
+- Wajib lolos enam butir Gerbang Kepatuhan Spam Google di `AGENTS.md` induk.
