@@ -3,8 +3,8 @@ title: "Travel Searah Palembang Medan"
 judul_seo: "Travel Searah Palembang Medan Rute Terjauh Sumatera"
 slug: "travel-searah-palembang-medan-lintas-sumatera"
 description: "Travel searah Palembang Medan menempuh 1.384 kilometer dan sekitar 34 jam. Rute darat terpanjang di Sumatera dengan dua pengemudi bergantian."
-pubDate: "2026-12-17"
-draft: true
+pubDate: "2026-12-20"
+draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/travel-searah-palembang-medan-lintas-sumatera.webp"
 kategori: "rute"
