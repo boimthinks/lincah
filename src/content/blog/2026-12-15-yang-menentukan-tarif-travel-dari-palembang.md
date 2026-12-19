@@ -82,6 +82,14 @@ Avanza dan Veloz dipakai untuk rute pendek dengan penumpang sedikit. Hiace Premi
 
 Kendaraan besar mengonsumsi bahan bakar lebih banyak per kilometer, tetapi biayanya dibagi ke lebih banyak penumpang. Itulah sebabnya rute jauh dengan Hiace bisa tetap kompetitif, sementara rute pendek lebih efisien memakai kendaraan kecil.
 
+| Faktor | Pengaruh pada tarif | Contoh di artikel |
+|---|---|---|
+| Jarak tempuh nyata | Mengikuti jalur yang dilalui kendaraan, bukan garis lurus di peta | Palembang ke Sekayu sekitar 120 kilometer dengan tarif Rp 160.000 |
+| Jenis jalan dan biaya tol | Tol membuat konsumsi bahan bakar lebih efisien tetapi ada biaya tol; jalan lintas tanpa tol tetapi lebih berat bagi kendaraan | Palembang ke Indralaya 45 menit lewat tol dengan tarif Rp 80.000 |
+| Medan dan tanjakan | Konsumsi bahan bakar naik dan waktu tempuh lebih panjang | Palembang ke Pagaralam Rp 250.000 dibandingkan Lubuklinggau Rp 200.000 |
+| Cakupan door to door | Menambah jarak tempuh, bahan bakar, dan waktu pengemudi | Rute ke Lintang Kanan dan Tebing Tinggi Rp 210.000 sampai Rp 260.000 |
+| Ketersediaan armada dan jam berangkat | Tarif reguler rata untuk semua jam, menyesuaikan saat permintaan tinggi | Periode menjelang hari raya tarif bisa menyesuaikan kondisi pasar |
+
 ## Membandingkan penawaran dengan adil
 
 Saat membandingkan dua penyedia, jangan hanya melihat angka akhir.

@@ -48,6 +48,12 @@ Yang kedua carter satu unit. Cocok untuk tim yang jumlahnya mendekati kapasitas 
 
 Untuk tim dengan rotasi shift yang ketat, carter memberi keuntungan tambahan: jam berangkat bisa disesuaikan, tidak perlu menunggu penumpang lain, dan titik jemput bisa diatur sesuai lokasi mess masing-masing anggota tim.
 
+| Pilihan | Dasar perhitungan | Waktu tempuh | Cocok untuk |
+|---|---|---|---|
+| Travel reguler | Tarif per kursi, Palembang ke Tanjung Enim Rp 170.000 per penumpang | Sekitar 4 sampai 5 jam | Pekerja yang berangkat sendiri atau berdua |
+| Carter satu unit | Dihitung per kendaraan, bukan per kursi | Jam berangkat bisa disesuaikan | Tim dengan shift yang sama dan jumlah penumpang mendekati kapasitas kendaraan |
+| Tujuan Lahat dan sekitarnya | Tarif menyesuaikan rute | Sekitar 5 sampai 6 jam | Pekerja yang tinggal di luar kawasan Tanjung Enim |
+
 ## Titik Jemput dan Titik Antar
 
 Kesalahan yang paling sering terjadi bukan pada kendaraannya, melainkan pada titik jemput yang kabur. "Dijemput di Palembang" bisa berarti banyak hal, terutama kalau anggota tim tersebar di beberapa kecamatan.

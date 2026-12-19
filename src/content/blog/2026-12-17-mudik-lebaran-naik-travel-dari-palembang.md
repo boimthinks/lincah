@@ -54,6 +54,13 @@ Koridor Lintas Tengah menuju Lubuklinggau, Lahat, dan Pagaralam punya pola berbe
 
 Rute jarak menengah seperti Baturaja dengan tarif Rp 160.000 dan Muara Enim dengan tarif Rp 160.000 juga ikut padat karena banyak penumpang pulang ke kabupaten.
 
+| Koridor | Rute contoh | Waktu tempuh | Tarif reguler | Catatan musim mudik |
+|---|---|---|---|---|
+| Utara | Palembang ke Jambi | Sekitar 6 jam 57 menit | Rp 250.000 | Paling padat, kursi pagi cepat habis |
+| Selatan | Palembang ke Lampung | 4 sampai 5 jam lewat Tol Trans-Sumatera | Rp 300.000 | Ramai mahasiswa dan pekerja |
+| Lintas Tengah | Palembang ke Lubuklinggau, Lahat, Pagaralam | Menyesuaikan rute | Lubuklinggau dan Lahat Rp 200.000, Pagaralam Rp 250.000 | Terisi merata lalu melonjak mendekati hari raya |
+| Jarak menengah | Palembang ke Baturaja dan Muara Enim | Menyesuaikan rute | Rp 160.000 | Ikut padat karena banyak perantau pulang ke kabupaten |
+
 ## Membaca tarif musim ramai tanpa salah sangka
 
 Satu hal yang sering menimbulkan kekecewaan adalah membandingkan tarif hari ini dengan tarif saat mudik.

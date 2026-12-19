@@ -66,6 +66,11 @@ Jadwal malam tiba sekitar pukul 04.49 WIB. Waktunya memang tidak nyaman untuk la
 
 Untuk urusan pemerintahan dan dinas, jadwal pagi hampir selalu lebih praktis. Kantor dan layanan publik di Muara Rupit umumnya buka pagi, dan Anda masih punya sisa waktu untuk pulang urusan sebelum sore.
 
+| Jadwal keberangkatan | Jam berangkat | Perkiraan tiba | Cocok untuk |
+|---|---|---|---|
+| Pagi | 08.00 WIB | Sekitar 16.49 WIB | Lansia, ibu dengan anak kecil, dan urusan pemerintahan atau dinas |
+| Malam | 20.00 WIB | Sekitar 04.49 WIB | Penumpang yang memakai satu hari kerja penuh di Palembang sebelum berangkat atau sudah menyiapkan tempat menginap di tujuan |
+
 ## Titik Antar di Lima Kecamatan
 
 Penumpang sering mengira semua travel hanya berhenti di Muara Rupit. Kenyataannya pengantaran bisa masuk sampai kecamatan, asalkan alamatnya jelas sejak awal.

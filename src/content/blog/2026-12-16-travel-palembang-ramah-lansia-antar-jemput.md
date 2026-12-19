@@ -60,6 +60,12 @@ Avanza dan Veloz menampung enam penumpang dengan tarif lebih ekonomis. Untuk rut
 
 Lincah Travel bekerja sebagai agensi yang menghubungkan penumpang dengan mitra sopir dan pool. Artinya, jenis unit yang datang bisa menyesuaikan ketersediaan pada tanggal keberangkatan. Kalau kondisi penumpang menuntut armada tertentu, sebutkan saat memesan agar admin bisa mencarikan unit yang sesuai.
 
+| Armada | Kapasitas | Keunggulan untuk penumpang lansia | Contoh rute |
+|---|---|---|---|
+| Innova Reborn | 7 penumpang | Kursi captain seat lebih tinggi, sandaran lebar, kabin terasa privat | Rute yang menuntut kenyamanan duduk |
+| Hiace Premio | 11 penumpang | AC double blower, kursi bisa direbahkan, tersedia colokan USB | Palembang ke Pagaralam, Rp 210.000, 7 sampai 8 jam |
+| Avanza dan Veloz | 6 penumpang | Tarif lebih ekonomis untuk rute pendek | Palembang ke Prabumulih, Rp 120.000, sekitar 2 jam |
+
 ## Waktu tempuh realistis untuk menentukan jam berangkat
 
 Jam berangkat sebaiknya dipilih dari waktu tempuh, bukan dari keinginan tiba paling pagi.
