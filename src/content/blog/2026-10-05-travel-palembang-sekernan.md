@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Sekernan"
-judul_seo: "Travel Palembang Sekernan Jadwal Harga Tiket dan Rute via Jambi 2026"
+judul_seo: "Travel Palembang Sekernan Jadwal Harga Tiket dan Rute"
 slug: "travel-palembang-sekernan"
 description: "Travel Palembang Sekernan door-to-door Rp230.000 via Jambi. Jadwal 08/14/20 WIB, 7-8 jam ke Sengeti Muaro Jambi. Booking WA 0813-6923-1893."
 pubDate: "2026-10-05"

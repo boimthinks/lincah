@@ -1,6 +1,6 @@
 ---
 title: "Hiace vs Innova Reborn"
-judul_seo: "Perbandingan Toyota Hiace Premio dan Innova Reborn: Mana yang Lebih Cocok untuk Perjalanan Dinas di Sumatera Selatan"
+judul_seo: "Hiace Premio vs Innova Reborn untuk Perjalanan Dinas"
 slug: "hiace-premio-vs-innova-reborn-perjalanan-dinas"
 description: "Perbandingan Toyota Hiace Premio dan Innova Reborn untuk perjalanan dinas di Sumsel. Cek kapasitas, fitur, dan tips memilih armada terbaik."
 pubDate: "2026-06-13"

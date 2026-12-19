@@ -1,6 +1,6 @@
 ---
 title: "Carter Mobil Palembang Baturaja Bandara"
-judul_seo: "Carter Mobil Palembang Baturaja dari Bandara ke The Zuri Hotel"
+judul_seo: "Carter Mobil Palembang Baturaja Bandara ke The Zuri Hotel"
 slug: "carter-mobil-palembang-baturaja-the-zuri"
 description: "Carter mobil Palembang Baturaja dari Bandara SMB II ke The Zuri Hotel. Lincah jemput & antar nyaman. Hub WA 0813-6923-1893."
 pubDate: "2026-09-25"

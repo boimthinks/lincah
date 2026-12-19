@@ -1,6 +1,6 @@
 ---
 title: "Kapasitas Bagasi Tiap Armada"
-judul_seo: "Kapasitas Bagasi Innova Reborn vs Hiace Premio, Muat Berapa Koper"
+judul_seo: "Kapasitas Bagasi Innova Reborn vs Hiace Premio Muat Koper"
 slug: "kapasitas-bagasi-innova-reborn-vs-hiace-premio"
 description: "Bingung berapa koper yang muat di bagasi travel? Simak perbandingan kapasitas bagasi Hiace Premio vs Innova Reborn Lincah Travel sebelum Anda booking."
 pubDate: "2026-08-19"

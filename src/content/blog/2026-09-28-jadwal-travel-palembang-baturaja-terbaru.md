@@ -1,6 +1,6 @@
 ---
 title: "Jadwal Travel Palembang Baturaja Terbaru"
-judul_seo: "Jadwal Travel Palembang Baturaja Terbaru 2026: Pagi, Siang, Sore & Malam Lengkap"
+judul_seo: "Jadwal Travel Palembang Baturaja Terbaru Pagi Sampai Malam"
 slug: "jadwal-travel-palembang-baturaja-terbaru"
 description: "Jadwal travel Palembang Baturaja terbaru: berangkat pukul 08.00, 14.00, 17.00, dan 20.00 WIB door-to-door. Pesan via WA 0813-6923-1893."
 pubDate: "2026-09-28"

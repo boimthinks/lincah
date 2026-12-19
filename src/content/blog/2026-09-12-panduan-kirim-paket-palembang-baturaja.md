@@ -1,6 +1,6 @@
 ---
 title: "Kirim Paket Palembang Baturaja"
-judul_seo: "Panduan Kirim Paket Palembang Baturaja Layanan Same Day Tarif Ongkir dan Loket Agen"
+judul_seo: "Kirim Paket Palembang Baturaja Layanan Same Day Tarif Ongkir"
 slug: "panduan-kirim-paket-palembang-baturaja"
 description: "Kirim paket Palembang Baturaja sampai hari yang sama via travel door-to-door. Cek tarif hemat, jadwal harian, dan pesan via WhatsApp."
 pubDate: "2026-09-12"

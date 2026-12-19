@@ -1,6 +1,6 @@
 ---
 title: "Carter Travel Muara Enim Tambang"
-judul_seo: "Carter Travel Palembang Muara Enim Tanjung Enim Kunjungan Dinas Tambang 2026"
+judul_seo: "Carter Travel Palembang Muara Enim Kunjungan Dinas Tambang"
 slug: "carter-travel-palembang-muara-enim-dinas-tambang"
 description: "Layanan carter travel Palembang Muara Enim dan Tanjung Enim untuk rombongan dinas vendor tambang. Armada Hiace dan Innova. Pesan WA 0813-6923-1893."
 pubDate: "2026-10-08"

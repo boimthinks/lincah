@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Kikim"
-judul_seo: "Ongkos dan Jadwal Travel Palembang Kikim Lahat Door to Door 2026"
+judul_seo: "Ongkos dan Jadwal Travel Palembang Kikim Lahat Door to Door"
 slug: "ongkos-dan-jadwal-travel-palembang-kikim-lahat"
 description: "Info ongkos travel Palembang Kikim Lahat door-to-door Rp200.000, jadwal 3 kali sehari, rute Lintas Tengah 7-8 jam. Pesan via WhatsApp 0813-6923-1893."
 pubDate: "2026-09-19"

@@ -1,6 +1,6 @@
 ---
 title: "Jemputan Bandara SMB II Palembang"
-judul_seo: "Jemputan Pas Mendarat Bandara SMB II Palembang Door-to-Door 2026"
+judul_seo: "Jemputan Pas Mendarat Bandara SMB II Palembang Door to Door"
 slug: "jemputan-bandara-smb-ii-palembang-door-to-door"
 description: "Jemputan Bandara SMB II Palembang door-to-door. Titik jemput area Sukarami, koordinasi driver cepat, armada bagasi luas. Hubungi WhatsApp."
 pubDate: "2026-08-07"

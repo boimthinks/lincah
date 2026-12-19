@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Belitang"
-judul_seo: "Travel Palembang Belitang OKU Timur Door to Door Jadwal Harga Terbaru"
+judul_seo: "Travel Palembang Belitang OKU Timur Door to Door Harga"
 slug: "travel-palembang-belitang-oku-timur"
 description: "Travel Palembang Belitang door-to-door Rp150.000. Pilih jalur tol Indraprabu atau koridor Komering, layanan nyaman ke BK 1-16."
 pubDate: "2026-08-17"

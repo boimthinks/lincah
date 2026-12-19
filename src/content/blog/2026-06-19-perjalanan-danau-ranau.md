@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Danau Ranau"
-judul_seo: "Travel Palembang ke Danau Ranau Ongkos Jadwal dan Durasi Perjalanan"
+judul_seo: "Travel Palembang Danau Ranau Ongkos Jadwal dan Durasi"
 slug: "perjalanan-palembang-danau-ranau-wisata"
 description: "Travel Palembang Danau Ranau Rp250.000 door-to-door. Durasi 8-9 jam jarak 330 km via Baturaja Muaradua. Jadwal 3x sehari. Pesan via WhatsApp."
 pubDate: "2026-06-19"

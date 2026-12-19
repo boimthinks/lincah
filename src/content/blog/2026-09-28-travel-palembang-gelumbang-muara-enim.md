@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Gelumbang & Kecamatan Muara Enim"
-judul_seo: "Travel Palembang Gelumbang & Kecamatan Lain di Muara Enim: Harga, Jadwal, Nomor WA 2026"
+judul_seo: "Travel Palembang Gelumbang dan Kecamatan Lain Muara Enim"
 slug: "travel-palembang-gelumbang-muara-enim"
 description: "Travel Palembang Gelumbang & Muara Enim: estimasi harga, jadwal harian, rute via tol, armada ber-AC, nomor WA resmi 0813-6923-1893."
 pubDate: "2026-09-28"

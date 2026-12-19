@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Lampung Tol"
-judul_seo: "Rute Palembang-Lampung via Tol Trans-Sumatera Favorit Mahasiswa & Pekerja"
+judul_seo: "Rute Palembang Lampung via Tol Favorit Mahasiswa dan Pekerja"
 slug: "rute-palembang-lampung-tol-favorit"
 description: "Rute travel Palembang-Lampung via Tol Trans-Sumatera: durasi 4,5 jam, harga terjangkau. Temukan mengapa jadi favorit untuk perjalanan antar kota."
 pubDate: "2026-06-12"

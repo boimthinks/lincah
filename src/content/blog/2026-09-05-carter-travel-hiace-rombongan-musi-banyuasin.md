@@ -1,6 +1,6 @@
 ---
 title: "Carter Travel HiAce Rombongan Musi Banyuasin"
-judul_seo: "Carter Travel HiAce untuk Rombongan ke Musi Banyuasin: Harga & Cara Pesan"
+judul_seo: "Carter Travel HiAce Rombongan Musi Banyuasin Harga Pesan"
 slug: "carter-travel-hiace-rombongan-musi-banyuasin"
 description: "Carter travel HiAce 11 penumpang ke Musi Banyuasin (Bayung Lencir, Betung, Sekayu). Harga transparan, jadwal fleksibel. Booking WhatsApp 0813-6923-1893."
 pubDate: "2026-09-05"

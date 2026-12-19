@@ -1,6 +1,6 @@
 ---
 title: "Sleeper Bus Palembang Jakarta"
-judul_seo: "Panduan Lengkap Sleeper Bus Palembang Jakarta Operator Fasilitas dan Harga"
+judul_seo: "Panduan Sleeper Bus Palembang Jakarta Operator dan Harga"
 slug: "sleeper-bus-palembang-jakarta"
 description: "Panduan sleeper bus Palembang Jakarta: daftar operator, fasilitas kabin, estimasi tiket, dan tips perjalanan nyaman semalam. Chat WA untuk rute Sumatera."
 pubDate: "2026-09-07"

@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Sungai Penuh"
-judul_seo: "Travel Palembang ke Sungai Penuh Ongkos Jadwal dan Rute Kerinci"
+judul_seo: "Travel Palembang Sungai Penuh Ongkos Jadwal dan Rute"
 slug: "travel-palembang-sungai-penuh"
 description: "Travel Palembang ke Sungai Penuh Kerinci Rp500.000 door-to-door. Durasi 11-12 jam via Lintas Barat. Jadwal 2x sehari. Booking WA 0813-6923-1893."
 pubDate: "2026-10-09"

@@ -1,6 +1,6 @@
 ---
 title: "Palembang ke Martapura OKU Timur Berapa Jam"
-judul_seo: "Palembang ke Martapura OKU Timur Berapa Jam Waktu Tempuh Travel"
+judul_seo: "Palembang ke Martapura OKU Timur Berapa Jam Waktu Tempuh"
 slug: "palembang-ke-martapura-oku-timur-berapa-jam-waktu-tempuh"
 description: "Estimasi waktu Palembang ke Martapura naik travel via tol 4 jam 30 menit jarak 220 km. Simak faktor babaranjang, rute, jadwal, dan tarif 2026."
 pubDate: "2026-10-25"

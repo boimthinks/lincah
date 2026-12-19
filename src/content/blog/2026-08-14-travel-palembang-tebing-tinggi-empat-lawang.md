@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Tebing Tinggi Empat Lawang"
-judul_seo: "Travel Palembang Tebing Tinggi Empat Lawang Door to Door Nyaman"
+judul_seo: "Travel Palembang Tebing Tinggi Empat Lawang Door to Door"
 slug: "travel-palembang-tebing-tinggi-empat-lawang"
 description: "Layanan travel Palembang Tebing Tinggi Empat Lawang door to door terbaik. Armada Hiace Premio nyaman, sopir berpengalaman, pesan via WA 0813-6923-1893."
 pubDate: "2026-08-14"

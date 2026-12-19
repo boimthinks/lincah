@@ -1,6 +1,6 @@
 ---
 title: "Pengiriman Paket Palembang-Muaradua via Travel"
-judul_seo: "Pengiriman Paket Palembang-Muaradua via Travel Layanan Same-Day dan Estimasi Tarif"
+judul_seo: "Kirim Paket Palembang Muaradua via Travel Same Day Tarif"
 slug: "pengiriman-paket-palembang-muaradua-via-travel"
 description: "Kirim paket Palembang-Muaradua same-day delivery via travel door-to-door. Tarif hemat, SOP pengemasan aman, hubungi WA 0813-6923-1893."
 pubDate: "2026-09-18"

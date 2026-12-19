@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Kuala Tungkal Transit Batam"
-judul_seo: "Travel Palembang Kuala Tungkal Tiket Door to Door dan Kapal Roro"
+judul_seo: "Travel Palembang Kuala Tungkal Tiket Door to Door dan Roro"
 slug: "travel-palembang-kuala-tungkal-transit-batam"
 description: "Travel Palembang Kuala Tungkal Rp400.000 door to door koneksi kapal roro Batam. Berangkat tiap malam via Lintas Timur. Pesan cepat di WA 0813-6923-1893."
 pubDate: "2026-10-12"

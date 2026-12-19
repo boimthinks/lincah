@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Simpang Belimbing"
-judul_seo: "Travel Palembang Simpang Belimbing untuk Pekerja Proyek dan Tambang"
+judul_seo: "Travel Palembang Simpang Belimbing Pekerja Tambang Rotasi"
 slug: "travel-palembang-simpang-belimbing"
 description: "Travel Palembang Simpang Belimbing door-to-door Rp130.000, 3 jam lewat Lintas Tengah. Cocok untuk pekerja tambang dan proyek. Pesan tiket via WhatsApp."
 pubDate: "2026-08-26"

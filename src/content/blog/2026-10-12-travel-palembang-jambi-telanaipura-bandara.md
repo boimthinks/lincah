@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Jambi Telanaipura Bandara"
-judul_seo: "Travel Palembang Jambi Antar Alamat Telanaipura dan Bandara Sultan Thaha"
+judul_seo: "Travel Palembang Jambi Telanaipura dan Bandara Sultan Thaha"
 slug: "travel-palembang-jambi-telanaipura-bandara"
 description: "Travel Palembang Jambi Rp250.000 antar langsung Telanaipura dan Bandara Sultan Thaha. Durasi 5 jam via Tol Baleno. Hubungi WA 0813-6923-1893 sekarang."
 pubDate: "2026-10-12"

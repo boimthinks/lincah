@@ -1,6 +1,6 @@
 ---
 title: "Cara Booking Travel Palembang"
-judul_seo: "Cara Booking Travel Palembang Mudah Cepat via Website dan WhatsApp"
+judul_seo: "Cara Booking Travel Palembang via Website dan WhatsApp"
 slug: "cara-booking-travel-palembang"
 description: "Panduan lengkap cara booking travel Palembang door to door. Cek rute tujuan, tarif tiket terbaru, dan ikuti langkah mudah pemesanannya di sini."
 pubDate: "2026-08-25"

@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Muara Bungo"
-judul_seo: "Travel Palembang ke Muara Bungo Jambi Door to Door Perjalanan Bisnis"
+judul_seo: "Travel Palembang Muara Bungo Perjalanan Bisnis Door to Door"
 slug: "travel-palembang-muara-bungo"
 description: "Travel Palembang ke Muara Bungo Rp280.000 door to door. Durasi 9 jam via Lintas Tengah. Jadwal pagi dan malam. Pesan WA 0813-6923-1893."
 pubDate: "2026-08-20"

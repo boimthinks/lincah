@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Pelabuhan Tanjung Api-Api"
-judul_seo: "Travel Palembang Pelabuhan Tanjung Api-Api Door to Door dan Sambungan Feri Bangka"
+judul_seo: "Travel Palembang Pelabuhan Tanjung Api-Api dan Feri Bangka"
 slug: "travel-palembang-pelabuhan-tanjung-api-api"
 description: "Harga travel Palembang Tanjung Api-Api Rp150.000 door-to-door. Jadwal 06-09-13-16 WIB, 1 jam 55 menit sampai dermaga. Nomor WA 0813-6923-1893."
 pubDate: "2026-09-27"

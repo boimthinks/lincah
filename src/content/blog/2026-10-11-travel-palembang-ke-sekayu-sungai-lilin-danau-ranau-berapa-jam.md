@@ -1,8 +1,8 @@
 ---
 title: "Travel Palembang Berapa Jam Tempuhnya"
-judul_seo: "Travel Palembang ke Sekayu Sungai Lilin Danau Ranau Berapa Jam Tempuhnya"
+judul_seo: "Palembang Sekayu Sungai Lilin Danau Ranau Berapa Jam"
 slug: "travel-palembang-ke-sekayu-sungai-lilin-danau-ranau-berapa-jam"
-description: "Palembang ke Sekayu berapa jam? Jawabannya 2,5 - 3 jam (120 km). Sungai Lilin ke Palembang 2,5 - 3 jam (110 km). Cek estimasi durasi, jarak, dan booking WA 0813-6923-1893."
+description: "Palembang ke Sekayu berapa jam? 2,5-3 jam (120 km). Sungai Lilin ke Palembang 2,5-3 jam (110 km). Cek estimasi durasi, jarak, dan booking WA 0813-6923-1893."
 pubDate: "2026-10-11"
 author: "Tim Konten Lincah Travel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLr7k3P2aYDJSk9H3V7soq6oHbt0xdtcpXu8MH7tAoaNPr_TeXCiRWnfqBU4sqNWI4aCb5nDsnuZ_1NgaWFr3Ge-tkjJkin_WXVKwILiWAJmFO2igFEPCldJeMctgVf0Xr4GpUGfWyCu2AgUiywzCGHBBGxgOFipCTeBl5L0hWQsyuWltQma6fjmW1U_DZ/s600/lincah-travel-palembang_poco.webp"

@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Muara Sabak"
-judul_seo: "Travel Palembang ke Muara Sabak Tanjabtim Door to Door Ongkos Jadwal"
+judul_seo: "Travel Palembang Muara Sabak Tanjabtim Door to Door Ongkos"
 slug: "travel-palembang-muara-sabak"
 description: "Travel Palembang ke Muara Sabak Rp280.000 door to door. Durasi 7-8 jam via Lintas Timur. Antar instansi Tanjabtim. Pesan WA 0813-6923-1893."
 pubDate: "2026-08-20"

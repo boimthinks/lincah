@@ -1,6 +1,6 @@
 ---
 title: "Perbandingan Tol vs Non Tol Palembang Prabumulih"
-judul_seo: "Panduan Tol vs Non Tol Palembang Prabumulih Waktu Tempuh Biaya"
+judul_seo: "Tol vs Non Tol Palembang Prabumulih Waktu Tempuh Biaya"
 slug: "komparasi-tol-vs-nontol-palembang-prabumulih"
 description: "Analisis tol vs non-tol Palembang Prabumulih: waktu tempuh 45 menit vs 2 jam. Simak rekomendasi perjalanan travel door-to-door terbaik."
 pubDate: "2026-09-15"

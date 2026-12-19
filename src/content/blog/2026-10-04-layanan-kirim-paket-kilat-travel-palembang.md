@@ -1,6 +1,6 @@
 ---
 title: "Kirim Paket Kilat Palembang"
-judul_seo: "Layanan Kirim Paket Kilat via Travel Palembang Barang Sampai Hari yang Sama"
+judul_seo: "Kirim Paket Kilat via Travel Palembang Sampai Hari yang Sama"
 slug: "layanan-kirim-paket-kilat-travel-palembang"
 description: "Kirim paket kilat via travel Palembang sampai hari yang sama. Dokumen, makanan, suku cadang diantar aman. Booking WhatsApp 0813-6923-1893."
 pubDate: "2026-10-04"

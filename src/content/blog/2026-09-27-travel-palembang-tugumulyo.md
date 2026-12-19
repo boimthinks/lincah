@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Tugumulyo"
-judul_seo: "Jadwal Travel Palembang Tugumulyo Harga Tiket dan Rute OKU Timur"
+judul_seo: "Jadwal Travel Palembang Tugumulyo Harga Tiket dan Rute"
 slug: "travel-palembang-tugumulyo"
 description: "Harga travel Palembang Tugumulyo Rp180.000 door-to-door. Jadwal 09-16-20 WIB, 7-8 jam via lintas OKU Timur. Nomor WA 0813-6923-1893."
 pubDate: "2026-09-27"

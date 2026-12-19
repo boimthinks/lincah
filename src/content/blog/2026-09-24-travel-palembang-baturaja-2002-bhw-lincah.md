@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Baturaja Populer"
-judul_seo: "Travel Palembang Baturaja Selain Kereta 2002 dan BHW Serta Jadwal Lincah"
+judul_seo: "Travel Palembang Baturaja Selain Kereta 2002 dan BHW"
 slug: "travel-palembang-baturaja-2002-bhw-lincah"
 description: "Kenali travel Palembang Baturaja 2002, BHW, dan kereta murah. Lincah arahkan sopir jadwal pas plus info armada. WA 0813-6923-1893."
 pubDate: "2026-09-24"

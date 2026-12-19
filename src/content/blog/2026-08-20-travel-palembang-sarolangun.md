@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Sarolangun"
-judul_seo: "Travel Palembang ke Sarolangun Jambi Door to Door Akses Tambang dan Dinas"
+judul_seo: "Travel Palembang Sarolangun Jambi Door to Door Tambang Dinas"
 slug: "travel-palembang-sarolangun"
 description: "Travel Palembang ke Sarolangun Rp240.000 door to door. Durasi 7-8 jam via Lintas Tengah. Siap dinas dan survei tambang. Pesan WA 0813-6923-1893."
 pubDate: "2026-08-20"

@@ -1,6 +1,6 @@
 ---
 title: "Travel Jambi Palembang Door to Door"
-judul_seo: "Travel Jambi Palembang Door to Door: Jadwal, Tarif & Antar Jemput 2026"
+judul_seo: "Travel Jambi Palembang Door to Door Jadwal Tarif 2026"
 slug: "travel-jambi-palembang-door-to-door"
 description: "Travel Jambi Palembang door to door Rp250.000. Jadwal 4x sehari via Tol Baleno, armada HiAce & Innova Reborn. Pesan WA 0813-6923-1893."
 pubDate: "2026-10-01"

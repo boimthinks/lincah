@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Muara Lakitan"
-judul_seo: "Ongkos Travel Palembang Muara Lakitan Jadwal dan Rute Musi Rawas"
+judul_seo: "Ongkos Travel Palembang Muara Lakitan Jadwal dan Rute"
 slug: "travel-palembang-muara-lakitan"
 description: "Ongkos travel Palembang Muara Lakitan Rp200.000 door-to-door. Durasi 5-6 jam via Sekayu atau PALI, jadwal 4x sehari. Booking WA 0813-6923-1893."
 pubDate: "2026-10-13"

@@ -1,6 +1,6 @@
 ---
 title: "Cara Booking Travel via WhatsApp"
-judul_seo: "Cara Booking Tiket Travel Lincah via WhatsApp 24 Jam: Cepat dan Praktis"
+judul_seo: "Cara Booking Tiket Travel Lincah via WhatsApp 24 Jam"
 slug: "cara-booking-tiket-travel-lincah-whatsapp"
 description: "Panduan cara booking tiket travel Lincah via WhatsApp 24 jam. Format pesan lengkap, konfirmasi cepat, dan penjemputan door-to-door anti ribet."
 pubDate: "2026-08-12"

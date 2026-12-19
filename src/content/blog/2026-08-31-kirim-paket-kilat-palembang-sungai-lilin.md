@@ -1,6 +1,6 @@
 ---
 title: "Kirim Paket Palembang Sungai Lilin"
-judul_seo: "Kirim Paket Kilat Palembang ke Sungai Lilin: Biaya & Estimasi Sampai"
+judul_seo: "Kirim Paket Kilat Palembang Sungai Lilin Biaya Estimasi"
 slug: "kirim-paket-kilat-palembang-sungai-lilin"
 description: "Kirim paket kilat Palembang ke Sungai Lilin 3 jam sampai via travel door-to-door. Murah, aman langsung ke alamat. WA 0813-6923-1893."
 pubDate: "2026-08-31"

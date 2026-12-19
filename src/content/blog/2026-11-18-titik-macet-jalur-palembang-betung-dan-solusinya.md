@@ -1,6 +1,6 @@
 ---
 title: "Titik Macet Jalur Palembang Betung"
-judul_seo: "Titik Macet Jalur Palembang Betung dan Waktu Terbaik Melintas 2026"
+judul_seo: "Titik Macet Jalur Palembang Betung dan Waktu Terbaik 2026"
 slug: "titik-macet-jalur-palembang-betung-dan-solusinya"
 description: "Peta titik macet Lintas Timur Palembang Betung, jam rawan truk CPO, pasar tumpah, dan tips waktu keberangkatan. Pesan travel door to door via WhatsApp."
 pubDate: "2026-11-18"

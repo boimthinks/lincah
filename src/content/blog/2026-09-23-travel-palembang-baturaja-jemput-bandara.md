@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Baturaja Jemput Bandara"
-judul_seo: "Travel Palembang Baturaja Jemput di Bandara dan Cerita di Baliknya"
+judul_seo: "Travel Palembang Baturaja Jemput di Bandara dan Ceritanya"
 slug: "travel-palembang-baturaja-jemput-bandara"
 description: "Ongkos travel Palembang-Baturaja jemput bandara SMB II door-to-door. Alasan kebijakan DP via QRIS dan tips penjemputan via WA 0813-6923-1893."
 pubDate: "2026-09-23"

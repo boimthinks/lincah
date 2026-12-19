@@ -1,6 +1,6 @@
 ---
 title: "Booking Travel Bandara SMB II"
-judul_seo: "Panduan Lengkap Booking Travel Door-to-Door dari Bandara Sultan Mahmud Badaruddin II Palembang"
+judul_seo: "Booking Travel Door to Door dari Bandara SMB II Palembang"
 slug: "panduan-booking-travel-bandara-smb-ii-palembang"
 description: "Panduan langkah demi langkah booking travel dari Bandara SMB II Palembang ke berbagai kota tujuan. Tips koordinasi dengan admin dan persiapan perjalanan."
 pubDate: "2026-06-14"

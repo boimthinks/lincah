@@ -1,6 +1,6 @@
 ---
 title: "Menghitung Waktu Jemput Travel"
-judul_seo: "Cara Menghitung Waktu Jemput Travel Door to Door"
+judul_seo: "Cara Menghitung Waktu Jemput Travel Door to Door Akurat"
 slug: "cara-menghitung-waktu-jemput-travel-door-to-door"
 description: "Cara menghitung waktu jemput travel door to door agar tidak terlambat, dari urutan penjemputan, kondisi lalu lintas pagi, sampai waktu siap di rumah."
 pubDate: "2026-12-08"

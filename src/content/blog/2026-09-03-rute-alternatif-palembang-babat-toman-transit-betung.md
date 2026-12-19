@@ -1,6 +1,6 @@
 ---
 title: "Rute Alternatif Palembang Babat Toman"
-judul_seo: "Rute Alternatif Babat Toman: Mengapa Beberapa Warga Memilih Transit di Betung"
+judul_seo: "Rute Alternatif Babat Toman Transit Betung dan Alasannya"
 slug: "rute-alternatif-palembang-babat-toman-transit-betung"
 description: "Rute alternatif ke Babat Toman via Simpang Betung. Cocok saat kemalaman, mampir belanja, atau singgah ke kerabat. Jarak Betung Babat Toman 91 km 2 jam."
 pubDate: "2026-09-03"

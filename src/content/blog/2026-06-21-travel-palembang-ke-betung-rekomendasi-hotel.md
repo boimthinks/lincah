@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang ke Betung"
-judul_seo: "Rekomendasi Hotel dan Penginapan Terbaik untuk Travel Palembang ke Betung"
+judul_seo: "Rekomendasi Hotel dan Penginapan Travel Palembang ke Betung"
 slug: "travel-palembang-ke-betung-rekomendasi-hotel"
 description: "Rekomendasi hotel dan penginapan terbaik untuk travel Palembang ke Betung dengan Lincah Travel. Temukan pilihan penginapan nyaman dan aman."
 pubDate: 2026-06-21

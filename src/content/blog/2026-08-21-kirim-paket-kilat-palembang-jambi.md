@@ -1,6 +1,6 @@
 ---
 title: "Kirim Paket Kilat Palembang Jambi"
-judul_seo: "Jasa Kirim Paket Kilat Palembang Jambi 1 Hari Sampai Lewat Travel Executive"
+judul_seo: "Kirim Paket Kilat Palembang Jambi 1 Hari Lewat Travel"
 slug: "kirim-paket-kilat-palembang-jambi"
 description: "Kirim paket kilat Palembang Jambi 1 hari sampai via travel door-to-door. Tarif murah, aman sampai alamat, konsultasi via WA 0813-6923-1893."
 pubDate: "2026-08-21"

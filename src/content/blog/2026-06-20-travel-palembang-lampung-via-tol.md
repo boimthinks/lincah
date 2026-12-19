@@ -1,6 +1,6 @@
 ---
 title: "Tips Palembang Lampung"
-judul_seo: "Travel Palembang Lampung via Tol: Panduan Lengkap Perjalanan Nyaman"
+judul_seo: "Travel Palembang Lampung via Tol Panduan Perjalanan Nyaman"
 slug: "travel-palembang-lampung-via-tol"
 description: "Panduan lengkap travel Palembang Lampung via Tol Trans-Sumatera. Temukan rute, jadwal, durasi 4,5 jam, dan tips booking kursi nyaman bersama Lincah Travel."
 pubDate: "2026-06-20"

@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Talang Padang"
-judul_seo: "Harga Travel Palembang Talang Padang Jadwal dan Rute via Tol Trans Sumatera"
+judul_seo: "Harga Travel Palembang Talang Padang Jadwal Rute via Tol"
 slug: "travel-palembang-talang-padang"
 description: "Harga travel Palembang Talang Padang Rp400.000 door-to-door. Jadwal 08-14-20 WIB, 10-12 jam via Tol Trans Sumatera. Nomor WA 0813-6923-1893."
 pubDate: "2026-09-27"

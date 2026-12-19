@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Muara Tebo"
-judul_seo: "Travel Palembang ke Muara Tebo Jambi Door to Door Jangkau Area Perkebunan"
+judul_seo: "Travel Palembang Muara Tebo Jambi Door to Door Perkebunan"
 slug: "travel-palembang-muara-tebo"
 description: "Travel Palembang ke Muara Tebo Rp300.000 door to door jangkau Rimbo Bujang. Durasi 8-9 jam via Lintas Sumatera. Pesan cepat di WA 0813-6923-1893."
 pubDate: "2026-08-20"

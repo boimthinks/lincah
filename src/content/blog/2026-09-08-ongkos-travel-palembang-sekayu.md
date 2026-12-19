@@ -1,6 +1,6 @@
 ---
 title: "Ongkos Travel Palembang Sekayu"
-judul_seo: "Rincian Ongkos Travel Palembang Sekayu Tarif Reguler Carter dan Paket"
+judul_seo: "Ongkos Travel Palembang Sekayu Tarif Reguler Carter Paket"
 slug: "ongkos-travel-palembang-sekayu"
 description: "Ongkos travel Palembang Sekayu mulai Rp160.000 per orang, carter Rp1,8 juta, paket kilat Rp30.000. Cek rincian tarif dan booking via WA 0813-6923-1893."
 pubDate: "2026-09-08"

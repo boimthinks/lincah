@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Muara Bulian"
-judul_seo: "Travel Palembang ke Muara Bulian Jambi Door to Door Jadwal Harga"
+judul_seo: "Travel Palembang Muara Bulian Dinas Door to Door Harga"
 slug: "travel-palembang-muara-bulian-perjalanan-dinas"
 description: "Travel Palembang ke Muara Bulian Jambi Rp400.000 door to door. Nyaman untuk dinas Batanghari armada Hiace dan Innova. WA 0813-6923-1893."
 pubDate: "2026-08-18"

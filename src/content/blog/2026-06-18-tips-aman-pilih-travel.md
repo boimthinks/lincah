@@ -1,6 +1,6 @@
 ---
 title: "Tips Aman Pilih Travel"
-judul_seo: "Tips Aman Memilih Travel Door-to-Door untuk Perjalanan Jarak Jauh di Sumatera Selatan"
+judul_seo: "Tips Aman Memilih Travel Door to Door Jarak Jauh di Sumsel"
 slug: "tips-aman-pilih-travel-door-to-door"
 description: "Panduan memilih travel door-to-door yang aman dan terpercaya di Sumatera Selatan. Cek armada, driver, harga transparan, dan testimoni pelanggan."
 pubDate: "2026-06-18"

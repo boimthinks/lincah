@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Sengeti"
-judul_seo: "Travel Palembang ke Sengeti Muaro Jambi Door to Door Jadwal Ongkos"
+judul_seo: "Travel Palembang Sengeti Muaro Jambi Door to Door Jadwal"
 slug: "travel-palembang-sengeti"
 description: "Travel Palembang ke Sengeti Muaro Jambi Rp220.000 door to door. Durasi 5 jam via Tol Baleno. Siap dinas & Candi Muaro Jambi. Pesan WA 0813-6923-1893."
 pubDate: "2026-08-20"

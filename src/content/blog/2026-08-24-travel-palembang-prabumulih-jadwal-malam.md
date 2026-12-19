@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Prabumulih Jadwal Malam"
-judul_seo: "Jadwal Keberangkatan Malam Travel Palembang Prabumulih Cepat via Tol Door to Door"
+judul_seo: "Jadwal Keberangkatan Malam Travel Palembang Prabumulih"
 slug: "travel-palembang-prabumulih-jadwal-malam"
 description: "Info jadwal malam travel Palembang Prabumulih dan siang sebaliknya. Tarif Rp 120.000 via tol, layanan door to door. Pesan via WhatsApp 0813-6923-1893."
 pubDate: "2026-08-24"

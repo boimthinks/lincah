@@ -1,6 +1,6 @@
 ---
 title: "Kirim Paket Palembang Belitang"
-judul_seo: "Kirim Paket Palembang Belitang OKU Timur Kilat Same Day Travel"
+judul_seo: "Kirim Paket Palembang Belitang OKU Timur Kilat Same Day"
 slug: "kirim-paket-palembang-belitang-oku-timur-kilat"
 description: "Kirim paket Palembang Belitang OKU Timur same day lewat travel door to door. Sparepart traktor dan dokumen tiba 5-6 jam. Info tarif WA 081369231893."
 pubDate: "2026-11-01"

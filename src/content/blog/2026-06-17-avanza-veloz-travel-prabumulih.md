@@ -1,6 +1,6 @@
 ---
 title: "Avanza Veloz Travel Prabumulih"
-judul_seo: "Toyota Avanza/Veloz untuk Travel Palembang-Prabumulih: Pilihan Ekonomis yang Tetap Nyaman"
+judul_seo: "Avanza Veloz Travel Palembang Prabumulih Pilihan Ekonomis"
 slug: "avanza-veloz-travel-palembang-prabumulih"
 description: "Mengapa Toyota Avanza/Veloz menjadi armada favorit untuk travel Palembang-Prabumulih. Harga ekonomis, jadwal fleksibel, dan perjalanan hanya 2 jam."
 pubDate: "2026-06-17"

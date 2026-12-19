@@ -1,6 +1,6 @@
 ---
 title: "Jadwal Damri Unsri Palembang Indralaya"
-judul_seo: "Jadwal Damri Unsri Palembang Indralaya Tarif Rute Terminal 32 2026"
+judul_seo: "Jadwal Damri Unsri Palembang Indralaya Tarif Rute 2026"
 slug: "jadwal-damri-unsri-palembang-indralaya"
 description: "Update jadwal Damri Unsri Palembang Indralaya 2026, rute Terminal 32, tarif subsidi tiket, serta alternatif travel door to door via Tol Palindra."
 pubDate: "2026-08-24"

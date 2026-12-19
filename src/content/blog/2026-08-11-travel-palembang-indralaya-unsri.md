@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Indralaya UNSRI"
-judul_seo: "Travel Palembang Indralaya UNSRI: Harga Tiket, Jadwal & Nomor WA"
+judul_seo: "Travel Palembang Indralaya UNSRI Harga Tiket dan Jadwal"
 slug: "travel-palembang-indralaya-unsri"
 description: "Travel Palembang Indralaya Rp80.000 via tol, 45 menit ke kampus UNSRI. Jadwal harian 06.00-20.00 WIB, door-to-door. Pesan WA 0813-6923-1893."
 pubDate: "2026-08-11"

@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Jambi Dinas"
-judul_seo: "Travel Palembang ke Jambi untuk Perjalanan Dinas: Pilihan Armada, Harga, dan Tips Efisien"
+judul_seo: "Travel Palembang Jambi untuk Perjalanan Dinas Pilihan Armada"
 slug: "travel-palembang-jambi-perjalanan-dinas"
 description: "Panduan lengkap travel Palembang ke Jambi untuk perjalanan dinas. Pelajari pilihan armada, harga, jadwal, dan tips agar perjalanan Anda efisien dan nyaman."
 pubDate: "2026-06-15"

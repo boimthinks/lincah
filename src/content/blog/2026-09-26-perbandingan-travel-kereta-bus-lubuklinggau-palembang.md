@@ -1,6 +1,6 @@
 ---
 title: "Travel Kereta Bus Lubuklinggau Palembang"
-judul_seo: "Perbandingan Travel Kereta Bus Lubuklinggau Palembang 2026 Paling Hemat"
+judul_seo: "Perbandingan Travel Kereta Bus Lubuklinggau Palembang"
 slug: "perbandingan-travel-kereta-bus-lubuklinggau-palembang"
 description: "Travel Rp200.000 jam fleksibel, kereta Rp32.000-280.000, bus sulit dilacak harga. Pilih moda Lubuklinggau Palembang via WA 0813-6923-1893."
 pubDate: "2026-09-26"

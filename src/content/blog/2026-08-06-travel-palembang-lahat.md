@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Lahat"
-judul_seo: "Travel Palembang Lahat Door to Door Jadwal Tiket dan Rute 2026"
+judul_seo: "Travel Palembang Lahat Door to Door Jadwal Tiket dan Rute"
 slug: "travel-palembang-lahat-door-to-door"
 description: "Tarif travel Palembang Lahat Rp200.000 door-to-door. Jadwal 3x sehari via Tol Indraprabu, durasi 5-6 jam. Pesan mudah via WhatsApp 0813-6923-1893."
 pubDate: "2026-08-06"

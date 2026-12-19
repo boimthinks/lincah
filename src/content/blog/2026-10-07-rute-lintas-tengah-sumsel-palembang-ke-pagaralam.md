@@ -1,6 +1,6 @@
 ---
 title: "Rute Lintas Tengah Sumsel, Palembang ke Pagaralam"
-judul_seo: "Rute Lintas Tengah Sumsel Palembang ke Pagaralam Jalur dan Tarif 2026"
+judul_seo: "Rute Lintas Tengah Sumsel Palembang ke Pagaralam Tarif 2026"
 slug: "rute-lintas-tengah-sumsel-palembang-ke-pagaralam"
 description: "Rute travel Palembang Pagaralam via Lintas Tengah Sumsel lewat Prabumulih Lahat. Tarif Rp250.000 door-to-door, armada prima. Pesan via WA 0813-6923-1893."
 pubDate: "2026-10-07"

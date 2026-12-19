@@ -1,6 +1,6 @@
 ---
 title: "Carter Innova Reborn untuk Perjalanan VIP"
-judul_seo: "Carter Innova Reborn Palembang untuk Perjalanan VIP dan Rombongan"
+judul_seo: "Carter Innova Reborn Palembang Perjalanan VIP dan Rombongan"
 slug: "carter-innova-reborn-palembang-vip-rombongan"
 description: "Carter Innova Reborn untuk perjalanan VIP dan rombongan di Sumatera Selatan. Simak keunggulan armada dan cara booking WA 0813-6923-1893."
 pubDate: "2026-08-22"

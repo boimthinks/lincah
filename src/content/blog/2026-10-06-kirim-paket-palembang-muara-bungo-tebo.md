@@ -1,6 +1,6 @@
 ---
 title: "Kirim Paket Palembang Bungo Tebo"
-judul_seo: "Kirim Paket Palembang Muara Bungo Tebo Lewat Travel 1 Hari Sampai"
+judul_seo: "Kirim Paket Palembang Muara Bungo Tebo Lewat Travel 1 Hari"
 slug: "kirim-paket-palembang-muara-bungo-tebo"
 description: "Kirim paket Palembang Muara Bungo Tebo lewat travel door to door, sampai hari sama. Estimasi ongkir, jadwal, dan cara titip via WA 0813-6923-1893."
 pubDate: "2026-10-06"

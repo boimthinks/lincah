@@ -1,6 +1,6 @@
 ---
 title: "Hotel Dekat Travel Palembang"
-judul_seo: "Rekomendasi Hotel di Palembang yang Dekat dengan Titik Penjemputan Travel Lincah"
+judul_seo: "Rekomendasi Hotel Dekat Titik Penjemputan Travel Palembang"
 slug: "rekomendasi-hotel-dekat-titik-penjemputan-travel-palembang"
 description: "Rekomendasi hotel terbaik di Palembang dekat titik jemput travel. Akses strategis, nyaman, dan ideal untuk perjalanan dinas maupun liburan."
 pubDate: "2026-06-16"

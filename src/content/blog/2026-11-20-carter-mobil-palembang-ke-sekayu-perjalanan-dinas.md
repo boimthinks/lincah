@@ -1,8 +1,8 @@
 ---
 title: "Carter Mobil Palembang Sekayu Dinas"
-judul_seo: "Carter Mobil Palembang ke Sekayu untuk Perjalanan Dinas Kantor Muba"
+judul_seo: "Carter Mobil Palembang ke Sekayu untuk Perjalanan Dinas Muba"
 slug: "carter-mobil-palembang-ke-sekayu-perjalanan-dinas"
-description: "Carter mobil Palembang ke Sekayu untuk perjalanan dinas OPD dan vendor Musi Banyuasin. Innova Reborn atau Hiace Premio, drop-off langsung ke kantor. WA 0813-6923-1893."
+description: "Carter mobil Palembang ke Sekayu untuk perjalanan dinas OPD dan vendor Musi Banyuasin. Innova Reborn atau Hiace Premio, drop-off ke kantor. WA 0813-6923-1893."
 pubDate: "2026-11-21"
 author: "Tim Konten Lincah Travel"
 image_url: "/img/carter-mobil-palembang-ke-sekayu-perjalanan-dinas.webp"

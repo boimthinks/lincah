@@ -1,6 +1,6 @@
 ---
 title: "Travel vs Kereta Palembang Lahat"
-judul_seo: "Perbandingan Travel vs Kereta Api Palembang Lahat Ongkos dan Durasi"
+judul_seo: "Perbandingan Travel vs Kereta Api Palembang Lahat Ongkos"
 slug: "perbandingan-travel-vs-kereta-api-palembang-lahat"
 description: "Bandingkan ongkos, durasi, dan kenyamanan travel vs kereta api Palembang Lahat. Cek biaya total, stasiun, dan pilihan door to door untuk rute 220 km."
 pubDate: "2026-11-16"

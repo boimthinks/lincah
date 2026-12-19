@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Bangko Merangin"
-judul_seo: "Travel Palembang ke Bangko Merangin Jadwal Ongkos Door to Door"
+judul_seo: "Travel Palembang Bangko Merangin Jadwal Ongkos Door to Door"
 slug: "travel-palembang-bangko-merangin"
 description: "Travel Palembang ke Bangko Merangin Rp450.000 door-to-door. Durasi 8-9 jam via Lintas Tengah. Jadwal pagi dan malam. Pesan WA 0813-6923-1893."
 pubDate: "2026-10-10"

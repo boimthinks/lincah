@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Lubuk Linggau"
-judul_seo: "Travel Palembang Lubuk Linggau: Harga, Jadwal & Nomor WA 2026"
+judul_seo: "Travel Palembang Lubuk Linggau Harga Jadwal dan Nomor WA"
 slug: "travel-palembang-lubuk-linggau-door-to-door"
 description: "Harga tiket Rp200.000 door-to-door. Jadwal 09-16-20 WIB. Perjalanan 7-8 jam via Lintas Sumatera. Nomor WA 0813-6923-1893."
 pubDate: "2026-07-30"

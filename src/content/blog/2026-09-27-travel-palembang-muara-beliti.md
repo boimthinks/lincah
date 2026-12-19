@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Muara Beliti"
-judul_seo: "Ongkos Travel Palembang Muara Beliti Jadwal dan Rute Lintas Tengah"
+judul_seo: "Ongkos Travel Palembang Muara Beliti Jadwal dan Rute"
 slug: "travel-palembang-muara-beliti"
 description: "Harga travel Palembang Muara Beliti Rp250.000 door-to-door. Jadwal 08-14-20 WIB, 6 jam 40 menit via Lintas Tengah. Nomor WA 0813-6923-1893."
 pubDate: "2026-09-27"

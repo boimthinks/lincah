@@ -1,6 +1,6 @@
 ---
 title: "Kirim Paket Palembang Lahat"
-judul_seo: "Kirim Paket Palembang Lahat Same Day Tarif dan Tips Pengemasan Aman"
+judul_seo: "Kirim Paket Palembang Lahat Same Day Tarif dan Tips Kemasan"
 slug: "kirim-paket-palembang-lahat"
 description: "Kirim paket Palembang Lahat sampai hari yang sama via travel door-to-door. Simulasi ongkir, jadwal keberangkatan, dan chat WA 0813-6923-1893."
 pubDate: "2026-09-17"

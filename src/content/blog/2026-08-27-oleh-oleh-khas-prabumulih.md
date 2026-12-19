@@ -1,6 +1,6 @@
 ---
 title: "Oleh-Oleh Khas Prabumulih Paling Dicari"
-judul_seo: "Panduan Lengkap Oleh-Oleh Khas Prabumulih dari Nanas Queen hingga Kuliner Lokal"
+judul_seo: "Panduan Oleh-Oleh Khas Prabumulih Nanas Queen Kuliner Lokal"
 slug: "oleh-oleh-khas-prabumulih"
 description: "Mau bawa pulang oleh-oleh Prabumulih? Daftar nanas Queen, Monas, sambal nanas, pempek, lokasi toko, plus rute travel Palembang Prabumulih."
 pubDate: "2026-08-27"

@@ -1,6 +1,6 @@
 ---
 title: "Travel vs Kereta Palembang Baturaja"
-judul_seo: "Perbandingan Ongkos dan Durasi Travel vs Kereta Api Palembang Baturaja 2026"
+judul_seo: "Travel vs Kereta Api Palembang Baturaja Ongkos dan Durasi"
 slug: "perbandingan-travel-vs-kereta-palembang-baturaja"
 description: "Bandingkan ongkos, waktu tempuh, dan kepraktisan travel vs kereta api rute Palembang Baturaja. Temukan opsi terbaik untuk kebutuhan perjalanan Anda."
 pubDate: "2026-08-25"

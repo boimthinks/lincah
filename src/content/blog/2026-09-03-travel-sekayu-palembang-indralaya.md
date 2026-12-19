@@ -1,6 +1,6 @@
 ---
 title: "Travel Sekayu Palembang Indralaya"
-judul_seo: "Travel Sekayu Palembang Indralaya: Transit via Palembang Door-to-Door"
+judul_seo: "Travel Sekayu Palembang Indralaya Transit via Palembang"
 slug: "travel-sekayu-palembang-indralaya"
 description: "Travel Sekayu ke Indralaya via Palembang Rp 240.000 total, 6 jam 45 menit perjalanan door-to-door. Jadwal pagi siang sore. Booking WA 0813-6923-1893."
 pubDate: "2026-09-02"

@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Baturaja Door to Door"
-judul_seo: "Travel Palembang Baturaja Door to Door Jadwal Tiket dan Jemput Bandara"
+judul_seo: "Travel Palembang Baturaja Door to Door Jadwal Tiket"
 slug: "travel-palembang-baturaja-door-to-door"
 description: "Travel Palembang Baturaja door to door Rp160.000. Jadwal 4x sehari, jemput Bandara SMB II, Innova dan Hiace sampai pelosok OKU. WA 0813-6923-1893."
 pubDate: "2026-07-28"

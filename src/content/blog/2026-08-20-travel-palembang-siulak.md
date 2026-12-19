@@ -1,6 +1,6 @@
 ---
 title: "Travel Palembang Siulak"
-judul_seo: "Travel Palembang ke Siulak Kerinci Door to Door Ongkos Rute Jadwal"
+judul_seo: "Travel Palembang Siulak Kerinci Door to Door Ongkos Rute"
 slug: "travel-palembang-siulak"
 description: "Travel Palembang ke Siulak Kerinci Rp330.000 door to door. Durasi 12 jam via Muara Emat. Siap antar kebun teh Kayu Aro. Pesan WA 0813-6923-1893."
 pubDate: "2026-08-20"

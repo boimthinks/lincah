@@ -1,6 +1,6 @@
 ---
 title: "Rute Utama Lincah Travel"
-judul_seo: "5 Rute Utama Lincah Travel Palembang dan Jalur yang Dilaluinya"
+judul_seo: "5 Rute Utama Lincah Travel Palembang dan Jalur yang Dilalui"
 slug: "rute-utama-lincah-travel"
 description: "Panduan 5 rute utama Lincah Travel dari Palembang lengkap harga, durasi, dan jalur lewat simpang Indralaya, Betung, serta Prabumulih. Pesan via WhatsApp."
 pubDate: "2026-08-26"

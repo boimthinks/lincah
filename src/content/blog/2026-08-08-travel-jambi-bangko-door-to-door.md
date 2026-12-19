@@ -1,6 +1,6 @@
 ---
 title: "Travel Jambi Bangko Door to Door"
-judul_seo: "Travel Jambi Bangko Door to Door Terbaik 2026: Harga & Jadwal"
+judul_seo: "Travel Jambi Bangko Door to Door Harga dan Jadwal 2026"
 slug: "travel-jambi-bangko-door-to-door"
 description: "Travel Jambi Bangko Rp200.000 door-to-door. Jadwal 08.00-20.00 WIB, armada Hiace/Innova/Avanza, jemput alamat. Booking via WA 0813-6923-1893."
 pubDate: "2026-08-08"

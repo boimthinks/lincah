@@ -1,6 +1,6 @@
 ---
 title: "Atasi Keterlambatan Travel Palembang Jambi"
-judul_seo: "Bagaimana Kami Mengatasi Keterlambatan di Rute Palembang Jambi Selama Musim Hujan"
+judul_seo: "Mengatasi Keterlambatan Travel Palembang Jambi Musim Hujan"
 slug: "atasi-keterlambatan-travel-palembang-jambi-musim-hujan"
 description: "Strategi Lincah Travel mengatasi kendala keterlambatan rute Palembang-Jambi saat musim hujan. Simak penyesuaian rute dan jam keberangkatan."
 pubDate: "2026-07-11"
