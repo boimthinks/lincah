@@ -4,7 +4,7 @@ judul_seo: "Travel Searah Palembang Bekasi Hemat via Tol Cikampek"
 slug: "travel-searah-palembang-bekasi-murah"
 description: "Travel searah Palembang Bekasi memakai bangku kosong unit kiriman. Jalur tol Trans Sumatera sampai Cikampek, turun langsung di kawasan industri."
 pubDate: "2026-12-14"
-updatedDate: "2026-12-20"
+updatedDate: "2026-12-21"
 draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/travel-searah-palembang-bekasi-murah.webp"
@@ -23,7 +23,7 @@ faq:
   - q: "Bagaimana kalau saya harus masuk kerja pagi di hari Senin?"
     a: "Sampaikan jam masuk kerja Anda saat mengirim permintaan. Admin akan mencari unit yang berangkat malam sebelumnya agar Anda tiba pada Minggu malam atau Senin dini hari. Untuk jadwal kerja yang ketat, memesan seminggu lebih awal jauh lebih aman karena pilihan unit pada tanggal tersebut masih banyak."
   - q: "Berapa lama sebelumnya saya harus memesan nebeng?"
-    a: "Paling cepat sehari sebelum keberangkatan, karena form menolak tanggal hari ini. Alasannya sederhana, unit dan tarifnya perlu dicocokkan admin lebih dulu. Untuk rute sejauh Palembang ke Bekasi, pesan tiga sampai tujuh hari sebelumnya kalau jadwal kerja Anda tidak bisa digeser."
+    a: "Paling lambat H-2 atau dua hari sebelum keberangkatan menurut WIB, karena form menolak tanggal hari ini dan besok. Alasannya sederhana, unit dan tarifnya perlu dicocokkan admin lebih dulu. Untuk rute sejauh Palembang ke Bekasi, pesan tiga sampai tujuh hari sebelumnya kalau jadwal kerja Anda tidak bisa digeser."
   - q: "Apakah bagasi cukup untuk barang bawaan pekerja?"
     a: "Barang pribadi seperti koper, tas kerja, dan alat tangan ringan masih muat di bagasi. Kalau Anda membawa peralatan kerja berat atau dus besar, hitung dulu apakah muatannya melebihi satu bangku penumpang. Muatan sebesar itu harus dihitung sebagai carter unit agar tidak mengganggu kenyamanan penumpang lain."
   - q: "Bisa titip paket ke Bekasi tanpa ikut berangkat?"
@@ -43,7 +43,7 @@ Ada satu pilihan lain yang jarang ditawarkan secara terbuka. Unit mobil kiriman 
 | Titik turun | Langsung ke alamat atau gerbang kawasan industri di Bekasi | Terminal, masih perlu angkutan lanjutan | Sepenuhnya sesuai alamat pemesan |
 | Biaya | Membagi biaya bangku kosong unit kiriman | Tiket bus antarkota | Seluruh biaya perjalanan ditanggung pemesan |
 | Kepastian jadwal | Mengikuti jadwal unit kiriman, tanggal dan jam dikonfirmasi admin | Terjadwal tetap | Sepenuhnya milik pemesan |
-| Waktu pemesanan | Paling cepat sehari sebelumnya, disarankan 3-7 hari lebih awal | Bisa mendadak | Sesuai kesepakatan |
+| Waktu pemesanan | Paling lambat H-2 sebelum keberangkatan, disarankan 3-7 hari lebih awal | Bisa mendadak | Sesuai kesepakatan |
 | Bagasi | Barang pribadi dan alat tangan ringan, muatan di atas satu bangku dihitung carter | Terbatas sesuai aturan bus | Lebih luas untuk keluarga besar |
 
 ## Kenapa banyak unit kiriman melintas ke arah Bekasi
@@ -82,7 +82,7 @@ Titik yang jauh dari jalur tol utama tetap bisa dilayani, tetapi admin akan meng
 
 ## Berapa lama sebelum berangkat sebaiknya memesan
 
-Nebeng tidak bisa dipesan untuk hari ini. Unit kiriman dan tarifnya perlu dicocokkan admin lebih dulu, jadi tanggal paling cepat yang bisa dipilih di form adalah besok. Jeda satu hari itu dipakai admin untuk menghubungi pemilik unit dan memastikan masih ada bangku kosong.
+Nebeng tidak bisa dipesan untuk hari ini atau besok. Unit kiriman dan tarifnya perlu dicocokkan admin lebih dulu, jadi tanggal paling cepat yang bisa dipilih di form adalah dua hari setelah hari ini (H-2) menurut WIB. Jeda dua hari itu dipakai admin untuk menghubungi pemilik unit dan memastikan masih ada bangku kosong.
 
 Untuk rute Palembang ke Bekasi, memesan tiga sampai tujuh hari sebelumnya jauh lebih nyaman. Pilihan unit lebih banyak, dan Anda punya ruang untuk memilih jam berangkat yang cocok dengan jadwal kerja.
 
@@ -90,7 +90,7 @@ Kalau penempatan kerja Anda mendadak dan harus berangkat secepatnya, tetap kirim
 
 ## Cara memesan unit travel searah
 
-Pertama, isi form travel searah dengan kota asal, kota tujuan, jenis layanan, tanggal, dan jumlah penumpang. Tanggal paling cepat adalah besok. Form akan merangkum semuanya menjadi satu pesan WhatsApp yang langsung terkirim ke admin.
+Pertama, isi form travel searah dengan kota asal, kota tujuan, jenis layanan, tanggal, dan jumlah penumpang. Tanggal paling cepat adalah dua hari setelah hari ini (H-2) menurut WIB. Form akan merangkum semuanya menjadi satu pesan WhatsApp yang langsung terkirim ke admin.
 
 Kedua, admin mencocokkan permintaan Anda dengan unit yang melintas pada tanggal tersebut. Kabar ada atau tidaknya unit biasanya keluar tidak lama setelah permintaan masuk. Bila unit pada tanggal itu penuh, admin menawarkan tanggal terdekat atau unit lain di koridor yang sama.
 

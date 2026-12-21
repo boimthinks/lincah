@@ -52,7 +52,7 @@ Entity
 - Berapa lama perjalanan (12-14 jam, 10-12 jam mengemudi)
 - Kenapa tarif lebih hemat dari carter penuh (tanpa angka, mekanisme)
 - Titik jemput dan titik turun di sepanjang jalur
-- Cara memesan unit travel searah (3 langkah, tanggal paling cepat besok)
+- Cara memesan unit travel searah (3 langkah, tanggal paling cepat H-2 atau dua hari setelah tanggal pemesanan menurut WIB)
 - Hal yang perlu disiapkan (jaket, obat, powerbank, bagasi)
 - Kapan travel searah bukan pilihan tepat (jadwal ketat, rombongan besar)
 - CTA ke /ride-sharing dengan query param rute

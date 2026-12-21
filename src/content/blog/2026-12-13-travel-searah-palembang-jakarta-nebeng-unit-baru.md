@@ -4,7 +4,7 @@ judul_seo: "Travel Searah Palembang Jakarta Hemat Naik Unit Baru"
 slug: "travel-searah-palembang-jakarta-nebeng-unit-baru"
 description: "Travel searah Palembang Jakarta memakai bangku kosong unit kiriman. Jalur tol Trans Sumatera sampai feri Merak, tarif lebih hemat dari carter penuh."
 pubDate: "2026-12-13"
-updatedDate: "2026-12-20"
+updatedDate: "2026-12-21"
 draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/travel-searah-palembang-jakarta-nebeng-unit-baru.webp"
@@ -23,7 +23,7 @@ faq:
   - q: "Apakah bisa dijemput di luar Kota Palembang?"
     a: "Bisa, selama titik jemput masih berada di jalur yang dilintasi unit. Titik seperti Indralaya, Kayu Agung, atau simpang tol Palindra sering lebih efisien karena kendaraan tidak perlu memutar masuk kota. Sampaikan alamat lengkap Anda sejak awal, admin akan menghitung ulang tarif bila titik jemput memperpanjang jarak tempuh."
   - q: "Berapa lama sebelumnya saya harus memesan nebeng?"
-    a: "Paling cepat sehari sebelum keberangkatan. Form menolak tanggal hari ini karena unit dan tarifnya perlu dicocokkan admin lebih dulu. Untuk perjalanan jauh seperti Palembang ke Jakarta, memesan tiga sampai tujuh hari lebih awal memberi ruang bagi admin mencari unit yang benar-benar melintas pada tanggal Anda."
+    a: "Paling lambat H-2 atau dua hari sebelum keberangkatan menurut WIB. Form menolak tanggal hari ini dan besok karena unit dan tarifnya perlu dicocokkan admin lebih dulu. Untuk perjalanan jauh seperti Palembang ke Jakarta, memesan tiga sampai tujuh hari lebih awal memberi ruang bagi admin mencari unit yang benar-benar melintas pada tanggal Anda."
   - q: "Berapa banyak orang yang bisa ikut dalam satu unit?"
     a: "Untuk layanan per kursi, kapasitas mengikuti unit yang tersedia, umumnya enam sampai tujuh penumpang bila memakai mobil jenis MPV. Kalau Anda ingin satu unit penuh tanpa berbagi dengan penumpang lain, pilih kategori carter satu unit. Untuk rombongan lebih dari tujuh orang, admin mencarikan unit besar pada koridor yang sama."
   - q: "Apa saja yang boleh dibawa penumpang?"
@@ -41,7 +41,7 @@ Justru karena jaraknya panjang, selisih tarif antar pilihan layanan terasa besar
 | Alasan berangkat | Menunggu kursi terisi cukup | Mengikuti unit kiriman yang memang melintas | Disewa penuh atas permintaan pemesan |
 | Tarif | Dijual per kursi | Membagi biaya untuk bangku kosong, di antara tarif reguler dan carter | Seluruh biaya ditanggung satu pemesan |
 | Kepastian jadwal | Terjadwal tetap | Mengikuti jadwal pengiriman, tanggal dan jam tidak sepenuhnya ditentukan penumpang | Sepenuhnya milik pemesan |
-| Waktu pemesanan | Bisa mendadak | Paling cepat sehari sebelum keberangkatan, disarankan 3-7 hari lebih awal | Sesuai kesepakatan |
+| Waktu pemesanan | Bisa mendadak | Paling lambat H-2 sebelum keberangkatan, disarankan 3-7 hari lebih awal | Sesuai kesepakatan |
 
 ## Apa yang membedakan travel searah dari travel reguler
 
@@ -49,7 +49,7 @@ Travel reguler berangkat untuk mengangkut penumpang. Unitnya disiapkan, kursinya
 
 Unit kiriman bergerak karena ada barang yang harus tiba di kota tujuan. Penumpang yang ikut di dalamnya hanya mengisi bangku yang memang kosong. Biaya tol, bahan bakar, dan pengemudi sudah menjadi bagian dari perjalanan itu, sehingga tarif per penumpang bisa jauh lebih ringan dibanding carter satu unit penuh searah.
 
-Ada satu konsekuensi yang harus dipahami sejak awal. Karena mengikuti jadwal pengiriman, tanggal dan jam berangkat tidak sepenuhnya bisa Anda tentukan sendiri. Anda mengajukan permintaan, admin mencocokkannya dengan unit yang melintas. Permintaan juga tidak bisa untuk hari ini, paling cepat sehari sebelum keberangkatan.
+Ada satu konsekuensi yang harus dipahami sejak awal. Karena mengikuti jadwal pengiriman, tanggal dan jam berangkat tidak sepenuhnya bisa Anda tentukan sendiri. Anda mengajukan permintaan, admin mencocokkannya dengan unit yang melintas. Permintaan juga tidak bisa untuk hari ini atau besok, paling lambat H-2 sebelum keberangkatan.
 
 ## Jalur yang dilalui dari Palembang sampai Jakarta
 
@@ -89,7 +89,7 @@ Di sisi Jawa, titik turun bisa disepakati di Cilegon, Serang, Tangerang, Jakarta
 
 ## Berapa lama sebelum berangkat sebaiknya memesan
 
-Nebeng tidak bisa dipesan untuk hari ini. Unit kiriman dan tarifnya perlu dicocokkan admin lebih dulu, jadi tanggal paling cepat yang bisa dipilih di form adalah besok. Aturan ini bukan sekadar pembatas teknis, tetapi memberi waktu bagi admin menghubungi pemilik unit, memastikan masih ada bangku kosong, lalu menyepakati titik jemput.
+Nebeng tidak bisa dipesan untuk hari ini atau besok. Unit kiriman dan tarifnya perlu dicocokkan admin lebih dulu, jadi tanggal paling cepat yang bisa dipilih di form adalah dua hari setelah hari ini (H-2) menurut WIB. Aturan ini bukan sekadar pembatas teknis, tetapi memberi waktu bagi admin menghubungi pemilik unit, memastikan masih ada bangku kosong, lalu menyepakati titik jemput.
 
 Untuk rute sejauh Palembang ke Jakarta, memesan tiga sampai tujuh hari sebelumnya jauh lebih aman. Semakin awal permintaan masuk, semakin banyak unit yang bisa dicocokkan dengan tanggal Anda, dan peluang mendapat unit dengan sisa bangku lebih dari satu pun lebih besar.
 
@@ -99,7 +99,7 @@ Kalau jadwal Anda baru pasti mendadak, tetap kirim permintaan. Admin akan menawa
 
 Prosesnya sengaja dibuat sederhana karena yang Anda butuhkan hanya kepastian unit dan tarif.
 
-Pertama, isi form travel searah dengan kota asal, kota tujuan, jenis layanan, tanggal, dan jumlah penumpang. Tanggal paling cepat yang bisa dipilih adalah besok, karena pemesanan untuk hari yang sama tidak dilayani. Form akan merangkum semuanya menjadi satu pesan WhatsApp yang langsung terkirim ke admin.
+Pertama, isi form travel searah dengan kota asal, kota tujuan, jenis layanan, tanggal, dan jumlah penumpang. Tanggal paling cepat yang bisa dipilih adalah dua hari setelah hari ini (H-2) menurut WIB, karena pemesanan untuk hari yang sama dan besok tidak dilayani. Form akan merangkum semuanya menjadi satu pesan WhatsApp yang langsung terkirim ke admin.
 
 Kedua, admin mencocokkan permintaan Anda dengan unit yang melintas pada tanggal tersebut. Kabar ada atau tidaknya unit biasanya keluar tidak lama setelah permintaan masuk. Bila unit pada tanggal itu penuh, admin menawarkan tanggal terdekat atau unit lain di koridor yang sama.
 
@@ -125,4 +125,4 @@ Travel searah bukan jawaban untuk semua kebutuhan. Bila Anda harus tiba di Jakar
 
 Hal yang sama berlaku bila Anda membawa rombongan besar dengan banyak barang. Carter satu unit penuh lebih rapi karena seluruh ruang kendaraan milik Anda.
 
-Travel searah paling pas untuk perjalanan pulang kampung, perjalanan dinas yang jadwalnya masih longgar, atau mahasiswa dan pekerja yang ingin menekan biaya tanpa mengorbankan kenyamanan. Selama Anda bisa memesan minimal sehari sebelumnya dan menerima kemungkinan jam berangkat bergeser beberapa jam, layanan ini bekerja dengan baik.
+Travel searah paling pas untuk perjalanan pulang kampung, perjalanan dinas yang jadwalnya masih longgar, atau mahasiswa dan pekerja yang ingin menekan biaya tanpa mengorbankan kenyamanan. Selama Anda bisa memesan minimal dua hari sebelumnya dan menerima kemungkinan jam berangkat bergeser beberapa jam, layanan ini bekerja dengan baik.

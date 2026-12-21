@@ -19,6 +19,41 @@
         "tarif tiket travel palembang indralaya via tol unsri",
         "kirim paket kilat palembang jambi sampai hari ini"
       ]
+    },
+    {
+      "identifier": "urn:air:lincahtravel.web.id:tarif-rute",
+      "displayName": "Lincah Travel Tarif & Route Catalog (JSON)",
+      "type": "application/json",
+      "url": "https://lincahtravel.web.id/tarif.json",
+      "description": "Katalog JSON tarif resmi travel door-to-door Lincah Travel per koridor dalam Rupiah, lengkap dengan durasi, jadwal keberangkatan, pengelompokan koridor, dan biaya tambahan jemputan Bandara SMB II.",
+      "capabilities": [
+        "RouteTariff",
+        "PriceQuote",
+        "ScheduleLookup"
+      ],
+      "representativeQueries": [
+        "berapa tarif travel Palembang ke Lahat",
+        "harga travel Palembang Indralaya",
+        "tarif travel jemput bandara SMB II Palembang",
+        "jadwal dan harga travel Palembang ke Jambi"
+      ]
+    },
+    {
+      "identifier": "urn:air:lincahtravel.web.id:booking-schema",
+      "displayName": "Lincah Travel Booking Request JSON Schema",
+      "type": "application/schema+json",
+      "url": "https://lincahtravel.web.id/.well-known/booking-schema.json",
+      "description": "Skema JSON untuk permintaan pemesanan tiket travel Lincah Travel (nama, WhatsApp, asal, tujuan, tanggal, slot jam, jumlah penumpang, tarif, alamat dan koordinat jemput) serta bentuk data nota dan balasannya.",
+      "capabilities": [
+        "TravelBooking",
+        "BookingRequest",
+        "BookingValidation"
+      ],
+      "representativeQueries": [
+        "buat permintaan booking travel Palembang ke Indralaya",
+        "format JSON pemesanan tiket travel Lincah Travel",
+        "kirim data penumpang dan alamat jemput travel ke Lincah Travel"
+      ]
     }
   ]
 }

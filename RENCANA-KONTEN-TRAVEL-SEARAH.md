@@ -21,9 +21,10 @@ travel searah (nebeng unit kirim) koridor Medan sampai Bandung dan sebaliknya.
 6. Status awal selalu `draft: true`. Terbitkan satu per hari lewat `terbit.py`.
 7. Jangan menulis nominal tarif ride sharing. Tarif per permintaan, dikonfirmasi
    admin.
-8. Setiap artikel nebeng wajib menyebut aturan lead time: pemesanan minimal
-   sehari sebelum keberangkatan (tanggal hari ini tidak dilayani). Tulis di
-   badan artikel, bukan hanya mengandalkan keterangan di form.
+8. Setiap artikel nebeng wajib menyebut aturan lead time: pemesanan paling
+   lambat H-2, yaitu dua hari sebelum keberangkatan menurut tanggal WIB
+   (tanggal hari ini dan besok tidak dilayani). Tulis di badan artikel, bukan
+   hanya mengandalkan keterangan di form.
 9. Angka jarak dan jam tempuh per rute (data pemilik, 13 Desember 2026):
    Bekasi 545 km / 9 jam, Bandung 671 km / 10 jam 36 menit, Pekanbaru 729 km /
    19 jam 40 menit, Medan 1.384 km / 34 jam, Dumai 1.007 km / 24 jam, Deli
@@ -59,6 +60,10 @@ Arah balik dan koridor lain, dikerjakan setelah Tahap 1 terindeks:
 - Perbedaan nebeng per kursi, carter searah, dan titip paket pada unit kiriman.
 - Persiapan perjalanan lintas pulau Palembang-Bandung lewat feri Bakauheni-Merak.
 - Titip dokumen dan paket lewat unit kiriman lintas pulau, apa yang perlu dicek.
+
+Sudah ditulis sebagai draf:
+
+- [x] `2026-12-21-bukti-permintaan-travel-searah-lincah-travel.md` — catatan lapangan dua permintaan berjalan (Solok ke Bekasi 3 orang, KM.9 Palembang ke Siborong-borong 4 orang) dan dua permintaan tertunda karena jadwal (Jakarta-Palembang dan Palembang-Jakarta), video tersemat. Status: terbit 2026-12-21 (`draft: false`).
 
 > Catatan kanibalisasi: artikel pendukung di atas tidak boleh menargetkan
 > keyword rute yang sudah punya pilar (mis. "travel searah palembang jakarta").

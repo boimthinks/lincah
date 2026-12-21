@@ -128,8 +128,9 @@ dipakai sebagai perkiraan, bukan janji jadwal.
 ## Catatan penulisan
 
 1. Tidak ada angka tarif. Tarif dikonfirmasi admin.
-2. Setiap artikel wajib menyebut aturan pemesanan minimal sehari sebelum
-   keberangkatan di badan artikel.
+2. Setiap artikel wajib menyebut aturan pemesanan paling lambat H-2 (dua hari
+   sebelum keberangkatan menurut WIB; hari ini dan besok tidak dilayani) di
+   badan artikel.
 3. Tautan ke halaman layanan memakai URL eksplisit
    `/ride-sharing?asal=Palembang&tujuan=<kota>` karena rute lintas pulau belum
    terdaftar di koleksi `rute`.

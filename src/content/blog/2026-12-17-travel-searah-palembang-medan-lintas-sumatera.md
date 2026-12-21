@@ -4,6 +4,7 @@ judul_seo: "Travel Searah Palembang Medan Rute Terjauh Sumatera"
 slug: "travel-searah-palembang-medan-lintas-sumatera"
 description: "Travel searah Palembang Medan menempuh 1.384 kilometer dan sekitar 34 jam. Rute darat terpanjang di Sumatera dengan dua pengemudi bergantian."
 pubDate: "2026-12-20"
+updatedDate: "2026-12-21"
 draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/travel-searah-palembang-medan-lintas-sumatera.webp"
@@ -22,7 +23,7 @@ faq:
   - q: "Apakah ada dua pengemudi?"
     a: "Untuk rute sepanjang ini, unit kiriman umumnya membawa dua pengemudi atau melakukan pergantian di kota tertentu. Tujuannya menjaga keselamatan karena mengemudi 34 jam tanpa jeda panjang tidak aman, baik untuk pengemudi maupun penumpang."
   - q: "Berapa lama sebelumnya saya harus memesan?"
-    a: "Paling cepat sehari sebelum keberangkatan, karena form menolak tanggal hari ini. Untuk rute 34 jam seperti Palembang ke Medan, pesan minimal seminggu sebelumnya. Pilihan unit pada tanggal yang Anda inginkan jauh lebih banyak, dan admin punya waktu untuk mengatur titik jemput."
+    a: "Paling lambat H-2 atau dua hari sebelum keberangkatan menurut WIB, karena form menolak tanggal hari ini dan besok. Untuk rute 34 jam seperti Palembang ke Medan, pesan minimal seminggu sebelumnya. Pilihan unit pada tanggal yang Anda inginkan jauh lebih banyak, dan admin punya waktu untuk mengatur titik jemput."
   - q: "Apakah lebih baik naik pesawat saja?"
     a: "Kalau Anda hanya membawa koper dan tidak keberatan dengan biaya tiket, pesawat jelas lebih efisien. Travel searah masuk akal untuk Anda yang membawa barang banyak, membawa keluarga, atau memang ingin menghemat biaya dengan mengorbankan waktu. Keduanya pilihan sah dengan konsekuensi berbeda."
   - q: "Apakah perjalanan 34 jam aman untuk penumpang lanjut usia?"
@@ -79,7 +80,7 @@ Titik yang jauh dari jalur utama tetap bisa dilayani, tetapi admin akan menghitu
 
 ## Berapa lama sebelum berangkat sebaiknya memesan
 
-Nebeng tidak bisa dipesan untuk hari ini. Unit dan tarifnya perlu dicocokkan admin lebih dulu, jadi tanggal paling cepat yang bisa dipilih di form adalah besok. Jeda itu dipakai admin untuk menghubungi pemilik unit dan memastikan masih ada bangku kosong.
+Nebeng tidak bisa dipesan untuk hari ini atau besok. Unit dan tarifnya perlu dicocokkan admin lebih dulu, jadi tanggal paling cepat yang bisa dipilih di form adalah dua hari setelah hari ini (H-2) menurut WIB. Jeda dua hari itu dipakai admin untuk menghubungi pemilik unit dan memastikan masih ada bangku kosong.
 
 Untuk rute 34 jam seperti Palembang ke Medan, memesan minimal seminggu sebelumnya sangat dianjurkan. Unit yang melintas ke arah Sumatera Utara tidak sebanyak unit ke Jawa, jadi pilihan pada tanggal tertentu bisa sangat terbatas.
 
@@ -87,7 +88,7 @@ Kalau kepindahan Anda mendadak, tetap kirim permintaan. Admin akan menawarkan ta
 
 ## Cara memesan unit travel searah
 
-Pertama, isi form travel searah dengan kota asal, kota tujuan, jenis layanan, tanggal, dan jumlah penumpang. Tanggal paling cepat adalah besok. Form merangkum semuanya menjadi satu pesan WhatsApp yang langsung terkirim ke admin.
+Pertama, isi form travel searah dengan kota asal, kota tujuan, jenis layanan, tanggal, dan jumlah penumpang. Tanggal paling cepat adalah dua hari setelah hari ini (H-2) menurut WIB. Form merangkum semuanya menjadi satu pesan WhatsApp yang langsung terkirim ke admin.
 
 Kedua, admin mencocokkan permintaan Anda dengan unit yang melintas pada tanggal tersebut. Kabar ada atau tidaknya unit biasanya keluar tidak lama setelah permintaan masuk. Bila unit pada tanggal itu penuh, admin menawarkan tanggal terdekat atau unit lain di koridor yang sama.
 

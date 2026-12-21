@@ -4,6 +4,7 @@ judul_seo: "Travel Searah Palembang Bandung Lewat Cipularang Hemat"
 slug: "travel-searah-palembang-bandung-cipularang"
 description: "Travel searah Palembang Bandung lewat tol Trans Jawa dan Cipularang. Jarak 671 kilometer, sekitar 10 jam 36 menit, turun langsung di Bandung."
 pubDate: "2026-12-16"
+updatedDate: "2026-12-21"
 draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/travel-searah-palembang-bandung-cipularang.webp"
@@ -22,7 +23,7 @@ faq:
   - q: "Di mana saja bisa turun di Bandung?"
     a: "Titik turun yang sering dipakai adalah Pasteur, Baros, Buah Batu, Cibiru, dan Antapani. Untuk tujuan seperti Lembang, Dago, atau Ciumbuleuit, sampaikan alamat lengkap sejak awal karena letaknya di luar jalur tol dan admin akan menghitung ulang tarif sesuai tambahan jarak."
   - q: "Berapa lama sebelumnya saya harus memesan?"
-    a: "Paling cepat sehari sebelum keberangkatan, karena tanggal hari ini tidak bisa dipilih di form. Unit dan tarifnya perlu dicocokkan admin lebih dulu. Untuk rute sejauh Palembang ke Bandung, memesan seminggu sebelumnya memberi pilihan unit yang jauh lebih banyak, terutama saat libur sekolah dan akhir pekan panjang."
+    a: "Paling lambat H-2 atau dua hari sebelum keberangkatan menurut WIB, karena tanggal hari ini dan besok tidak bisa dipilih di form. Unit dan tarifnya perlu dicocokkan admin lebih dulu. Untuk rute sejauh Palembang ke Bandung, memesan seminggu sebelumnya memberi pilihan unit yang jauh lebih banyak, terutama saat libur sekolah dan akhir pekan panjang."
   - q: "Bisa bawa barang bawaan mahasiswa seperti koper besar?"
     a: "Koper besar dan barang pribadi masih muat selama tidak melebihi satu bangku penumpang. Kalau Anda pindahan penuh dengan beberapa kardus, hitung dulu total volumenya. Muatan sebesar itu lebih rapi dihitung sebagai carter unit karena memakan ruang bagasi penumpang lain."
   - q: "Apakah bisa titip paket ke Bandung tanpa ikut berangkat?"
@@ -41,7 +42,7 @@ Travel reguler Sumsel berangkat karena ada penumpang yang harus diantar. Unitnya
 
 Travel searah memakai logika berbeda. Unit sudah berangkat karena ada barang yang harus tiba di Jawa Barat. Bangku yang kosong diisi penumpang yang mau ikut searah, dan biaya perjalanan yang sudah berjalan dibagi.
 
-Konsekuensinya, Anda tidak sepenuhnya menentukan jam berangkat. Anda mengajukan tanggal, admin mencocokkannya dengan unit yang melintas, lalu jam dan titik jemput disepakati. Permintaan juga tidak bisa untuk hari ini, paling cepat besok.
+Konsekuensinya, Anda tidak sepenuhnya menentukan jam berangkat. Anda mengajukan tanggal, admin mencocokkannya dengan unit yang melintas, lalu jam dan titik jemput disepakati. Permintaan juga tidak bisa untuk hari ini atau besok, paling lambat H-2 sebelum keberangkatan.
 
 ## Jalur dari Palembang sampai Bandung
 
@@ -71,7 +72,7 @@ Sampaikan alamat lengkap sejak awal. Menentukan titik turun saat kendaraan sudah
 
 ## Berapa lama sebelum berangkat sebaiknya memesan
 
-Nebeng tidak bisa dipesan untuk hari ini. Tanggal paling cepat yang bisa dipilih di form adalah besok, dan jeda itu dipakai admin untuk menghubungi pemilik unit serta memastikan masih ada bangku kosong.
+Nebeng tidak bisa dipesan untuk hari ini atau besok. Tanggal paling cepat yang bisa dipilih di form adalah dua hari setelah hari ini (H-2) menurut WIB, dan jeda dua hari itu dipakai admin untuk menghubungi pemilik unit serta memastikan masih ada bangku kosong.
 
 Untuk rute Palembang ke Bandung, memesan seminggu sebelumnya jauh lebih tenang. Pilihan unit lebih banyak, dan Anda punya ruang untuk memilih jam berangkat yang tidak memaksa tiba terlalu dini.
 
@@ -79,7 +80,7 @@ Kalau kepindahan Anda mendadak, tetap kirim permintaan. Admin akan menawarkan ta
 
 ## Cara memesan unit travel searah
 
-Pertama, isi form travel searah dengan kota asal, kota tujuan, jenis layanan, tanggal, dan jumlah penumpang. Tanggal paling cepat adalah besok. Form merangkum semuanya menjadi satu pesan WhatsApp yang langsung terkirim ke admin.
+Pertama, isi form travel searah dengan kota asal, kota tujuan, jenis layanan, tanggal, dan jumlah penumpang. Tanggal paling cepat adalah dua hari setelah hari ini (H-2) menurut WIB. Form merangkum semuanya menjadi satu pesan WhatsApp yang langsung terkirim ke admin.
 
 Kedua, admin mencocokkan permintaan Anda dengan unit yang melintas pada tanggal tersebut. Kabar ada atau tidaknya unit biasanya keluar tidak lama setelah permintaan masuk. Bila unit pada tanggal itu penuh, admin menawarkan tanggal terdekat atau unit lain di koridor yang sama.
 

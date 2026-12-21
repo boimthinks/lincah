@@ -72,15 +72,20 @@ tarif lebih hemat daripada carter penuh searah.
 - **Tarif:** tidak ada angka yang dipatok di halaman. Tarif per permintaan,
   dikonfirmasi admin setelah unit pada koridor tersebut ditemukan. Jangan
   mengarang nominal tarif ride sharing di halaman, artikel, atau llms.
-- **Jadwal dan lead time pemesanan:** tanggal keberangkatan paling cepat H+1
-  (besok). Form memakai atribut `min` tanggal besok dan memvalidasi ulang saat
-  submit, jadi pemesanan untuk hari yang sama tidak bisa dikirim. Jam berangkat
-  masih bisa bergeser beberapa jam mengikuti pergerakan unit, dan pergeseran
-  itu dikabari admin. Tidak ada pilihan tanggal fleksibel di form.
-  Aturan komunikasi: setiap artikel nebeng wajib menyebut aturan minimal
-  sehari sebelum keberangkatan ini secara eksplisit di badan artikel, bukan
-  hanya di form. Alasan yang ditulis ke pembaca: unit dan tarif perlu
-  dicocokkan admin lebih dulu. Jangan menyebut alasan teknis internal.
+- **Jadwal dan lead time pemesanan:** tanggal keberangkatan paling cepat H-2,
+  yaitu dua hari setelah tanggal pemesanan menurut WIB (tanggal hari ini + 2
+  hari). Form memakai atribut `min` tanggal H-2 WIB yang dihitung saat halaman
+  dibuka pengunjung (bukan saat build) dan memvalidasi ulang saat submit, jadi
+  pemesanan untuk hari ini dan besok (H-1) tidak bisa dikirim. Jeda dua hari
+  dipakai admin untuk mencari unit kiriman yang sedang berangkat dan
+  mencocokkan jadwalnya. Jam berangkat masih bisa bergeser beberapa jam
+  mengikuti pergerakan unit, dan pergeseran itu dikabari admin. Tidak ada
+  pilihan tanggal fleksibel di form.
+  Aturan komunikasi: setiap artikel nebeng wajib menyebut aturan minimal dua
+  hari sebelum keberangkatan (H-2) ini secara eksplisit di badan artikel,
+  bukan hanya di form. Alasan yang ditulis ke pembaca: unit dan tarif perlu
+  dicocokkan admin lebih dulu, dan dibutuhkan waktu agar menemukan unit yang
+  jadwalnya cocok. Jangan menyebut alasan teknis internal.
 - **Armada:** unit kiriman yang aktif melintas, umumnya MPV 6-7 penumpang,
   kondisi prima karena dipakai perjalanan jarak jauh. Untuk rombongan lebih
   dari 7 orang, admin mencarikan unit besar (Hiace) pada koridor sama.

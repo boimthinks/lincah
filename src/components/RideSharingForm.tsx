@@ -33,30 +33,38 @@ const LABEL_LAYANAN: Record<JenisLayanan, string> = {
   paket: 'Titip Paket Kilat / Dokumen',
 };
 
+/** Selisih WIB (UTC+7) terhadap UTC. */
+const OFFSET_WIB_MS = 7 * 60 * 60 * 1000;
+
 /**
- * Tanggal lokal dalam bentuk YYYY-MM-DD.
+ * Tanggal di zona WIB (UTC+7) dalam bentuk YYYY-MM-DD, digeser `selisihHari`.
  *
- * Jangan memakai `toISOString()` karena itu waktu UTC: pada dini hari WIB
- * tanggalnya bisa mundur sehari, sehingga "besok" yang dihitung jadi hari ini.
+ * Patokan "hari ini" harus tanggal Indonesia, bukan tanggal lokal perangkat
+ * pengunjung atau UTC. Waktu sekarang digeser ke UTC+7 lalu komponen UTC-nya
+ * dibaca, sehingga hasilnya sama dengan tanggal WIB di perangkat mana pun.
  */
-function tanggalLokal(d: Date): string {
-  const y = d.getFullYear();
-  const m = String(d.getMonth() + 1).padStart(2, '0');
-  const t = String(d.getDate()).padStart(2, '0');
-  return `${y}-${m}-${t}`;
+function tanggalIndonesia(selisihHari = 0): string {
+  const sekarangWib = new Date(Date.now() + OFFSET_WIB_MS);
+  const d = new Date(
+    Date.UTC(
+      sekarangWib.getUTCFullYear(),
+      sekarangWib.getUTCMonth(),
+      sekarangWib.getUTCDate() + selisihHari
+    )
+  );
+  return d.toISOString().slice(0, 10);
 }
 
 /**
- * Tanggal keberangkatan terdekat yang boleh dipilih, yaitu besok.
+ * Tanggal keberangkatan terdekat yang boleh dipilih, yaitu dua hari setelah
+ * tanggal hari ini menurut WIB (H-2).
  *
  * Aturan layanan nebeng: unit kiriman butuh waktu untuk dicocokkan admin, jadi
- * pemesanan hari ini tidak dilayani. Batas atas sengaja tidak dipasang karena
- * unit bisa dicarikan untuk tanggal jauh ke depan.
+ * pemesanan hari ini dan besok (H-1) tidak dilayani. Batas atas sengaja tidak
+ * dipasang karena unit bisa dicarikan untuk tanggal jauh ke depan.
  */
 function tanggalTerdekat(): string {
-  const d = new Date();
-  d.setDate(d.getDate() + 1);
-  return tanggalLokal(d);
+  return tanggalIndonesia(2);
 }
 
 /**
@@ -279,15 +287,23 @@ export default function RideSharingForm() {
   const [layanan, setLayanan] = useState<JenisLayanan>('kursi');
   const [pax, setPax] = useState(1);
   const [keteranganPaket, setKeteranganPaket] = useState('');
-  const [tanggal, setTanggal] = useState(tanggalTerdekat());
+  const [tanggal, setTanggal] = useState<string>(() => tanggalTerdekat());
   const [nama, setNama] = useState('');
   const [whatsapp, setWhatsapp] = useState('');
   const [pesanError, setPesanError] = useState('');
   const [sukses, setSukses] = useState(false);
 
-  // Batas tanggal terdekat dihitung sekali saat komponen dimuat. Nilainya
-  // dipakai untuk atribut `min` dan juga untuk validasi saat submit.
-  const tanggalMin = useMemo(tanggalTerdekat, []);
+  // Batas tanggal terdekat dihitung di sisi pengunjung saat halaman dibuka,
+  // bukan saat build. Halaman statis bisa berumur beberapa hari, jadi tanggal
+  // minimum harus mengikuti tanggal WIB saat ini. Nilainya dipakai untuk
+  // atribut `min` dan divalidasi ulang saat submit.
+  const [tanggalMin, setTanggalMin] = useState<string>(() => tanggalTerdekat());
+
+  useEffect(() => {
+    const minTerkini = tanggalTerdekat();
+    setTanggalMin(minTerkini);
+    setTanggal((sebelumnya) => (sebelumnya < minTerkini ? minTerkini : sebelumnya));
+  }, []);
 
   // Rujukan ke input asal dan tujuan, dipakai untuk menunjukkan kolom mana yang
   // bertabrakan ketika asal dan tujuan diisi kota yang sama.
@@ -379,9 +395,11 @@ export default function RideSharingForm() {
       setPesanError('Tanggal keberangkatan wajib diisi.');
       return;
     }
-    if (tanggal < tanggalMin) {
+    const minTerkini = tanggalTerdekat();
+    setTanggalMin(minTerkini);
+    if (tanggal < minTerkini) {
       setPesanError(
-        `Keberangkatan nebeng paling cepat ${formatTanggal(tanggalMin)}. Unit kiriman perlu waktu untuk dicocokkan admin.`
+        `Keberangkatan nebeng paling cepat ${formatTanggal(minTerkini)} (H-2, dua hari setelah hari ini WIB). Unit kiriman perlu waktu untuk dicocokkan admin.`
       );
       return;
     }
@@ -458,7 +476,7 @@ Mohon info ketersediaan unit, tarif, dan titik jemput yang memungkinkan. Terima 
           <form
             onSubmit={handleSubmit}
             toolname="mintaNebengTravelLincah"
-            tooldescription="Minta nebeng atau sewa unit Lincah Travel: isi asal, tujuan, jumlah penumpang, tanggal, nama, dan nomor WhatsApp agar admin mengonfirmasi unit dan tarif via WhatsApp."
+            tooldescription="Minta nebeng atau sewa unit Lincah Travel: pilih asal, tujuan, jumlah penumpang, dan tanggal keberangkatan paling cepat H-2 (dua hari setelah hari ini menurut WIB); isi nama dan nomor WhatsApp agar admin mengonfirmasi unit dan tarif via WhatsApp."
             className="p-6 sm:p-9 lg:col-span-8 space-y-6"
           >
             {pesanError && (
@@ -596,9 +614,9 @@ Mohon info ketersediaan unit, tarif, dan titik jemput yang memungkinkan. Terima 
                   className="w-full bg-slate-50 border border-slate-300 px-3 py-3 text-sm font-semibold text-slate-900 focus:bg-white focus:outline-none focus:border-blue-700"
                 />
                 <p className="text-[10px] text-slate-500 mt-1.5 leading-relaxed">
-                  Paling cepat besok, {formatTanggal(tanggalMin)}. Pemesanan untuk
-                  hari ini tidak dilayani karena unit perlu dicocokkan admin lebih
-                  dulu.
+                  Paling cepat dua hari setelah hari ini menurut WIB (H-2),{' '}
+                  {formatTanggal(tanggalMin)}. Tanggal hari ini dan besok tidak
+                  dilayani karena unit perlu dicocokkan admin lebih dulu.
                 </p>
               </div>
             </div>

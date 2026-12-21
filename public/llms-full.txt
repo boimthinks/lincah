@@ -176,7 +176,7 @@ Palembang.
 - Tiga kategori: penumpang perorangan (nebeng per kursi), carter satu unit private drop-off searah, dan titip paket kilat/dokumen.
 - Titik jemput dan antar bisa di kota atau kabupaten mana pun sepanjang jalur dilintasi unit, tidak harus dari titik ujung ke titik ujung.
 - Tarif per permintaan, lebih hemat dari carter penuh searah karena dibagi antar penumpang unit yang sama. Tarif final dikonfirmasi admin setelah unit pada koridor dimaksud ditemukan.
-- Tanggal keberangkatan paling cepat H+1 (besok). Pemesanan untuk hari yang sama tidak dilayani karena unit dan tarif perlu dicocokkan admin lebih dulu. Tidak ada opsi tanggal fleksibel; jam berangkat bisa bergeser beberapa jam mengikuti pergerakan unit dan dikabari admin lewat WhatsApp.
+- Tanggal keberangkatan paling cepat H-2 (dua hari setelah tanggal pemesanan menurut WIB; hari ini dan besok tidak dilayani). Jeda dua hari dipakai admin untuk mencari unit kiriman yang sedang berangkat dan mencocokkan jadwal beserta tarif. Tidak ada opsi tanggal fleksibel; jam berangkat bisa bergeser beberapa jam mengikuti pergerakan unit dan dikabari admin lewat WhatsApp.
 - Form permintaan: /ride-sharing?asal=[KotaAsal]&tujuan=[KotaTujuan] (parameter opsional &layanan=carter|paket|kursi).
 
 ---
@@ -255,3 +255,19 @@ Halo Lincah Travel, saya ingin memesan tiket:
 - Alamat Lengkap Tujuan:
 - Catatan Bagasi:
 ```
+
+## 8. Integrasi Agen: ARD, Tarif JSON, dan Skema Booking
+
+- **ARD (Agentic Resource Discovery)**: https://lincahtravel.web.id/.well-known/ard.json
+- **Salinan katalog AI**: https://lincahtravel.web.id/.well-known/ai-catalog.json
+- **Katalog tarif JSON**: https://lincahtravel.web.id/tarif.json
+- **Skema JSON booking**: https://lincahtravel.web.id/.well-known/booking-schema.json (JSON Schema draft 2020-12)
+
+`/tarif.json` dibangun dari sumber tunggal tarif situs setiap kali build. Isinya:
+- `bandaraTambahan`: biaya tambahan penjemputan Bandara SMB II Palembang dalam Rupiah.
+- `grup`: delapan kelompok koridor.
+- `koridor`: 42 koridor yang masing-masing memuat `nama`, `label`, `labelFull`, `harga` (Rupiah), `durasi`, `jadwal`, `jadwalTampil`, `jadwalFull`, `grup`, dan `berkas` (nama berkas rute arah maju dan balik).
+
+Skema booking memuat kontrak permintaan pemesanan serta definisi `$defs.BookingRecord` dan `$defs.BookingResponse`. Field permintaan: `nama`, `whatsapp` (diawali `62`), `dari`, `tujuan`, `tanggal_berangkat` (format `YYYY-MM-DD`), `jam_berangkat` (`Pagi`, `Siang`, `Sore`, `Malam`), `jumlah_penumpang` (1 sampai 10), `tarif` (total Rupiah = harga rute dikali jumlah penumpang), `jemput`, dan `koordinat_jemput` (format `lintang, bujur`).
+
+**Batasan penting**: lincahtravel.web.id adalah situs statis tanpa endpoint JSON-RPC A2A, tanpa agent card, dan tanpa API booking publik. Skema booking adalah kontrak data untuk alur formulir booking, bukan endpoint yang dapat dipanggil langsung. Pemesanan dilakukan melalui halaman https://lincahtravel.web.id/booking atau WhatsApp admin 6281369231893, lalu admin mengonfirmasi ketersediaan unit, titik jemput, dan tarif akhir.

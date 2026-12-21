@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lincahtravel.web.id/.well-known/booking-schema.json",
+  "title": "Lincah Travel Booking Request",
+  "description": "Kontrak data permintaan pemesanan tiket travel door-to-door Lincah Travel. Field permintaan mengikuti isian formulir di https://lincahtravel.web.id/booking. Situs bersifat statis: tidak ada endpoint JSON-RPC A2A atau REST booking publik; agen memakai skema ini untuk menyusun data yang perlu dikumpulkan lalu mengarahkan pemesanan ke formulir /booking atau WhatsApp admin 6281369231893. Nomor nota dan status dibuat sistem saat permintaan disimpan.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "nama",
+    "whatsapp",
+    "dari",
+    "tujuan",
+    "tanggal_berangkat",
+    "jam_berangkat",
+    "jumlah_penumpang",
+    "tarif",
+    "jemput",
+    "koordinat_jemput"
+  ],
+  "properties": {
+    "nama": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Nama lengkap atau nama panggilan penumpang yang memesan."
+    },
+    "whatsapp": {
+      "type": "string",
+      "pattern": "^62[0-9]{8,13}$",
+      "description": "Nomor WhatsApp aktif format internasional tanpa tanda plus, diawali 62. Contoh: 6281234567890."
+    },
+    "dari": {
+      "type": "string",
+      "minLength": 1,
+      "default": "Palembang",
+      "description": "Kota asal keberangkatan."
+    },
+    "tujuan": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Kota tujuan yang tersedia pada katalog rute dan tarif di https://lincahtravel.web.id/tarif.json."
+    },
+    "tanggal_berangkat": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal keberangkatan format YYYY-MM-DD."
+    },
+    "jam_berangkat": {
+      "type": "string",
+      "enum": ["Pagi", "Siang", "Sore", "Malam"],
+      "default": "Pagi",
+      "description": "Slot waktu keberangkatan yang dipilih pada formulir booking. Jadwal jam detail per koridor ada di https://lincahtravel.web.id/tarif.json."
+    },
+    "jumlah_penumpang": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10,
+      "default": 1,
+      "description": "Jumlah penumpang dalam satu pemesanan."
+    },
+    "tarif": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Total tarif dalam Rupiah untuk pemesanan ini: harga koridor di /tarif.json dikali jumlah_penumpang. Konfirmasi akhir tetap dari admin."
+    },
+    "jemput": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Alamat atau patokan lokasi penjemputan lengkap di kota asal."
+    },
+    "koordinat_jemput": {
+      "type": "string",
+      "pattern": "^\\s*-?\\d{1,2}\\.\\d{1,8},\\s*-?\\d{1,3}\\.\\d{1,8}\\s*$",
+      "description": "Koordinat lokasi jemput dalam format lintang, bujur. Contoh: -2.990800, 104.756700."
+    }
+  },
+  "$defs": {
+    "BookingRecord": {
+      "title": "Lincah Travel Booking Record",
+      "description": "Bentuk baris tabel notas yang dibuat lewat formulir booking dan dipakai halaman validasi nota. Nota lama yang dibuat manual dari admin bisa belum memiliki jemput dan koordinat_jemput.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "no_nota",
+        "nama",
+        "whatsapp",
+        "dari",
+        "tujuan",
+        "tanggal_berangkat",
+        "jam_berangkat",
+        "tarif",
+        "jemput",
+        "jumlah_penumpang",
+        "status_booking",
+        "status_pembayaran",
+        "koordinat_jemput"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "ID baris di basis data, dibuat otomatis."
+        },
+        "no_nota": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9-]{4,24}$",
+          "description": "Nomor referensi nota unik. Formulir web memakai 6 digit terakhir timestamp; admin memakai format YYYYMMDD-NNN."
+        },
+        "nama": { "type": "string", "minLength": 1 },
+        "whatsapp": { "type": "string", "pattern": "^62[0-9]{8,13}$" },
+        "dari": { "type": "string", "minLength": 1 },
+        "tujuan": { "type": "string", "minLength": 1 },
+        "tanggal_berangkat": { "type": "string", "format": "date" },
+        "jam_berangkat": { "type": "string", "enum": ["Pagi", "Siang", "Sore", "Malam"] },
+        "tarif": { "type": "integer", "minimum": 0 },
+        "jemput": { "type": "string", "minLength": 1 },
+        "jumlah_penumpang": { "type": "integer", "minimum": 1, "maximum": 10 },
+        "status_booking": {
+          "type": "string",
+          "default": "pending",
+          "description": "Status pemesanan. Formulir booking menyimpan nilai awal pending."
+        },
+        "status_pembayaran": {
+          "type": "string",
+          "enum": ["belum_bayar", "lunas"],
+          "default": "belum_bayar",
+          "description": "Status pembayaran pemesanan."
+        },
+        "koordinat_jemput": { "type": "string" },
+        "no_kursi": { "type": ["string", "null"], "description": "Nomor kursi, diisi manual dari admin bila ada." },
+        "fee": { "type": ["integer", "null"] },
+        "vendor_id": { "type": ["string", "null"], "format": "uuid" },
+        "created_at": { "type": "string", "format": "date-time" },
+        "updated_at": { "type": "string", "format": "date-time" }
+      }
+    },
+    "BookingResponse": {
+      "title": "Lincah Travel Booking Response",
+      "description": "Ringkasan data yang bisa ditampilkan setelah permintaan pemesanan disimpan. Bukan endpoint publik; status dan ketersediaan akhir dikonfirmasi admin.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["no_nota", "status_booking", "status_pembayaran", "tarif"],
+      "properties": {
+        "no_nota": { "type": "string" },
+        "status_booking": { "type": "string", "default": "pending" },
+        "status_pembayaran": { "type": "string", "enum": ["belum_bayar", "lunas"] },
+        "tarif": { "type": "integer", "minimum": 0 },
+        "validasi_url": {
+          "type": "string",
+          "format": "uri",
+          "description": "URL halaman validasi nota, misalnya https://lincahtravel.web.id/validasi?id=<no_nota>."
+        }
+      }
+    }
+  },
+  "examples": [
+    {
+      "nama": "Contoh Penumpang",
+      "whatsapp": "6281234567890",
+      "dari": "Palembang",
+      "tujuan": "Indralaya",
+      "tanggal_berangkat": "2026-12-31",
+      "jam_berangkat": "Pagi",
+      "jumlah_penumpang": 1,
+      "tarif": 80000,
+      "jemput": "Jl. Contoh No. 1, Palembang",
+      "koordinat_jemput": "-2.990800, 104.756700"
+    }
+  ]
+}

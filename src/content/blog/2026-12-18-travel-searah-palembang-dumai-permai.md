@@ -22,7 +22,7 @@ faq:
   - q: "Apakah bisa turun di Duri atau Kandis, tidak sampai Dumai?"
     a: "Bisa, selama titiknya berada di jalur yang dilintasi unit. Kandis dan Duri sering dipakai penumpang yang bekerja di blok migas karena letaknya di sepanjang tol Permai. Sebutkan titik turun sejak awal supaya tarif dihitung sesuai jarak sebenarnya."
   - q: "Berapa lama sebelumnya saya harus memesan nebeng?"
-    a: "Paling cepat sehari sebelum keberangkatan, karena form menolak tanggal hari ini. Unit dan tarif perlu dicocokkan admin lebih dulu. Untuk rute 24 jam seperti ini, pesan minimal tiga sampai lima hari sebelumnya agar admin punya cukup pilihan unit yang memang melintas ke arah Dumai."
+    a: "Paling lambat H-2 atau dua hari sebelum keberangkatan menurut WIB, karena form menolak tanggal hari ini dan besok. Unit dan tarif perlu dicocokkan admin lebih dulu. Untuk rute 24 jam seperti ini, pesan minimal tiga sampai lima hari sebelumnya agar admin punya cukup pilihan unit yang memang melintas ke arah Dumai."
   - q: "Apakah perjalanan melewati medan yang sulit?"
     a: "Sebagian besar jalurnya berupa jalan lintas dan tol, jadi tidak ada medan offroad. Tantangan utamanya adalah kepadatan truk pengangkut sawit di beberapa ruas dan pasar tumpah di kota kecil yang dilewati. Pengemudi yang rutin melintas sudah tahu titik mana yang perlu kehati-hatian."
   - q: "Bisa titip paket ke Dumai tanpa ikut berangkat?"
@@ -81,7 +81,7 @@ Sampaikan alamat lengkap sejak awal, bukan saat kendaraan sudah di tol Permai. M
 
 ## Berapa lama sebelum berangkat sebaiknya memesan
 
-Nebeng tidak bisa dipesan untuk hari ini. Unit dan tarifnya perlu dicocokkan admin lebih dulu, jadi tanggal paling cepat yang bisa dipilih di form adalah besok. Jeda itu dipakai admin untuk menghubungi pemilik unit dan memastikan masih ada bangku kosong.
+Nebeng tidak bisa dipesan untuk hari ini atau besok. Unit dan tarifnya perlu dicocokkan admin lebih dulu, jadi tanggal paling cepat yang bisa dipilih di form adalah dua hari setelah hari ini (H-2) menurut WIB. Jeda dua hari itu dipakai admin untuk menghubungi pemilik unit dan memastikan masih ada bangku kosong.
 
 Untuk rute 24 jam seperti Palembang ke Dumai, memesan minimal tiga sampai lima hari sebelumnya sangat dianjurkan. Pilihan unit lebih banyak, dan Anda punya waktu mengatur urusan di kota asal sebelum berangkat.
 
@@ -89,7 +89,7 @@ Kalau kepindahan Anda mendadak, tetap kirim permintaan. Admin akan menawarkan ta
 
 ## Cara memesan unit travel searah
 
-Pertama, isi form travel searah dengan kota asal, kota tujuan, jenis layanan, tanggal, dan jumlah penumpang. Tanggal paling cepat adalah besok. Form merangkum semuanya menjadi satu pesan WhatsApp yang langsung terkirim ke admin.
+Pertama, isi form travel searah dengan kota asal, kota tujuan, jenis layanan, tanggal, dan jumlah penumpang. Tanggal paling cepat adalah dua hari setelah hari ini (H-2) menurut WIB. Form merangkum semuanya menjadi satu pesan WhatsApp yang langsung terkirim ke admin.
 
 Kedua, admin mencocokkan permintaan Anda dengan unit yang melintas pada tanggal tersebut. Kabar ada atau tidaknya unit biasanya keluar tidak lama setelah permintaan masuk. Bila unit pada tanggal itu penuh, admin menawarkan tanggal terdekat atau unit lain di koridor yang sama.
 
@@ -117,4 +117,4 @@ Kalau Anda harus tiba di Dumai pada jam tertentu untuk serah terima jabatan atau
 
 Hal yang sama berlaku bila Anda membawa keluarga besar dengan anak kecil atau orang tua. Carter satu unit penuh lebih nyaman karena Anda bisa mengatur ritme berhenti sendiri.
 
-Travel searah paling pas untuk pekerja yang pindah tugas seorang diri, pasangan muda, atau siapa pun yang jadwalnya longgar dan ingin menekan biaya. Selama Anda bisa memesan minimal sehari sebelumnya dan menerima kemungkinan jam berangkat bergeser beberapa jam, layanan ini bekerja baik.
+Travel searah paling pas untuk pekerja yang pindah tugas seorang diri, pasangan muda, atau siapa pun yang jadwalnya longgar dan ingin menekan biaya. Selama Anda bisa memesan minimal dua hari sebelumnya dan menerima kemungkinan jam berangkat bergeser beberapa jam, layanan ini bekerja baik.

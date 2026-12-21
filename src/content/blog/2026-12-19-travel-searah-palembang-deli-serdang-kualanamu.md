@@ -22,7 +22,7 @@ faq:
   - q: "Apakah aman dipakai untuk mengejar penerbangan?"
     a: "Untuk penerbangan pagi, tidak disarankan. Perjalanan 35 jam punya terlalu banyak variabel, dan keterlambatan beberapa jam saja bisa membuat Anda kehilangan pesawat. Kalau tetap ingin memakai layanan ini, berangkatlah jauh lebih awal dan siapkan satu hari cadangan di sekitar Kualanamu."
   - q: "Berapa lama sebelumnya saya harus memesan?"
-    a: "Paling cepat sehari sebelum keberangkatan, karena form menolak tanggal hari ini. Untuk rute 35 jam seperti Palembang ke Deli Serdang, pesan minimal seminggu sebelumnya. Unit yang melintas ke Sumatera Utara tidak sebanyak unit ke Jawa, jadi pilihan tanggalnya terbatas."
+    a: "Paling lambat H-2 atau dua hari sebelum keberangkatan menurut WIB, karena form menolak tanggal hari ini dan besok. Untuk rute 35 jam seperti Palembang ke Deli Serdang, pesan minimal seminggu sebelumnya. Unit yang melintas ke Sumatera Utara tidak sebanyak unit ke Jawa, jadi pilihan tanggalnya terbatas."
   - q: "Bisa turun di Lubuk Pakam atau Tebing Tinggi saja?"
     a: "Bisa, selama titiknya berada di jalur yang dilintasi unit. Tebing Tinggi, Lubuk Pakam, dan Perbaungan sering dipakai penumpang yang tujuannya bukan kota Medan. Sebutkan titik turun sejak awal supaya tarif dihitung sesuai jarak sebenarnya."
   - q: "Apakah bisa membawa barang banyak untuk pindahan?"
@@ -79,7 +79,7 @@ Kalau Anda butuh berhenti tambahan, sampaikan kepada pengemudi. Untuk kebutuhan 
 
 ## Berapa lama sebelum berangkat sebaiknya memesan
 
-Nebeng tidak bisa dipesan untuk hari ini. Unit dan tarifnya perlu dicocokkan admin lebih dulu, jadi tanggal paling cepat yang bisa dipilih di form adalah besok. Jeda itu dipakai admin untuk menghubungi pemilik unit dan memastikan masih ada bangku kosong.
+Nebeng tidak bisa dipesan untuk hari ini atau besok. Unit dan tarifnya perlu dicocokkan admin lebih dulu, jadi tanggal paling cepat yang bisa dipilih di form adalah dua hari setelah hari ini (H-2) menurut WIB. Jeda dua hari itu dipakai admin untuk menghubungi pemilik unit dan memastikan masih ada bangku kosong.
 
 Untuk rute 35 jam seperti Palembang ke Deli Serdang, memesan minimal seminggu sebelumnya sangat dianjurkan. Unit yang melintas ke Sumatera Utara tidak sebanyak unit ke Jawa, jadi pilihan pada tanggal tertentu bisa sangat terbatas.
 
@@ -87,7 +87,7 @@ Kalau kepindahan Anda mendadak, tetap kirim permintaan. Admin akan menawarkan ta
 
 ## Cara memesan unit travel searah
 
-Pertama, isi form travel searah dengan kota asal, kota tujuan, jenis layanan, tanggal, dan jumlah penumpang. Tanggal paling cepat adalah besok. Form merangkum semuanya menjadi satu pesan WhatsApp yang langsung terkirim ke admin.
+Pertama, isi form travel searah dengan kota asal, kota tujuan, jenis layanan, tanggal, dan jumlah penumpang. Tanggal paling cepat adalah dua hari setelah hari ini (H-2) menurut WIB. Form merangkum semuanya menjadi satu pesan WhatsApp yang langsung terkirim ke admin.
 
 Kedua, admin mencocokkan permintaan Anda dengan unit yang melintas pada tanggal tersebut. Kabar ada atau tidaknya unit biasanya keluar tidak lama setelah permintaan masuk. Bila unit pada tanggal itu penuh, admin menawarkan tanggal terdekat atau unit lain di koridor yang sama.
 

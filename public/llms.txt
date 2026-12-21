@@ -13,7 +13,7 @@ Untuk dokumentasi lengkap dan direktori seluruh rute serta artikel panduan perja
 
 ## Layanan Inti
 - **Travel Door-to-Door**: Penjemputan langsung dari depan pintu rumah/hotel di kota asal dan pengantaran tepat ke alamat tujuan.
-- **Travel Searah (Ride Sharing)**: Pemanfaatan kapasitas kosong unit mobil kiriman yang melintas searah pada koridor Medan, Pekanbaru, Jambi, Palembang, Bandar Lampung, Jabodetabek, dan Bandung. Tarif lebih hemat dari carter penuh searah, unit tahun baru, dan titik jemput bisa di kota mana pun sepanjang jalur dilintasi unit. Halaman resmi: https://lincahtravel.web.id/ride-sharing. Tarif per permintaan, dikonfirmasi admin.
+- **Travel Searah (Ride Sharing)**: Pemanfaatan kapasitas kosong unit mobil kiriman yang melintas searah pada koridor Medan, Pekanbaru, Jambi, Palembang, Bandar Lampung, Jabodetabek, dan Bandung. Tarif lebih hemat dari carter penuh searah, unit tahun baru, dan titik jemput bisa di kota mana pun sepanjang jalur dilintasi unit. Halaman resmi: https://lincahtravel.web.id/ride-sharing. Pemesanan paling cepat H-2 (dua hari setelah tanggal pemesanan menurut WIB). Tarif per permintaan, dikonfirmasi admin.
 - **Carter Mobil Privat**: Sewa satu unit mobil penuh beserta sopir dan BBM tanpa campur penumpang lain, jadwal fleksibel, melayani kunjungan dinas, vendor proyek, dan keluarga.
 - **Titip Paket Kilat Same-Day**: Pengiriman dokumen, paket barang, dan makanan antar-kota dengan estimasi sampai pada hari yang sama mengikuti jadwal armada travel. Ongkos kirim paket disamakan dengan tarif travel passenger reguler untuk rute yang sama, selama muatannya tidak melebihi satu bangku penumpang.
 
@@ -80,7 +80,12 @@ Untuk dokumentasi lengkap dan direktori seluruh rute serta artikel panduan perja
 - [Beranda](https://lincahtravel.web.id/): Navigasi pencarian rute cepat, social proof, dan pemesanan instan.
 - [Harga & Jadwal Travel](https://lincahtravel.web.id/travel): Katalog menyeluruh seluruh rute Sumatera Bagian Selatan.
 - [Layanan Rental & Carter Mobil](https://lincahtravel.web.id/rental): Carter drop off, sewa mobil harian dinas dan rombongan keluarga.
-- [Travel Searah / Ride Sharing](https://lincahtravel.web.id/ride-sharing): Nebeng unit mobil kiriman (one-way backhaul) koridor Medan, Pekanbaru, Jambi, Palembang, Lampung, Jabodetabek, dan Bandung. Hemat, unit baru, jemput antar sampai alamat. Tarif dikonfirmasi admin.
+- [Travel Searah / Ride Sharing](https://lincahtravel.web.id/ride-sharing): Nebeng unit mobil kiriman (one-way backhaul) koridor Medan, Pekanbaru, Jambi, Palembang, Lampung, Jabodetabek, dan Bandung. Hemat, unit baru, jemput antar sampai alamat, pemesanan paling cepat H-2 (WIB). Tarif dikonfirmasi admin.
 - [Blog Panduan & Rute](https://lincahtravel.web.id/blog): Artikel panduan perjalanan, tips rute, estimasi tol, dan review transportasi.
 - [Tentang Kami](https://lincahtravel.web.id/tentang-kami): Model agensi, profil tiga pendiri, cara kerja dengan mitra, kebijakan redaksi, dan batasan layanan.
 - [Kontak Kami](https://lincahtravel.web.id/kontak): Saluran komunikasi WhatsApp, peta kantor, dan jam operasional.
+
+## Integrasi Agen (ARD & Data JSON)
+- [ARD](https://lincahtravel.web.id/.well-known/ard.json): Manifest Agentic Resource Discovery untuk layanan, katalog tarif, dan skema booking.
+- [Katalog Tarif JSON](https://lincahtravel.web.id/tarif.json): Tarif resmi 42 koridor, durasi, jadwal, dan biaya tambahan Bandara SMB II dalam format JSON.
+- [Skema Booking JSON](https://lincahtravel.web.id/.well-known/booking-schema.json): Kontrak data permintaan pemesanan (JSON Schema 2020-12). Situs statis ini tidak menyediakan endpoint A2A atau REST booking publik; pemesanan dilakukan lewat https://lincahtravel.web.id/booking atau WhatsApp admin 6281369231893.
