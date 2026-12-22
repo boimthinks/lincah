@@ -3,8 +3,8 @@ title: "Travel Searah Palembang Dumai"
 judul_seo: "Travel Searah Palembang Dumai Pesisir Riau Lewat Tol Permai"
 slug: "travel-searah-palembang-dumai-permai"
 description: "Travel searah Palembang Dumai menempuh 1.007 kilometer dan sekitar 24 jam. Jalur lintas timur sampai Pekanbaru, lanjut tol Permai ke pesisir Riau."
-pubDate: "2026-12-18"
-draft: true
+pubDate: "2026-12-23"
+draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/travel-searah-palembang-dumai-permai.webp"
 kategori: "rute"
