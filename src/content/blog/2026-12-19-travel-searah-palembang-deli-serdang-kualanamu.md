@@ -3,8 +3,8 @@ title: "Travel Searah Palembang Deli Serdang"
 judul_seo: "Travel Searah Palembang Deli Serdang Sampai Kualanamu"
 slug: "travel-searah-palembang-deli-serdang-kualanamu"
 description: "Travel searah Palembang Deli Serdang menempuh 1.575 kilometer dan sekitar 35 jam. Titik turun Lubuk Pakam sampai bandara Kualanamu."
-pubDate: "2026-12-19"
-draft: true
+pubDate: "2026-12-23"
+draft: false
 author: "Tim Konten Lincah Travel"
 image_url: "/img/travel-searah-palembang-deli-serdang-kualanamu.webp"
 kategori: "rute"

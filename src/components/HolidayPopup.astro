@@ -1,0 +1,533 @@
+---
+const ADMIN_WA = '6281369231893';
+const waText = encodeURIComponent(
+  'Halo Lincah Travel, saya ingin menanyakan ketersediaan unit travel untuk libur Natal dan Tahun Baru.'
+);
+const waUrl = `https://wa.me/${ADMIN_WA}?text=${waText}`;
+---
+
+<div
+  id="holiday-nataru-popup"
+  transition:persist="holiday-nataru-popup"
+  class="holiday-popup-root"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="holiday-popup-title"
+  aria-hidden="true"
+>
+  <div class="holiday-popup-backdrop" data-holiday-close></div>
+
+  <div class="holiday-popup-card">
+    <!-- Efek salju & kilau tahun baru -->
+    <div class="holiday-decor-layer" aria-hidden="true">
+      <span class="flake flake-1">❄</span>
+      <span class="flake flake-2">✦</span>
+      <span class="flake flake-3">❄</span>
+      <span class="flake flake-4">✧</span>
+      <span class="flake flake-5">❄</span>
+      <span class="flake flake-6">✦</span>
+    </div>
+
+    <!-- Header Natal & Tahun Baru -->
+    <div class="holiday-popup-header">
+      <!-- Garland / ornamen SVG -->
+      <svg
+        class="holiday-garland"
+        viewBox="0 0 420 56"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+        <path
+          d="M-10 8 C70 34, 140 34, 210 14 C280 34, 350 34, 430 8"
+          stroke="#15803d"
+          stroke-width="6"
+          stroke-linecap="round"
+        />
+        <path
+          d="M-10 12 C70 38, 140 38, 210 18 C280 38, 350 38, 430 12"
+          stroke="#facc15"
+          stroke-width="1.5"
+          stroke-dasharray="4 6"
+          stroke-linecap="round"
+        />
+        <!-- Ornamen bola & bintang -->
+        <circle cx="52" cy="28" r="7" fill="#facc15" />
+        <circle cx="50" cy="26" r="2" fill="#fef9c3" />
+        <circle cx="118" cy="31" r="6" fill="#ef4444" stroke="#facc15" stroke-width="1.5" />
+        <circle cx="210" cy="22" r="8" fill="#facc15" />
+        <path d="M210 16 L212 20 L216 20 L213 23 L214 27 L210 24.5 L206 27 L207 23 L204 20 L208 20 Z" fill="#991b1b" />
+        <circle cx="302" cy="31" r="6" fill="#ef4444" stroke="#facc15" stroke-width="1.5" />
+        <circle cx="368" cy="28" r="7" fill="#facc15" />
+        <circle cx="366" cy="26" r="2" fill="#fef9c3" />
+      </svg>
+
+      <button
+        type="button"
+        id="holiday-popup-close-x"
+        class="holiday-close-x"
+        aria-label="Tutup pengumuman"
+        data-holiday-close
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="18"
+          height="18"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="holiday-badge">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="14"
+          height="14"
+          viewBox="0 0 24 24"
+          fill="#facc15"
+          aria-hidden="true"
+        >
+          <path d="M12 2L14.8 8.5L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.5L12 2Z"></path>
+        </svg>
+        <span>NATAL &amp; TAHUN BARU</span>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="14"
+          height="14"
+          viewBox="0 0 24 24"
+          fill="#facc15"
+          aria-hidden="true"
+        >
+          <path d="M12 2L14.8 8.5L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.5L12 2Z"></path>
+        </svg>
+      </div>
+
+      <!-- Ikon pohon natal & kembang api -->
+      <div class="holiday-icon-wrap" aria-hidden="true">
+        <svg width="46" height="46" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="24" r="23" fill="rgba(255,255,255,0.12)" stroke="rgba(250,204,21,0.55)" stroke-width="1.5" />
+          <path d="M24 8L15 20H20L13 30H35L28 20H33L24 8Z" fill="#22c55e" stroke="#dcfce7" stroke-width="1.2" stroke-linejoin="round" />
+          <rect x="21.5" y="30" width="5" height="6" rx="1" fill="#92400e" />
+          <circle cx="24" cy="7.5" r="2.2" fill="#facc15" />
+          <circle cx="21" cy="23" r="1.5" fill="#ef4444" />
+          <circle cx="27" cy="26" r="1.5" fill="#facc15" />
+          <circle cx="23" cy="17" r="1.3" fill="#fef08a" />
+        </svg>
+      </div>
+
+      <h2 id="holiday-popup-title" class="holiday-title">
+        Selamat Hari Libur Natal &amp; Tahun Baru
+      </h2>
+      <p class="holiday-subtitle">Lincah Travel — Cepat . Aman . Nyaman</p>
+    </div>
+
+    <!-- Isi Pesan -->
+    <div class="holiday-popup-body">
+      <p class="holiday-greeting">
+        Segenap tim <strong>Lincah Travel</strong> mengucapkan Selamat Hari Libur Natal dan Tahun Baru untuk Anda dan keluarga. Semoga perjalanan serta momen liburan Anda penuh sukacita dan keselamatan.
+      </p>
+
+      <div class="holiday-apology-box">
+        <div class="holiday-apology-title">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#b91c1c"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          </svg>
+          <span>Pemberitahuan &amp; Permohonan Maaf</span>
+        </div>
+        <p class="holiday-apology-text">
+          Kami memohon maaf sebesar-besarnya apabila terdapat pesanan perjalanan yang terpaksa ditolak atau belum dapat kami layani, dikarenakan <strong>ketersediaan unit armada untuk libur Natal dan Tahun Baru ini sangat terbatas (sedikit)</strong>.
+        </p>
+      </div>
+
+      <div class="holiday-actions">
+        <a
+          href={waUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="holiday-btn-wa"
+        >
+          Cek Sisa Kursi via WhatsApp
+        </a>
+        <button
+          type="button"
+          id="holiday-popup-close-btn"
+          class="holiday-btn-close"
+          data-holiday-close
+        >
+          Mengerti &amp; Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .holiday-popup-root {
+    position: fixed;
+    inset: 0;
+    z-index: 10010;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+
+  .holiday-popup-root.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .holiday-popup-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.72);
+    backdrop-filter: blur(4px);
+  }
+
+  .holiday-popup-card {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    max-height: 92vh;
+    overflow-y: auto;
+    border-radius: 22px;
+    background: #fffdf9;
+    border: 2px solid #eab308;
+    box-shadow:
+      0 24px 60px rgba(0, 0, 0, 0.45),
+      0 0 0 4px rgba(185, 28, 28, 0.25);
+    transform: translateY(16px) scale(0.94);
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .holiday-popup-root.is-open .holiday-popup-card {
+    transform: translateY(0) scale(1);
+  }
+
+  .holiday-decor-layer {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 2;
+  }
+
+  .flake {
+    position: absolute;
+    color: rgba(254, 240, 138, 0.85);
+    font-size: 14px;
+    user-select: none;
+    animation: holidayTwinkle 3.6s ease-in-out infinite;
+  }
+
+  .flake-1 { top: 18px; left: 22px; animation-delay: 0s; }
+  .flake-2 { top: 48px; right: 56px; font-size: 12px; color: #fde047; animation-delay: 0.6s; }
+  .flake-3 { top: 86px; left: 16px; font-size: 12px; animation-delay: 1.2s; }
+  .flake-4 { top: 112px; right: 20px; font-size: 15px; color: #fef08a; animation-delay: 1.8s; }
+  .flake-5 { top: 28px; left: 74px; font-size: 11px; animation-delay: 2.2s; }
+  .flake-6 { top: 130px; left: 40px; font-size: 11px; color: #fde047; animation-delay: 0.9s; }
+
+  @keyframes holidayTwinkle {
+    0%, 100% { opacity: 0.45; transform: translateY(0) scale(0.95); }
+    50% { opacity: 1; transform: translateY(3px) scale(1.1); }
+  }
+
+  .holiday-popup-header {
+    position: relative;
+    padding: 34px 24px 22px;
+    text-align: center;
+    color: #ffffff;
+    background: linear-gradient(145deg, #991b1b 0%, #7f1d1d 52%, #14532d 100%);
+    border-bottom: 3px solid #eab308;
+    overflow: hidden;
+  }
+
+  .holiday-garland {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 52px;
+    pointer-events: none;
+  }
+
+  .holiday-close-x {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 5;
+    width: 34px;
+    height: 34px;
+    border-radius: 9999px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(15, 23, 42, 0.45);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+  }
+
+  .holiday-close-x:hover {
+    background: #b91c1c;
+    transform: scale(1.06);
+  }
+
+  .holiday-badge {
+    position: relative;
+    z-index: 3;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    margin-bottom: 12px;
+    border-radius: 9999px;
+    background: rgba(20, 83, 45, 0.75);
+    border: 1px solid rgba(250, 204, 21, 0.65);
+    color: #fef08a;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+  }
+
+  .holiday-icon-wrap {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+
+  .holiday-title {
+    position: relative;
+    z-index: 3;
+    margin: 0;
+    font-size: 1.375rem;
+    line-height: 1.25;
+    font-weight: 800;
+    color: #ffffff;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+  }
+
+  .holiday-subtitle {
+    position: relative;
+    z-index: 3;
+    margin: 6px 0 0;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #fde68a;
+  }
+
+  .holiday-popup-body {
+    padding: 20px 22px 22px;
+    color: #334155;
+  }
+
+  .holiday-greeting {
+    margin: 0 0 14px;
+    font-size: 0.925rem;
+    line-height: 1.65;
+    color: #334155;
+    text-align: center;
+  }
+
+  .holiday-apology-box {
+    background: linear-gradient(to bottom right, #fef2f2, #fffbeb);
+    border: 1px solid #fecaca;
+    border-left: 4px solid #b91c1c;
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+  }
+
+  .holiday-apology-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: #991b1b;
+    margin-bottom: 6px;
+  }
+
+  .holiday-apology-text {
+    margin: 0;
+    font-size: 0.875rem;
+    line-height: 1.6;
+    color: #475569;
+  }
+
+  .holiday-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .holiday-btn-wa {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #15803d, #166534);
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 6px 16px rgba(21, 128, 61, 0.28);
+    transition: transform 0.2s, filter 0.2s;
+  }
+
+  .holiday-btn-wa:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+  }
+
+  .holiday-btn-close {
+    width: 100%;
+    padding: 11px 16px;
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #334155;
+    font-size: 0.875rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+  }
+
+  .holiday-btn-close:hover {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .flake {
+      animation: none;
+    }
+    .holiday-popup-root,
+    .holiday-popup-card {
+      transition: none;
+    }
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    const STORAGE_KEY = 'lincah_holiday_nataru_popup_closed';
+    const DELAY_MS = 5000;
+
+    function isClosed() {
+      try {
+        return window.localStorage.getItem(STORAGE_KEY) === '1';
+      } catch (_err) {
+        return false;
+      }
+    }
+
+    function markClosed() {
+      try {
+        window.localStorage.setItem(STORAGE_KEY, '1');
+      } catch (_err) {
+        // Abaikan bila storage diblokir browser
+      }
+    }
+
+    function getRoot() {
+      return document.getElementById('holiday-nataru-popup');
+    }
+
+    function openPopup() {
+      if (isClosed()) return;
+      const root = getRoot();
+      if (!root) return;
+      root.classList.add('is-open');
+      root.setAttribute('aria-hidden', 'false');
+    }
+
+    function closePopup() {
+      const root = getRoot();
+      if (root) {
+        root.classList.remove('is-open');
+        root.setAttribute('aria-hidden', 'true');
+      }
+      if (window.__lincahHolidayPopupTimer) {
+        clearTimeout(window.__lincahHolidayPopupTimer);
+        window.__lincahHolidayPopupTimer = null;
+      }
+      markClosed();
+    }
+
+    function bindEvents() {
+      const root = getRoot();
+      if (!root || root.dataset.bound === '1') return;
+      root.dataset.bound = '1';
+
+      root.querySelectorAll('[data-holiday-close]').forEach((el) => {
+        el.addEventListener('click', closePopup);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          const current = getRoot();
+          if (current && current.classList.contains('is-open')) {
+            closePopup();
+          }
+        }
+      });
+    }
+
+    function initHolidayPopup() {
+      bindEvents();
+      if (isClosed()) {
+        const root = getRoot();
+        if (root) {
+          root.classList.remove('is-open');
+          root.setAttribute('aria-hidden', 'true');
+        }
+        return;
+      }
+
+      if (!window.__lincahHolidayPopupScheduled) {
+        window.__lincahHolidayPopupScheduled = true;
+        window.__lincahHolidayPopupTimer = window.setTimeout(openPopup, DELAY_MS);
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initHolidayPopup);
+    } else {
+      initHolidayPopup();
+    }
+    document.addEventListener('astro:page-load', initHolidayPopup);
+  })();
+</script>
